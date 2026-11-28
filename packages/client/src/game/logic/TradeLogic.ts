@@ -14,10 +14,12 @@ import { attachModifier } from "./ModifierLogic";
 import {
    getNeighborProvinces,
    getProvinceCoreCoastalTileCount,
+   getProvinceStability,
    getProvinceStat,
    hasStraitOfGibraltar,
 } from "./ProvinceLogic";
 import { getTreatyCount } from "./TreatyLogic";
+import { getCurrentWars } from "./WarLogic";
 
 export function getProvinceTrades(province: Province, save: SaveGame): Map<Province, ActiveTrade> {
    const result = new Map<Province, ActiveTrade>();
@@ -103,6 +105,15 @@ export function getProvinceTradeCapacity(province: Province, save: SaveGame): IV
 export function getProvinceTradeProfit(province: Province, save: SaveGame): IValueBreakdown {
    const result = makeValueBreakdown({ multiplyBase: { name: $t(L.BaseValue), value: 0.1 } });
    result.add.push({ name: $t(L.ReferenceValue), value: 1 });
+   if (hasProvinceUpgrade("PeacefulCommerce", province, save) && getCurrentWars(province, save).length === 0) {
+      const stability = getProvinceStability(province, save).value;
+      if (stability > 0) {
+         result.multiply.push({
+            name: ProvinceUpgrades.PeacefulCommerce.name(),
+            value: Math.min(stability * 0.01, 0.25),
+         });
+      }
+   }
    if (hasProvinceUpgrade("GrainCommerce", province, save)) {
       result.multiply.push({
          name: ProvinceUpgrades.GrainCommerce.name(),

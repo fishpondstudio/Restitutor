@@ -705,16 +705,7 @@ function _getTileOutput(tile: Tile, save: SaveGame): IValueBreakdown {
       });
    }
    if (hasProvinceUpgrade("GranaryOfTheEmpire", data.province, save)) {
-      let grainTileCount = 0;
-      for (const [, provinceTileData] of save.state.tiles) {
-         if (
-            provinceTileData.province === data.province &&
-            provinceTileData.coreProvinces.has(data.province) &&
-            provinceTileData.goods === "grain"
-         ) {
-            grainTileCount++;
-         }
-      }
+      const grainTileCount = countProvinceTiles({ core: true, goods: "grain" }, data.province, save);
       if (grainTileCount > 0) {
          breakdown.multiply.push({
             name: ProvinceUpgrades.GranaryOfTheEmpire.name(),

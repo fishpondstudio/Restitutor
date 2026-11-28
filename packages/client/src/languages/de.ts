@@ -6841,4 +6841,8 @@ export const DE = {
    $1Dies: "$1 stirbt",
    $1IsAClientOf$2: "$1 ist ein Klientelstaat von $2",
    $1IsTheGovernorOf$2: "$1 ist Statthalter von $2",
+   PeacefulCommerce: "Friedlicher Handel",
+   PeacefulCommerceDesc$1$2: "$1 Handelsgewinn für jeden Punkt positiver Stabilität, solange wir nicht im Krieg sind (bis zu $2)",
+   GrainLogistics: "Getreidelogistik",
+   GrainLogisticsDesc$1$2: "$1 Armeeunterhalt für jedes Kerngebiet, das Getreide erzeugt (bis zu $2)",
 };

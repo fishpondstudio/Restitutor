@@ -14,6 +14,7 @@ import type { ConditionChecks } from "./Calculation";
 import { getProvinceCultures } from "./InternalAffairsLogic";
 import { attachModifier } from "./ModifierLogic";
 import {
+   countProvinceTiles,
    getBlackSeaCoastalTiles,
    getNeighborProvinces,
    getProvinceCoreCoastalTileCount,
@@ -177,6 +178,15 @@ export function getArmyMaintenanceCost(
          breakdown.multiply.push({
             name: ProvinceUpgrades.MilitarySupplyNetwork.name(),
             value: -Math.min(buildingCount * 0.01, 0.25),
+         });
+      }
+   }
+   if (hasProvinceUpgrade("GrainLogistics", province, save)) {
+      const grainTileCount = countProvinceTiles({ core: true, goods: "grain" }, province, save);
+      if (grainTileCount > 0) {
+         breakdown.multiply.push({
+            name: ProvinceUpgrades.GrainLogistics.name(),
+            value: -Math.min(grainTileCount * 0.02, 0.2),
          });
       }
    }

@@ -142,7 +142,7 @@ export function getTotalUpgrades(province: Province, save: SaveGame): number {
 }
 
 export function countProvinceTiles(
-   { culture, religion, core }: { culture?: Culture; religion?: Religion; core?: boolean },
+   { culture, religion, core, goods }: { culture?: Culture; religion?: Religion; core?: boolean; goods?: Goods },
    province: Province,
    save: SaveGame,
 ): number {
@@ -159,6 +159,9 @@ export function countProvinceTiles(
          continue;
       }
       if (core !== undefined && data.coreProvinces.has(province) !== core) {
+         continue;
+      }
+      if (goods !== undefined && data.goods !== goods) {
          continue;
       }
       count++;

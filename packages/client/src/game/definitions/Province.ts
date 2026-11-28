@@ -557,7 +557,7 @@ const _Province = {
       ],
       culture: "JingChu",
       religion: "Confucianism",
-      upgrades: [],
+      upgrades: ["DevelopedAdministration", "PeacefulCommerce", "DefensiveMobilization"],
    },
    SunCe: {
       code: "SE",
@@ -591,7 +591,7 @@ const _Province = {
       ],
       culture: "CentralHan",
       religion: "Confucianism",
-      upgrades: [],
+      upgrades: ["GrainLogistics", "CampaignRequisitions", "MandateOfAuthority"],
    },
    GongsunZan: {
       code: "GZ",

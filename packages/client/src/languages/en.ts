@@ -6735,4 +6735,8 @@ export const EN = {
    $1Dies: "$1 dies",
    $1IsAClientOf$2: "$1 is a client of $2",
    $1IsTheGovernorOf$2: "$1 is the governor of $2",
+   PeacefulCommerce: "Peaceful Commerce",
+   PeacefulCommerceDesc$1$2: "$1 Trade Profit for each point of positive Stability while not at war (up to $2)",
+   GrainLogistics: "Grain Logistics",
+   GrainLogisticsDesc$1$2: "$1 Army Maintenance for each core tile producing Grain (up to $2)",
 };

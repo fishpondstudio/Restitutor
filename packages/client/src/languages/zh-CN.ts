@@ -6424,4 +6424,8 @@ export const ZH_CN = {
    $1Dies: "$1去世",
    $1IsAClientOf$2: "$1是$2的附庸",
    $1IsTheGovernorOf$2: "$1是$2的总督",
+   PeacefulCommerce: "和平通商",
+   PeacefulCommerceDesc$1$2: "未处于战争时，每点正稳定度提供 $1 贸易利润（上限 $2）",
+   GrainLogistics: "军粮转运",
+   GrainLogisticsDesc$1$2: "每个生产粮食的核心地块使军队维护费 $1（上限 $2）",
 };
