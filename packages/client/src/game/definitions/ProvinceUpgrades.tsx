@@ -315,6 +315,10 @@ const _ProvinceUpgrades = {
       name: () => $t(L.GranaryOfTheEmpire),
       desc: () => $t(L.GranaryOfTheEmpireDesc$1$2, "+1%", "+50%"),
    },
+   GrainLogistics: {
+      name: () => $t(L.GrainLogistics),
+      desc: () => $t(L.GrainLogisticsDesc$1$2, "-2%", "-20%"),
+   },
    MaritimeAmbition: {
       name: () => $t(L.MaritimeAmbition),
       desc: () => $t(L.MaritimeAmbitionDesc$1, "20%"),
@@ -429,6 +433,10 @@ const _ProvinceUpgrades = {
       name: () => $t(L.PeacefulRenown),
       desc: () => $t(L.PeacefulRenownDesc$1$2, "+1%", "+25%"),
    },
+   PeacefulCommerce: {
+      name: () => $t(L.PeacefulCommerce),
+      desc: () => $t(L.PeacefulCommerceDesc$1$2, "+1%", "+25%"),
+   },
    DefensiveMandate: {
       name: () => $t(L.DefensiveMandate),
       desc: () => $t(L.DefensiveMandateDesc$1, "+1"),
@@ -485,11 +493,11 @@ const _ProvinceUpgrades = {
    },
    HighlandDevelopment: {
       name: () => $t(L.HighlandDevelopment),
-      desc: () => $t(L.HighlandDevelopmentDesc$1, "−20%"),
+      desc: () => $t(L.HighlandDevelopmentDesc$1, "-20%"),
    },
    InlandAdministration: {
       name: () => $t(L.InlandAdministration),
-      desc: () => $t(L.$1TileMaintenanceOnCoreNonCoastalTiles, "−20%"),
+      desc: () => $t(L.$1TileMaintenanceOnCoreNonCoastalTiles, "-20%"),
    },
    ExpandedDiplomacy: {
       name: () => $t(L.ExpandedDiplomacy),
@@ -523,7 +531,7 @@ const _ProvinceUpgrades = {
    },
    ForeignAmbition: {
       name: () => $t(L.ForeignAmbition),
-      desc: () => $t(L.ForeignAmbitionDesc$1, "−20%"),
+      desc: () => $t(L.ForeignAmbitionDesc$1, "-20%"),
    },
    AbundantProvisions: {
       name: () => $t(L.AbundantProvisions),
@@ -541,7 +549,7 @@ const _ProvinceUpgrades = {
    },
    MercantileLogistics: {
       name: () => $t(L.MercantileLogistics),
-      desc: () => $t(L.$1ArmyMaintenanceForEachActiveTrade, "−10%"),
+      desc: () => $t(L.$1ArmyMaintenanceForEachActiveTrade, "-10%"),
    },
    ChristianCommunities: {
       name: () => $t(L.ChristianCommunities),
@@ -549,7 +557,7 @@ const _ProvinceUpgrades = {
    },
    EfficientEvangelization: {
       name: () => $t(L.EfficientEvangelization),
-      desc: () => $t(L.$1ChristianInfluenceCostToEvangelizeATile, "−50%"),
+      desc: () => $t(L.$1ChristianInfluenceCostToEvangelizeATile, "-50%"),
    },
    ApostolicTaxation: {
       name: () => $t(L.ApostolicTaxation),
@@ -565,11 +573,11 @@ const _ProvinceUpgrades = {
    },
    AlexandrianScholarship: {
       name: () => $t(L.AlexandrianScholarship),
-      desc: () => $t(L.AlexandrianScholarshipDesc$1$2, "−1%", "−50%"),
+      desc: () => $t(L.AlexandrianScholarshipDesc$1$2, "-1%", "-50%"),
    },
    CoastalLogistics: {
       name: () => $t(L.CoastalLogistics),
-      desc: () => $t(L.$1TileMaintenanceOnCoreCoastalTiles, "−20%"),
+      desc: () => $t(L.$1TileMaintenanceOnCoreCoastalTiles, "-20%"),
    },
    TriumphalRenown: {
       name: () => $t(L.TriumphalRenown),
@@ -585,7 +593,7 @@ const _ProvinceUpgrades = {
    },
    PrestigiousAmbition: {
       name: () => $t(L.PrestigiousAmbition),
-      desc: () => $t(L.PrestigiousAmbitionDesc$1, "−20%"),
+      desc: () => $t(L.PrestigiousAmbitionDesc$1, "-20%"),
    },
    TriumphalCommerce: {
       name: () => $t(L.TriumphalCommerce),
@@ -597,7 +605,7 @@ const _ProvinceUpgrades = {
    },
    HarbourInfrastructure: {
       name: () => $t(L.HarbourInfrastructure),
-      desc: () => $t(L.HarbourInfrastructureDesc$1$2$3, "+1", "−100%", Buildings.Harbour.name()),
+      desc: () => $t(L.HarbourInfrastructureDesc$1$2$3, "+1", "-100%", Buildings.Harbour.name()),
    },
    AdministrativeExpansion: {
       name: () => $t(L.AdministrativeExpansion),
