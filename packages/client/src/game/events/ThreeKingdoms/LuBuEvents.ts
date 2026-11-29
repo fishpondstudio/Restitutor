@@ -40,7 +40,7 @@ export const LuBuEvents = {
    LuBuEvent2: {
       name: () => $t(L.ChenGongsCounsel),
       desc: () => $t(L.ChenGongsCounselDesc),
-      image: EventImage.TKCivilAdministration,
+      image: EventImage.TKRegionalAdministration,
       condition: {
          province: new Set(["LuBu"]),
          year: [195, Number.POSITIVE_INFINITY],

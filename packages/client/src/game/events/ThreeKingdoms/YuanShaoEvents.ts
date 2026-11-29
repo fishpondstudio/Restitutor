@@ -230,7 +230,7 @@ export const YuanShaoEvents = {
    YuanShaoEvent8: {
       name: () => $t(L.AProclamationAgainstCaoCao),
       desc: () => $t(L.AProclamationAgainstCaoCaoDesc),
-      image: EventImage.TKYuanShaoArmyProclamation,
+      image: EventImage.TKPublicProclamation,
       condition: {
          province: new Set(["YuanShao"]),
          onMap: { CaoCao: true },

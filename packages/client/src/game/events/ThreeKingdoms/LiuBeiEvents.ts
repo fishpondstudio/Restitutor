@@ -381,7 +381,7 @@ export const LiuBeiEvents = {
    LiuBeiEvent15: {
       name: () => $t(L.NewAppointmentsAtChengdu),
       desc: () => $t(L.NewAppointmentsAtChengduDesc),
-      image: EventImage.TKCivilAdministration,
+      image: EventImage.TKRegionalAdministration,
       condition: {
          province: new Set(["LiuBei"]),
          year: [214, Number.POSITIVE_INFINITY],
@@ -485,7 +485,7 @@ export const LiuBeiEvents = {
    LiuBeiEvent19: {
       name: () => $t(L.APrincipledVoiceAtCourt),
       desc: () => $t(L.APrincipledVoiceAtCourtDesc),
-      image: EventImage.TKCivilAdministration,
+      image: EventImage.TKCouncilDeliberation,
       condition: {
          province: new Set(["LiuBei"]),
          year: [221, Number.POSITIVE_INFINITY],

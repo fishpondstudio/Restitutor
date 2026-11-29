@@ -41,7 +41,7 @@ export const ThreeKingdomsMissionEvents = {
    TKMissionEvent2: {
       name: () => $t(L.ARisingPower),
       desc: () => $t(L.ARisingPowerDesc),
-      image: EventImage.TKCivilAdministration,
+      image: EventImage.TKRegionalAdministration,
       condition: {
          conditions: function* (province, save): ConditionChecks {
             yield* isGreatPowerChecks(province, save);

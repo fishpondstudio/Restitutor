@@ -17,6 +17,7 @@ export const ProvinceNameOverrides = {
    RashidunCaliphate: () => $t(L.ProvinceRashidunCaliphate),
    UmayyadCaliphate: () => $t(L.ProvinceUmayyadCaliphate),
    EmpireOfChina: () => $t(L.ProvinceEmpireOfChina),
+   MaChao: () => $t(L.ProvinceMaChao),
    SunQuan: () => $t(L.ProvinceSunQuan),
    Zhong: () => $t(L.ProvinceZhong),
 } as const satisfies Record<string, () => string>;
