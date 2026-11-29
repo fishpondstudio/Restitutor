@@ -6508,4 +6508,7 @@ export const ZH_CN = {
    RegisterTheEstatesUnderOurSeal: "将田庄登记入册",
    EnrollHorsemenForOurArmies: "征召骑手入伍",
    ProvinceMaChao: "马超",
+   CavalryLogistics: "骑兵后勤",
+   CavalryLogisticsDesc$1$2$3: "骑兵部队组成每 $2 使军队维护费 $1（上限 $3）",
+   LivestockCommerce: "牲畜贸易",
 };

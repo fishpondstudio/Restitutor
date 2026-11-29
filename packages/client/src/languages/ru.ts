@@ -6759,4 +6759,7 @@ export const RU = {
    RegisterTheEstatesUnderOurSeal: "Заверить реестр имений нашей печатью",
    EnrollHorsemenForOurArmies: "Набрать всадников в наше войско",
    ProvinceMaChao: "Ма Чао",
+   CavalryLogistics: "Кавалерийская логистика",
+   CavalryLogisticsDesc$1$2$3: "$1 к содержанию армии за каждые $2 состава кавалерийских отрядов (до $3)",
+   LivestockCommerce: "Торговля скотом",
 };

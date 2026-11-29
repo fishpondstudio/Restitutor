@@ -190,6 +190,12 @@ export function getArmyMaintenanceCost(
          });
       }
    }
+   if (hasProvinceUpgrade("CavalryLogistics", province, save) && cavalryUnit > 0) {
+      breakdown.multiply.push({
+         name: ProvinceUpgrades.CavalryLogistics.name(),
+         value: -Math.min(cavalryUnit * 0.005, 0.25),
+      });
+   }
    if (hasProvinceUpgrade("MercantileLogistics", province, save)) {
       const tradeCount = getProvinceTrades(province, save).size;
       if (tradeCount > 0) {

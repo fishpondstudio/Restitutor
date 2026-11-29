@@ -6937,4 +6937,7 @@ export const DE = {
    RegisterTheEstatesUnderOurSeal: "Die Güter unter unserem Siegel erfassen",
    EnrollHorsemenForOurArmies: "Reiter für unsere Heere anwerben",
    ProvinceMaChao: "Ma Chao",
+   CavalryLogistics: "Kavallerielogistik",
+   CavalryLogisticsDesc$1$2$3: "$1 Armeeunterhalt für jeden Kavallerieanteil von $2 (bis zu $3)",
+   LivestockCommerce: "Viehhandel",
 };

@@ -603,7 +603,7 @@ const _Province = {
       ],
       culture: "NorthernHan",
       religion: "Confucianism",
-      upgrades: [],
+      upgrades: ["CavalryLogistics", "UnitedFrontier", "HighlandAdministration"],
    },
    GongsunDu: {
       code: "GD",
@@ -660,7 +660,7 @@ const _Province = {
       ],
       culture: "Liangzhou",
       religion: "Confucianism",
-      upgrades: [],
+      upgrades: ["CavalryWarPower", "LivestockCommerce", "BountifulFrontiers"],
    },
    KongRong: {
       code: "KR",

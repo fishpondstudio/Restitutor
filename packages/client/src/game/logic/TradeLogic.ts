@@ -35,6 +35,7 @@ export function getProvinceTrades(province: Province, save: SaveGame): Map<Provi
 }
 
 export const GrainProductionLine = new Set<Goods | "gold">(["grain", "flour", "bread"]);
+export const LivestockProductionLine = new Set<Goods | "gold">(["livestock", "leather", "garments"]);
 
 export function getGoodsTradeCount(goods: Set<Goods | "gold">, province: Province, save: SaveGame): number {
    let count = 0;
@@ -119,6 +120,15 @@ export function getProvinceTradeProfit(province: Province, save: SaveGame): IVal
          name: ProvinceUpgrades.GrainCommerce.name(),
          value: getGoodsTradeCount(GrainProductionLine, province, save) * 0.1,
       });
+   }
+   if (hasProvinceUpgrade("LivestockCommerce", province, save)) {
+      const livestockTradeCount = getGoodsTradeCount(LivestockProductionLine, province, save);
+      if (livestockTradeCount > 0) {
+         result.multiply.push({
+            name: ProvinceUpgrades.LivestockCommerce.name(),
+            value: livestockTradeCount * 0.1,
+         });
+      }
    }
    if (hasProvinceUpgrade("TradeProfitForEachTrade", province, save)) {
       const tradeCount = getProvinceTrades(province, save).size;

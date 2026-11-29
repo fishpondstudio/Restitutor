@@ -319,6 +319,10 @@ const _ProvinceUpgrades = {
       name: () => $t(L.GrainLogistics),
       desc: () => $t(L.GrainLogisticsDesc$1$2, "-2%", "-20%"),
    },
+   CavalryLogistics: {
+      name: () => $t(L.CavalryLogistics),
+      desc: () => $t(L.CavalryLogisticsDesc$1$2$3, "-0.5%", "1%", "-25%"),
+   },
    MaritimeAmbition: {
       name: () => $t(L.MaritimeAmbition),
       desc: () => $t(L.MaritimeAmbitionDesc$1, "20%"),
@@ -570,6 +574,11 @@ const _ProvinceUpgrades = {
    GrainCommerce: {
       name: () => $t(L.GrainCommerce),
       desc: () => $t(L.GrainCommerceDesc$1$2$3$4, "+10%", Goods.grain.name(), Goods.flour.name(), Goods.bread.name()),
+   },
+   LivestockCommerce: {
+      name: () => $t(L.LivestockCommerce),
+      desc: () =>
+         $t(L.GrainCommerceDesc$1$2$3$4, "+10%", Goods.livestock.name(), Goods.leather.name(), Goods.garments.name()),
    },
    AlexandrianScholarship: {
       name: () => $t(L.AlexandrianScholarship),

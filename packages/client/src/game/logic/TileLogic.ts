@@ -48,7 +48,7 @@ import {
 } from "./ProvinceLogic";
 import { getBuildingTech, hasResearched } from "./TechLogic";
 import { getTimedActionTimeLeft } from "./TimedActionLogic";
-import { GrainProductionLine, getGoodsTradeCount, getProvinceTrades } from "./TradeLogic";
+import { GrainProductionLine, getGoodsTradeCount, getProvinceTrades, LivestockProductionLine } from "./TradeLogic";
 import { getTreatyCount } from "./TreatyLogic";
 import { getCurrentWars, type IWar } from "./WarLogic";
 
@@ -662,6 +662,12 @@ function _getTileOutput(tile: Tile, save: SaveGame): IValueBreakdown {
       breakdown.multiply.push({
          name: ProvinceUpgrades.GrainCommerce.name(),
          value: getGoodsTradeCount(GrainProductionLine, data.province, save) * 0.1,
+      });
+   }
+   if (hasProvinceUpgrade("LivestockCommerce", data.province, save)) {
+      breakdown.multiply.push({
+         name: ProvinceUpgrades.LivestockCommerce.name(),
+         value: getGoodsTradeCount(LivestockProductionLine, data.province, save) * 0.1,
       });
    }
    if (hasProvinceUpgrade("TreatyProsperity", data.province, save)) {

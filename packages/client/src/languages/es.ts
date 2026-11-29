@@ -6904,4 +6904,7 @@ export const ES = {
    RegisterTheEstatesUnderOurSeal: "Register the estates under our seal",
    EnrollHorsemenForOurArmies: "Enroll horsemen for our armies",
    ProvinceMaChao: "Ma Chao",
+   CavalryLogistics: "Cavalry Logistics",
+   CavalryLogisticsDesc$1$2$3: "$1 Army Maintenance for each $2 Cavalry Unit composition (up to $3)",
+   LivestockCommerce: "Livestock Commerce",
 };
