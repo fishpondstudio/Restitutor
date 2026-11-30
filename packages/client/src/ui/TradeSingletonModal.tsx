@@ -28,6 +28,7 @@ import {
    getProvinceTradeProfit,
    getProvinceTrades,
    getTradeProfit,
+   priceTradeOffer,
 } from "../game/logic/TradeLogic";
 import { G } from "../utils/Global";
 import { refreshOnTypedEvent } from "../utils/Hook";
@@ -264,11 +265,7 @@ export function TradeSingletonModal({ provinces }: { provinces: Set<Province> })
                         if (selectedWeOffer.size > 0 && !selectedWeOffer.has(offer_.weOffer)) return null;
                         if (selectedTheyOffer.size > 0 && !selectedTheyOffer.has(offer_.theyOffer)) return null;
                         const profit = getTradeProfit(G.save.state.playerProvince, province, G.save);
-                        const offer = {
-                           ...offer_,
-                           weOfferAmount: offer_.weOfferAmount * tradeCapacity,
-                           theyOfferAmount: offer_.theyOfferAmount * tradeCapacity * (1 + profit.value),
-                        };
+                        const offer = priceTradeOffer(offer_, tradeCapacity, profit.value);
                         const makeTradeAction = () =>
                            TradeWithAction(G.save.state.playerProvince, province, offer, G.save);
                         if (showAvailable && !canDoAction(makeTradeAction(), G.save.state.playerProvince, G.save))

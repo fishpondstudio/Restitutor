@@ -202,6 +202,14 @@ export function getTradeProfit(ourProvince: Province, theirProvince: Province, s
    return finalizeBreakdown(tradeProfit);
 }
 
+export function priceTradeOffer(offer: TradeOffer, tradeCapacity: number, tradeProfit: number): TradeOffer {
+   return {
+      ...offer,
+      weOfferAmount: offer.weOfferAmount * tradeCapacity,
+      theyOfferAmount: offer.theyOfferAmount * tradeCapacity * (1 + tradeProfit),
+   };
+}
+
 export function generateTrade(
    offer: TradeOfferBase,
    extraProfit: number,

@@ -39,6 +39,7 @@ import { getAdvisorInitialCost, getAdvisorMonthlyCost } from "../definitions/Adv
 import { type Building, Buildings } from "../definitions/Building";
 import type { Culture } from "../definitions/Culture";
 import type { IFamily } from "../definitions/Family";
+import { Goods } from "../definitions/Goods";
 import { type Province, Provinces } from "../definitions/Province";
 import type { AIAction, BlackboardResource } from "../definitions/ProvinceAI";
 import type { ProvinceResource, ProvinceResourceCosts } from "../definitions/ProvinceResources";
@@ -46,6 +47,8 @@ import { DefaultConscription } from "../definitions/ProvinceStats";
 import type { Religion } from "../definitions/Religion";
 import { SocialClass } from "../definitions/SocialClass";
 import { MaxRaidMonths, SpawnedProvinces } from "../definitions/SpawnedProvince";
+import { TimedActions } from "../definitions/TimedAction";
+import type { TradeOffer } from "../definitions/Trade";
 import type { SaveGame } from "../GameState";
 import {
    getArmyComposition,
@@ -77,6 +80,8 @@ import { getToleratedCulture, getToleratedReligion } from "./InternalAffairsLogi
 import { getAvailablePeaceTreatyOptions } from "./PeaceTreatyLogic";
 import {
    ensureProductionCapacity,
+   getGoodsConsumed,
+   getGoodsTraded,
    getProvinceProductionCapacity,
    getProvinceUsedProductionCapacity,
    isProductionSelfSufficient,
@@ -101,6 +106,7 @@ import {
    timedActionConditions,
 } from "./TimedActionLogic";
 import { assignAICharacters } from "./TKCharacterLogic";
+import { getProvinceTradeCapacity, getTradeProfit, priceTradeOffer } from "./TradeLogic";
 import { getTreatyCount } from "./TreatyLogic";
 import {
    calculateWarLengthForStability,
@@ -540,23 +546,59 @@ function doTrade(province: Province, save: SaveGame): void {
    if (getTimedActionCooldownLeft("TradeGoods", province, save) > 0) {
       return;
    }
+   const state = save.state.provinces[province];
+   if (!state) {
+      return;
+   }
+   const goodsTaxRate = getProvinceStat("goodsTaxRate", province, save) / 100;
+   const duration = TimedActions.TradeGoods.duration;
+   const flows = new Map<Goods, { production: number; consumed: number; traded: number; storage: number }>();
+   forEach(Goods, (goods) => {
+      flows.set(goods, {
+         production: state.production[goods].capacity * (1 - goodsTaxRate),
+         consumed: getGoodsConsumed(goods, province, save),
+         traded: getGoodsTraded(goods, province, save),
+         storage: getProvinceResource(goods, province, save),
+      });
+   });
+   // Trades settle before production each month, so only `duration - 1` production rounds supply the trade
+   const getTotalOverDuration = (flow: { consumed: number; traded: number; storage: number }, production: number) =>
+      flow.storage + (duration - 1) * (production - flow.consumed) + duration * flow.traded;
+   const supply = new Map<Goods, number>();
+   flows.forEach((flow, goods) => {
+      const canProduce = keysOf(Goods[goods].input).every((input) => {
+         const inputFlow = flows.get(input);
+         return !inputFlow || getTotalOverDuration(inputFlow, inputFlow.production) >= 0;
+      });
+      supply.set(goods, getTotalOverDuration(flow, canProduce ? flow.production : 0) / duration);
+   });
+   let maxTradeCapacity: number | undefined;
+   const candidates: { otherProvince: Province; offer: TradeOffer }[] = [];
    for (const [otherProvince, otherState] of entriesOf(save.state.provinces)) {
       if (otherProvince === province) {
          continue;
       }
+      let tradeProfit: number | undefined;
       for (const offer of otherState.tradeOffers) {
          if (offer.theyOffer !== "gold") {
             continue;
          }
-         const success = tryDoAIHeadlessAction(
-            TradeWithAction(province, otherProvince, offer, save),
-            "TradeGoods",
-            province,
-            save,
-         );
-         if (success) {
-            return;
+         const tradeCapacity = Math.floor((supply.get(offer.weOffer) ?? 0) / offer.weOfferAmount);
+         if (tradeCapacity < 1) {
+            continue;
          }
+         maxTradeCapacity ??= Math.max(1, Math.floor(getProvinceTradeCapacity(province, save).value));
+         tradeProfit ??= getTradeProfit(province, otherProvince, save).value;
+         candidates.push({
+            otherProvince,
+            offer: priceTradeOffer(offer, Math.min(tradeCapacity, maxTradeCapacity), tradeProfit),
+         });
+      }
+   }
+   candidates.sort((a, b) => b.offer.theyOfferAmount - a.offer.theyOfferAmount);
+   for (const { otherProvince, offer } of candidates) {
+      if (tryDoAIHeadlessAction(TradeWithAction(province, otherProvince, offer, save), "TradeGoods", province, save)) {
+         return;
       }
    }
 }
