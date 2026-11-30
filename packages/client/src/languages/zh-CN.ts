@@ -6592,4 +6592,10 @@ export const ZH_CN = {
    EstablishABoardOfArmyStores: "设署统管军储",
    OurRankIs$1OrLower: "我们的位阶为$1或更低",
    $1IsIn$2sRoster: "$1在$2麾下",
+   BountifulHeartland: "富饶腹地",
+   BountifulHeartlandDesc$1: "相邻地块均为我方核心地块的每个核心地块，其人力、土地税和地块产出$1",
+   TextileProsperity: "织锦繁荣",
+   TextileProsperityDesc$1$2$3: "分配给$2的产能每单位提供 $1 地块产出（上限 $3）",
+   CharitableUnity: "义舍凝聚",
+   CharitableUnityDesc$1$2: "每个生产粮食的核心地块提供 $1 稳定度（上限 $2）",
 };

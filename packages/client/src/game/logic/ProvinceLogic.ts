@@ -259,6 +259,12 @@ export function getProvinceStability(province: Province, save: SaveGame): IValue
          getProvinceStat("cavalrySkill", province, save);
       breakdown.add.push({ name: ProvinceUpgrades.ExperiencedLeadership.name(), value: generalSkill });
    }
+   if (hasProvinceUpgrade("CharitableUnity", province, save)) {
+      const grainTileCount = countProvinceTiles({ core: true, goods: "grain" }, province, save);
+      if (grainTileCount > 0) {
+         breakdown.add.push({ name: ProvinceUpgrades.CharitableUnity.name(), value: Math.min(grainTileCount, 10) });
+      }
+   }
    for (const war of wars) {
       if (war.attacker === province) {
          // Here we should use `war.log.length`, instead of `war.log.length + 1`. Check the implementation of `calculateWarTotalStability`.

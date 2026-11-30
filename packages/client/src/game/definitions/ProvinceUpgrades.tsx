@@ -620,6 +620,18 @@ const _ProvinceUpgrades = {
       name: () => $t(L.AdministrativeExpansion),
       desc: () => $t(L.Gain$1GoverningCapacityWhenCoringATile, "3"),
    },
+   BountifulHeartland: {
+      name: () => $t(L.BountifulHeartland),
+      desc: () => $t(L.BountifulHeartlandDesc$1, "+15%"),
+   },
+   TextileProsperity: {
+      name: () => $t(L.TextileProsperity),
+      desc: () => $t(L.TextileProsperityDesc$1$2$3, "+1%", Goods.garments.name(), "+25%"),
+   },
+   CharitableUnity: {
+      name: () => $t(L.CharitableUnity),
+      desc: () => $t(L.CharitableUnityDesc$1$2, "+1", "+10"),
+   },
 } as const satisfies Record<string, IProvinceUpgrade>;
 
 export type ProvinceUpgrade = keyof typeof _ProvinceUpgrades;

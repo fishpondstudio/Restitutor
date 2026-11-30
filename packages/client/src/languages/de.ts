@@ -7036,4 +7036,10 @@ export const DE = {
    EstablishABoardOfArmyStores: "Eine Verwaltung für die Heeresvorräte einrichten",
    OurRankIs$1OrLower: "Unser Rang ist $1 oder niedriger",
    $1IsIn$2sRoster: "$1 gehört zum Gefolge von $2",
+   BountifulHeartland: "Ertragreiches Kernland",
+   BountifulHeartlandDesc$1: "$1 Mannstärke, Grundsteuer und Gebietsproduktion in jedem Kerngebiet, dessen Nachbargebiete alle unsere Kerngebiete sind",
+   TextileProsperity: "Wohlstand durch Textilien",
+   TextileProsperityDesc$1$2$3: "$1 Gebietsproduktion pro Einheit der für $2 zugewiesenen Produktionskapazität (bis zu $3)",
+   CharitableUnity: "Wohltätige Einigkeit",
+   CharitableUnityDesc$1$2: "$1 Stabilität für jedes Kerngebiet, das Getreide erzeugt (bis zu $2)",
 };

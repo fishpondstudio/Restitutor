@@ -259,6 +259,9 @@ function _getTileManpower(tile: Tile, save: SaveGame): IValueBreakdown {
          });
       }
    }
+   if (hasProvinceUpgrade("BountifulHeartland", data.province, save) && isHeartlandTile(tile, data.province, save)) {
+      breakdown.multiply.push({ name: ProvinceUpgrades.BountifulHeartland.name(), value: 0.15 });
+   }
    if (data.rebellion >= 10) {
       breakdown.multiply.push({ name: $t(L.Rebellion), value: -1 });
    }
@@ -591,6 +594,9 @@ function _getTileLandTax(tile: Tile, save: SaveGame): IValueBreakdown {
          });
       }
    }
+   if (hasProvinceUpgrade("BountifulHeartland", data.province, save) && isHeartlandTile(tile, data.province, save)) {
+      breakdown.multiply.push({ name: ProvinceUpgrades.BountifulHeartland.name(), value: 0.15 });
+   }
    if (data.autonomy > 0) {
       breakdown.multiply.push({ name: $t(L.Autonomy), value: -data.autonomy * 0.01 });
    }
@@ -684,6 +690,13 @@ function _getTileOutput(tile: Tile, save: SaveGame): IValueBreakdown {
          value: Math.min(capacity * 0.01, 0.25),
       });
    }
+   if (hasProvinceUpgrade("TextileProsperity", data.province, save)) {
+      const capacity = save.state.provinces[data.province]?.production.garments.capacity ?? 0;
+      breakdown.multiply.push({
+         name: ProvinceUpgrades.TextileProsperity.name(),
+         value: Math.min(capacity * 0.01, 0.25),
+      });
+   }
    if (
       hasProvinceUpgrade("DefensiveMobilization", data.province, save) &&
       save.state.wars.some((war) => war.defender === data.province && war.actualWarScore < war.requiredWarScore)
@@ -736,6 +749,9 @@ function _getTileOutput(tile: Tile, save: SaveGame): IValueBreakdown {
             value: frontierEdgeCount * 0.1,
          });
       }
+   }
+   if (hasProvinceUpgrade("BountifulHeartland", data.province, save) && isHeartlandTile(tile, data.province, save)) {
+      breakdown.multiply.push({ name: ProvinceUpgrades.BountifulHeartland.name(), value: 0.15 });
    }
    if (
       hasProvinceUpgrade("OpulentPortCities", data.province, save) &&
@@ -1147,6 +1163,14 @@ export function getFrontierEdgeCount(tile: Tile, save: SaveGame): number {
       }
    }
    return result;
+}
+
+export function isHeartlandTile(tile: Tile, province: Province, save: SaveGame): boolean {
+   if (!isCoreTile(tile, province, save)) {
+      return false;
+   }
+   const neighbors = MapGrid.getNeighbors(tileToPoint(tile));
+   return neighbors.length === 6 && neighbors.every((neighbor) => isCoreTile(pointToTile(neighbor), province, save));
 }
 
 export function isCoastal(tile: Tile): boolean {

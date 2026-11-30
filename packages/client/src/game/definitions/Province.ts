@@ -580,7 +580,7 @@ const _Province = {
       ],
       culture: "BaShu",
       religion: "Confucianism",
-      upgrades: [],
+      upgrades: ["BountifulHeartland", "TextileProsperity", "DefensiveMobilization"],
    },
    YuanShu: {
       code: "YU",
@@ -636,7 +636,7 @@ const _Province = {
       ],
       culture: "BaShu",
       religion: "Confucianism",
-      upgrades: [],
+      upgrades: ["CharitableUnity", "HighlandDevelopment", "MastersOfThePasses"],
    },
    ZhangYang: {
       code: "ZY",
