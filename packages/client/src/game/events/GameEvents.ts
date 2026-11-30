@@ -44,12 +44,14 @@ import { KongRongEvents } from "./ThreeKingdoms/KongRongEvents";
 import { LiJueEvents } from "./ThreeKingdoms/LiJueEvents";
 import { LiuBeiEvents } from "./ThreeKingdoms/LiuBeiEvents";
 import { LiuBiaoEvents } from "./ThreeKingdoms/LiuBiaoEvents";
+import { LiuZhangEvents } from "./ThreeKingdoms/LiuZhangEvents";
 import { LuBuEvents } from "./ThreeKingdoms/LuBuEvents";
 import { MaTengEvents } from "./ThreeKingdoms/MaTengEvents";
 import { SunCeEvents } from "./ThreeKingdoms/SunCeEvents";
 import { ThreeKingdomsMissionEvents } from "./ThreeKingdoms/ThreeKingdomsMissionEvents";
 import { YuanShaoEvents } from "./ThreeKingdoms/YuanShaoEvents";
 import { YuanShuEvents } from "./ThreeKingdoms/YuanShuEvents";
+import { ZhangLuEvents } from "./ThreeKingdoms/ZhangLuEvents";
 
 export const RomeEvents = {
    ...LugdunensisEvents,
@@ -101,11 +103,13 @@ export const ThreeKingdomsEvents = {
    ...LiJueEvents,
    ...LiuBeiEvents,
    ...LiuBiaoEvents,
+   ...LiuZhangEvents,
    ...LuBuEvents,
    ...MaTengEvents,
    ...SunCeEvents,
    ...YuanShaoEvents,
    ...YuanShuEvents,
+   ...ZhangLuEvents,
    ...ThreeKingdomsMissionEvents,
 } as const satisfies Record<string, IGameEventConfig>;
 

@@ -342,6 +342,13 @@ export function* governmentTierChecks(tier: GovernmentTier, province: Province, 
    (yield save.state.provinces[province]?.tier === tier)?.describe($t(L.OurRankIs$1, GovernmentTier[tier].name()));
 }
 
+export function* maxGovernmentTierChecks(max: GovernmentTier, province: Province, save: SaveGame): ConditionChecks {
+   const tier = save.state.provinces[province]?.tier;
+   (yield tier !== undefined && GovernmentTier[tier].slots <= GovernmentTier[max].slots)?.describe(
+      $t(L.OurRankIs$1OrLower, GovernmentTier[max].name()),
+   );
+}
+
 export function* minCoreTileChecks(minimum: number, province: Province, save: SaveGame): ConditionChecks {
    const tileCount = getProvinceCoreTilesCached(province, save).length;
    (yield tileCount >= minimum)?.describe(

@@ -208,7 +208,9 @@ export function* tkCharacterAffiliationChecks(
    save: SaveGame,
 ): ConditionChecks {
    (yield getTKCharacterProvince(character, save) === province)?.describe(
-      $t(L.$1IsInOurRoster, getTKCharacterName(character).fullName),
+      province === save.state.playerProvince
+         ? $t(L.$1IsInOurRoster, getTKCharacterName(character).fullName)
+         : $t(L.$1IsIn$2sRoster, getTKCharacterName(character).fullName, getProvinceName(province, save)),
    );
 }
 
