@@ -162,6 +162,9 @@ export function RebirthPage(): React.ReactNode {
                   allowDeselect={false}
                   data={Array.from(scenario.provinces)
                      .filter((p) => Province[p].upgrades.length > 0)
+                     .sort((a, b) => {
+                        return Province[a].name().localeCompare(Province[b].name());
+                     })
                      .map((p) => ({
                         value: p,
                         label: `${getProvinceName(p, G.save)}${isDemo && AlwaysFreeProvinces.has(p) ? "*" : ""}`,
