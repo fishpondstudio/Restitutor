@@ -6708,8 +6708,8 @@ export const ZH_TW = {
    $1IsIn$2sRoster: "$1 is in $2's roster",
    BountifulHeartland: "Bountiful Heartland",
    BountifulHeartlandDesc$1: "$1 Manpower, Land Tax and Tile Output on each core tile whose neighboring tiles are all our core tiles",
-   CharitableUnity: "Charitable Unity",
-   CharitableUnityDesc$1$2: "$1 Stability for each core tile producing Grain (up to $2)",
    TextileProsperity: "Textile Prosperity",
    TextileProsperityDesc$1$2$3: "$1 Tile Output per unit of production capacity allocated to $2 (up to $3)",
+   CharitableUnity: "Charitable Unity",
+   CharitableUnityDesc$1$2: "$1 Stability for each core tile producing Grain (up to $2)",
 };
