@@ -7042,4 +7042,103 @@ export const DE = {
    TextileProsperityDesc$1$2$3: "$1 Gebietsproduktion pro Einheit der für $2 zugewiesenen Produktionskapazität (bis zu $3)",
    CharitableUnity: "Wohltätige Einigkeit",
    CharitableUnityDesc$1$2: "$1 Stabilität für jedes Kerngebiet, das Getreide erzeugt (bis zu $2)",
+   TwoBannersInJincheng: "Zwei Banner in Jincheng",
+   TwoBannersInJinchengDesc:
+      "Auf dem Marsch nach Chang'an ging unseren Heeren das Korn aus. Nun sind sie zurück in Liang. Gesandte aus Ma Tengs Lager bringen Wein, um den Schwur unserer beiden Häuser zu erneuern. Vor dem Zelt fragen Qiang-Reiter von den Weiden am Tao, ob sie ihr Weideland mit Wuwei teilen sollen oder künftig allein unter unserem Banner reiten.",
+   RenewOurSwornOathWithMaTeng: "Unseren Schwur gegenüber Ma Teng erneuern",
+   MusterTheQiangRidersOfJincheng: "Die Qiang-Reiter von Jincheng aufbieten",
+   TheGatesOfWuwei: "Die Tore von Wuwei",
+   TheGatesOfWuweiDesc:
+      "Fünf Bezirke des Hexi-Korridors rechnen nun mit Jincheng ab. An den Westtoren warten Karawanen mit Jade und Wolle, während die Gutsbesitzer aus den Oasen ihr Silber zur Schätzung bringen. Auf den Weiden bieten die Pferdezüchter, die einst Ma Teng belieferten, Ersatzpferde und Reiter für unser nächstes Aufgebot an.",
+   TaxTheOasisEstatesAndCollectGateTolls: "Die Oasengüter besteuern und Torzoll erheben",
+   EnlistTheRemountBreedersOfHexi: "Die Pferdezüchter von Hexi anwerben",
+   ZhongYaosLetter: "Zhong Yaos Brief",
+   ZhongYaosLetterDesc:
+      "Ein Bote des Aufsehers der Hauptstadtregion, Zhong Yao, überbringt einen höflichen Brief und ein kaiserliches Siegel. Wir sollen die Fehden in Liang beenden und als Zeichen unseres guten Willens einen von Han Suis Söhnen zum Dienst an den Hof in Xu schicken. Unsere erfahrenen Hauptleute warnen: Sitzt erst ein Sohn hinter Cao Caos Mauern, werden wir nie wieder allein über unsere Speere gebieten.",
+   SendOurSonToTheCourtAtXu: "Unseren Sohn an den Hof in Xu schicken",
+   KeepOurKinWithinJincheng: "Unsere Familie in Jincheng behalten",
+   TheWeiValleyGranaries: "Die Kornspeicher im Tal des Wei",
+   TheWeiValleyGranariesDesc:
+      "Als unsere Reiter vor Jahren gegen Chang'an zogen, zwangen leere Kornwagen sie zur Umkehr. Heute unterstehen fünf Kreise im Tal des Wei unseren Schreibern, und ihre Ernte füllt die Speicher am Fluss. Unsere Quartiermeister wollen das Korn für das Feldheer in Säcke füllen lassen. Die Amtsleute bitten um Landvermesser, damit die vernachlässigten Güter wieder in die Steuerlisten kommen.",
+   FillOurArmyDepotsAlongTheWei: "Unsere Heeresspeicher am Wei füllen",
+   SurveyTheEstatesInOurNewCounties: "Die Güter in unseren neuen Kreisen vermessen",
+   StockadesOfTheHighPastures: "Palisaden auf den Hochweiden",
+   StockadesOfTheHighPasturesDesc:
+      "Fünf neue Palisadenwerke bewachen die Höhenpfade jenseits von Jincheng und Longxi. Hirten der Qiang haben ihre Herden hinter die äußeren Signaltürme getrieben. Für verbriefte Weiderechte wollen sie Reiter für unser Aufgebot stellen. Die Grenzhauptleute, die die Befestigungen errichtet haben, bitten darum, als Amtsleute zu bleiben und die Bezirke in unserem Namen zu verwalten.",
+   GrantPastureChartersToTheQiang: "Den Qiang Weiderechte verbriefen",
+   PutOurFrontierCaptainsInOffice: "Unsere Grenzhauptleute als Amtsleute einsetzen",
+   TheSaltPansOfHedong: "Die Salzgärten von Hedong",
+   TheSaltPansOfHedongDesc:
+      "Unsere Truppen haben den Gelben Fluss überquert und sind in fünf Bezirke von Hedong eingerückt. An den Salzwiesen reihen sich schon die Karren auf den Deichen, während die Fuhrleute auf ihre Steuerbelege warten. Die Fährleute, die unsere Vorhut über den Strom gebracht haben, bieten an, unsere Offiziere auszubilden und uns bei künftigen Übergängen zu führen.",
+   TaxTheSaltPansOfHedong: "Die Salzgärten von Hedong besteuern",
+   EnlistRiverBoatmenForOurArmies: "Flussschiffer für unsere Heere anwerben",
+   RumorsOfAWesternMarch: "Gerüchte über einen Marsch nach Westen",
+   RumorsOfAWesternMarchDesc:
+      "In Jincheng trifft die Nachricht ein, dass Cao Caos Heere östlich der Pässe Vorräte sammeln. Zehn Hauptleute aus dem Westen, darunter Yang Qiu, Cheng Yin und Hou Xuan, reiten in unseren Hof. Sie drängen auf einen Bund, ehe Cao Caos Vorhut den Wei erreicht. Unsere Schreiber raten, zuerst einen Gesandten zu schicken, damit wir keinen Krieg heraufbeschwören, der sich noch abwenden ließe.",
+   BindTheWesternCampsAgainstCaoCao: "Die westlichen Heerlager gegen Cao Cao vereinen",
+   SendEnvoysToSoundOutCaoCao: "Durch Gesandte Cao Caos Absichten erkunden",
+   TheBlottedLetter: "Der verschmierte Brief",
+   TheBlottedLetterDesc:
+      "Ein Bote aus Cao Caos Lager bringt Han Sui einen auf Seide geschriebenen Brief. Ganze Zeilen sind mit frischer Tusche unleserlich gemacht, als habe jemand geheime Abmachungen streichen wollen, bevor andere sie lesen. Schon tuscheln die Reiter vor unserem Zelt über unsere Unterredung zwischen den Linien. Rücken wir gleich aus, zieht das Misstrauen mit uns in die Schlacht. Bleiben wir, um unseren Namen reinzuwaschen, sind Cao Caos Erdwälle bis zum Morgen wieder ein Stück höher.",
+   PressTheAttackBeforeDoubtSpreads: "Angreifen, ehe das Misstrauen um sich greift",
+   HoldCampAndReassureOurCaptains: "Im Lager bleiben und unsere Hauptleute beruhigen",
+   ThirtyYearsInTheSaddle: "Dreißig Jahre im Sattel",
+   ThirtyYearsInTheSaddleDesc:
+      "Han Sui hat Dong Zhuo, Li Jue und die Hälfte der Fürsten der Han überlebt. Mehr als dreißig Jahre hat er Liangzhou gehalten. Nun heben seine Diener den eisenbeschlagenen Sattel vom Gestell neben der Tür und tragen sein Siegel hinaus. Im Hof warten die Ältesten von Jincheng und die Anführer der Qiang darauf, wer die Zügel in die Hand nimmt.",
+   OutOfThePasses: "Jenseits der Pässe",
+   OutOfThePassesDesc:
+      "Von Jincheng über Guanzhong und Hedong bis in die Zentralebene schicken die Kommandanturen, die einst den Heeren des Westens den Weg versperrten, ihre Register nun an uns. Die Ältesten bitten um einen Statthaltersitz im Osten, um unsere Herrschaft zu festigen. Unsere Hauptleute wollen die Aufgebote der Ebene neben unserer westlichen Reiterei ins Heer aufnehmen. Die Schreiber haben bereits Listen für die Schätzung der fruchtbaren Felder jenseits der Pässe angelegt.",
+   SeatAGovernorInTheEasternPlains: "Einen Statthalter in der östlichen Ebene einsetzen",
+   EnrollThePlainsLeviesInOurArmy: "Die Aufgebote der Ebene in unser Heer aufnehmen",
+   SurveyTheFieldsOfTheCentralPlains: "Die Felder der Zentralebene vermessen",
+   FourBrothersOfJiaozhou: "Vier Brüder in Jiaozhou",
+   FourBrothersOfJiaozhouDesc:
+      "Am Hof im Norden herrscht Aufruhr, der alte Inspektor ist erschlagen. Shi Xie hat seinen Brüdern Shi Yi, Shi Hui und Shi Wu die Verwaltung von Hepu, Jiuzhen und Nanhai übertragen. Wenn sein Wagen durch Luy Lâu fährt, künden Glocken und Klangsteine ihn an. Fremde Kaufleute gehen mit brennendem Räucherwerk neben den Rädern her. Unsere Schreiber warten auf Weisung: Sollen wir zuerst die Brüder im Amt bestätigen oder neue Kais öffnen, damit unsere Höfe und Werkstätten die Schiffe aus dem Südmeer beliefern können?",
+   ConfirmOurBrothersInTheirPosts: "Unsere Brüder im Amt bestätigen",
+   WelcomeTheSouthSeaMerchants: "Die Kaufleute vom Südmeer willkommen heißen",
+   ThePearlWharvesOfNanhai: "Die Perlenkais von Nanhai",
+   ThePearlWharvesOfNanhaiDesc:
+      "Fünf Küstenbezirke, die einst Liu Yao gehörten, fertigen ihre Ladungen nun unter unserem Siegel ab. An den Kais legen Perlentaucher und Gewürzhändler Frachtlisten vor: Elfenbein, Schildpatt und Duftholz von den heimischen Fanggründen und aus den Werkstätten. An den Flussmündungen bieten Schiffer und Fischer an, ihre Dörfer in die Listen einzutragen und ihre Mannschaften für Feldzüge entlang der Küste zu schulen.",
+   LicenseThePearlAndSpiceWharves: "Den Handel mit Perlen und Gewürzen an den Kais zulassen",
+   EnrollTheCoastalHouseholds: "Die Haushalte der Küste in die Listen aufnehmen",
+   ScholarsAtLuyLau: "Gelehrte in Luy Lâu",
+   ScholarsAtLuyLauDesc:
+      "Der Krieg in der Zentralebene hat viele Gelehrte über die Berge nach Süden getrieben. Yuan Hui, Xu Jing, Liu Ba und Dutzende andere gehen nun mit Schriftrollen im Ärmel durch die schattigen Gassen von Luy Lâu. Shi Xie selbst liest zwischen den Audienzen noch immer im Zuo Zhuan. Wir können Lehrhallen stiften, in denen sie die Jugend von Jiaozhou unterrichten, oder ihre Schreibpinsel gleich in den Dienst unserer Gesandtschaften und Amtsstuben nehmen.",
+   EndowLecturesOnTheClassics: "Unterricht in den Klassikern stiften",
+   EmployTheNorthernClerksAtCourt: "Die Schreiber aus dem Norden an den Hof holen",
+   NorthOfTheFiveRidges: "Nördlich der Fünf Bergrücken",
+   NorthOfTheFiveRidgesDesc:
+      "Unsere Truppen haben die Fünf Bergrücken überquert und sind in fünf Bezirke im Süden Jingzhous eingerückt. Wo Heere einst hintereinander durch die Felsengen marschierten, haben die Lastträger den Pfad schon glatt getreten. Die Amtsleute bitten uns, die Passwege für Kornwagen zu verbreitern. Die Hauptleute würden lieber die Bergdörfer an den Pässen zum Dienst heranziehen, um unsere Aufgebote im Norden zu verstärken.",
+   OpenTheRidgeRoadsToGrainCarts: "Die Passwege für Kornwagen öffnen",
+   RaiseLeviesAlongTheFiveRidges: "Ein Aufgebot an den Fünf Bergrücken ausheben",
+   TwoEnvoysInTheSouth: "Zwei Gesandte im Süden",
+   TwoEnvoysInTheSouthDesc:
+      "In derselben Woche legen zwei Boote an unserem Flusskai an. Mit dem einen kommt Lai Gong, den Liu Biao nach Süden geschickt hat, um Jiaozhou im Namen Jingzhous zu regieren. Das andere bringt ein Edikt von Cao Caos Hof in Xu. Es bestätigt Shi Xie als »General, der den Süden befriedet« und unterstellt ihm alle sieben Kommandanturen. Beide Gesandten warten in unserer Halle darauf, welches Siegel wir zuerst erheben.",
+   AcceptTheImperialSealFromXu: "Das kaiserliche Siegel aus Xu annehmen",
+   ReceiveLiuBiaosEnvoyInPeace: "Liu Biaos Gesandten in Frieden empfangen",
+   TheHighlandRoadToZangke: "Der Höhenweg nach Zangke",
+   TheHighlandRoadToZangkeDesc:
+      "Fünf Bezirke der südwestlichen Hochebene unterstehen nun unseren Beamten. Die Dorfvorsteher bringen Kupferbarren und Salzblöcke aus den Bergen herab. Ihre Kundschafter kennen jede Schlucht auf dem Weg nach Shu. Wir können Schreiber über die Bergwerke und Salzbrunnen setzen. Oder wir melden dem Hof, dass auf den Höhenwegen wieder Frieden herrscht, und holen die Bergführer ins Lager, um unsere Offiziere zu unterweisen.",
+   WorkTheHighlandMinesAndSaltWells: "Die Bergwerke und Salzbrunnen im Hochland bewirtschaften",
+   EnlistHillGuidesAndReportToCourt: "Bergführer anwerben und dem Hof Bericht erstatten",
+   TributeOfPearlsAndIvory: "Tribut aus Perlen und Elfenbein",
+   TributeOfPearlsAndIvoryDesc:
+      "Bu Zhi kommt aus Jiangdong, mit Truppen im Rücken und höflichen Briefen vom Hof der Sun. In unseren Speichern liegen Perlen, Eisvogelfedern, Hörner von Nashörnern, Dufthölzer und feine Stoffe aus dem Süden. Schicken wir eine reich beladene Karawane nach Norden, bleiben uns die Flotten von Jiangdong gewogen und die Seewege offen. Weisen wir Bu Zhi ab, bleibt das Geld bei uns, doch dann brauchen unsere Mauern frische Besatzungen.",
+   SendPearlsAndSpiceToJiangdong: "Perlen und Gewürze nach Jiangdong schicken",
+   TurnBuZhiAwayAndKeepOurCoin: "Bu Zhi abweisen und unser Geld behalten",
+   FromLuyLauToTheYangtze: "Von Luy Lâu zum Jangtse",
+   FromLuyLauToTheYangtzeDesc:
+      "Zehn Bezirke an Liu Yaos Südufer und die Häfen der Familie Sun stehen unter unserem Siegel. Eine Dschunke kann jetzt von Luy Lâu bis zur Mündung des Jangtse segeln, ohne ihre Flagge zu senken. Die Kaufleute bitten um das Recht, regelmäßig im Geleit an der Küste entlangzufahren. Die Schiffbaumeister wollen Holzlager an den Buchten anlegen und in den Werkstätten der Küste Rümpfe und Takelage fertigen lassen.",
+   CharterTheSouthernSeaLanes: "Handelsrechte für die südlichen Seewege vergeben",
+   BuildShipyardsAlongTheCoast: "Werften an der Küste errichten",
+   IncenseBesideTheCarriage: "Räucherwerk neben dem Wagen",
+   IncenseBesideTheCarriageDesc:
+      "Shi Xie ist in seinem neunzigsten Lebensjahr sanft entschlafen. Vier Jahrzehnte lang kannte Jiaozhou weder Hungersnot noch Bürgerkrieg. Gelehrte aus dem Norden, die Ältesten des Ortes und fremde Kaufleute säumen den Weg vor seiner Halle. Jeder trägt ein Räucherstäbchen, wie damals, als sie neben seinem Wagen hergingen. Sein Siegel liegt in Seide gehüllt für den nächsten Statthalter bereit.",
+   BurnIncenseForTheOldGovernor: "Räucherstäbchen für den alten Statthalter entzünden",
+   MasterOfTheSouthernRivers: "Herr der südlichen Flüsse",
+   MasterOfTheSouthernRiversDesc:
+      "Mit den Frachtlisten aus den südlichen Meeren treffen in Luy Lâu nun auch Register aus dem Bergland von Shu und den Städten an Jingzhous breiten Flüssen ein. Unsere ranghöchsten Offiziere drängen auf einen zweiten Regierungssitz am Jangtse. Die Ältesten bitten darum, die Bräuche jedes Volkes im Süden in unseren Gesetzen festzuhalten. Die Kaufmannsgilden schlagen ein ständiges Amt vor, das Fluss- und Seehandel unter einem Siegel vereint.",
+   SeatANorthernCourtOnTheYangtze: "Einen nördlichen Hof am Jangtse einrichten",
+   BindTheSouthernPeoplesUnderOurLaw: "Die Völker des Südens unter unserem Recht vereinen",
+   OpenABureauOfSouthernCommerce: "Ein Amt für den Handel im Süden einrichten",
 };

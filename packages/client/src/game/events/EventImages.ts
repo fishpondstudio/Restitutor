@@ -169,6 +169,10 @@ import TKDistrictIntegration from "../../assets/images/events/TKDistrictIntegrat
 import TKFrontierHorseFair from "../../assets/images/events/TKFrontierHorseFair.webp";
 import TKGaoShunFormationBreakers from "../../assets/images/events/TKGaoShunFormationBreakers.webp";
 import TKGirdleEdict from "../../assets/images/events/TKGirdleEdict.webp";
+import TKHanSuiBlottedLetter from "../../assets/images/events/TKHanSuiBlottedLetter.webp";
+import TKHanSuiIronSaddle from "../../assets/images/events/TKHanSuiIronSaddle.webp";
+import TKHanSuiJinchengOath from "../../assets/images/events/TKHanSuiJinchengOath.webp";
+import TKHanSuiWesternLeague from "../../assets/images/events/TKHanSuiWesternLeague.webp";
 import TKHexiRelay from "../../assets/images/events/TKHexiRelay.webp";
 import TKImperialSealPledge from "../../assets/images/events/TKImperialSealPledge.webp";
 import TKJiangdongSuccession from "../../assets/images/events/TKJiangdongSuccession.webp";
@@ -203,6 +207,10 @@ import TKRiverPortCommerce from "../../assets/images/events/TKRiverPortCommerce.
 import TKRuxuLanding from "../../assets/images/events/TKRuxuLanding.webp";
 import TKScholarlyPatronage from "../../assets/images/events/TKScholarlyPatronage.webp";
 import TKShentingDuel from "../../assets/images/events/TKShentingDuel.webp";
+import TKShiXieIncenseMourning from "../../assets/images/events/TKShiXieIncenseMourning.webp";
+import TKShiXieLuyLauProcession from "../../assets/images/events/TKShiXieLuyLauProcession.webp";
+import TKShiXieSouthernTribute from "../../assets/images/events/TKShiXieSouthernTribute.webp";
+import TKShiXieTwoEnvoys from "../../assets/images/events/TKShiXieTwoEnvoys.webp";
 import TKSouthernConsolidation from "../../assets/images/events/TKSouthernConsolidation.webp";
 import TKTanStreamLeap from "../../assets/images/events/TKTanStreamLeap.webp";
 import TKThroneAtShouchun from "../../assets/images/events/TKThroneAtShouchun.webp";
@@ -249,6 +257,73 @@ interface IEventImage extends ImageWithCredit {
 }
 
 export const EventImage = {
+   TKHanSuiJinchengOath: {
+      scenario: "ThreeKingdoms194",
+      url: TKHanSuiJinchengOath,
+      credit: "This image is upscaled, reconstructed or assisted by AI-powered models",
+      keywords: ["ThreeKingdoms", "HanSui", "Jincheng", "Liang", "Oath", "Wine", "Qiang", "Horsemen", "Camp"],
+   },
+   TKHanSuiWesternLeague: {
+      scenario: "ThreeKingdoms194",
+      url: TKHanSuiWesternLeague,
+      credit: "This image is upscaled, reconstructed or assisted by AI-powered models",
+      keywords: [
+         "ThreeKingdoms",
+         "HanSui",
+         "Jincheng",
+         "WesternLeague",
+         "Cavalry",
+         "Captains",
+         "Fortress",
+         "Mobilization",
+      ],
+   },
+   TKHanSuiBlottedLetter: {
+      scenario: "ThreeKingdoms194",
+      url: TKHanSuiBlottedLetter,
+      credit: "This image is upscaled, reconstructed or assisted by AI-powered models",
+      keywords: ["ThreeKingdoms", "HanSui", "BlottedLetter", "SilkLetter", "Camp", "Suspicion", "Dawn", "Lamp"],
+   },
+   TKHanSuiIronSaddle: {
+      scenario: "ThreeKingdoms194",
+      url: TKHanSuiIronSaddle,
+      credit: "This image is upscaled, reconstructed or assisted by AI-powered models",
+      keywords: ["ThreeKingdoms", "HanSui", "Jincheng", "Saddle", "Seal", "Mourning", "Succession", "Qiang"],
+   },
+   TKShiXieLuyLauProcession: {
+      scenario: "ThreeKingdoms194",
+      url: TKShiXieLuyLauProcession,
+      credit: "This image is upscaled, reconstructed or assisted by AI-powered models",
+      keywords: [
+         "ThreeKingdoms",
+         "ShiXie",
+         "Jiaozhou",
+         "LuyLau",
+         "Carriage",
+         "Procession",
+         "Incense",
+         "Bells",
+         "Merchants",
+      ],
+   },
+   TKShiXieTwoEnvoys: {
+      scenario: "ThreeKingdoms194",
+      url: TKShiXieTwoEnvoys,
+      credit: "This image is upscaled, reconstructed or assisted by AI-powered models",
+      keywords: ["ThreeKingdoms", "ShiXie", "Jiaozhou", "Envoys", "Diplomacy", "Edict", "Seal", "River"],
+   },
+   TKShiXieSouthernTribute: {
+      scenario: "ThreeKingdoms194",
+      url: TKShiXieSouthernTribute,
+      credit: "This image is upscaled, reconstructed or assisted by AI-powered models",
+      keywords: ["ThreeKingdoms", "ShiXie", "BuZhi", "Tribute", "Pearls", "Ivory", "KingfisherFeathers", "Diplomacy"],
+   },
+   TKShiXieIncenseMourning: {
+      scenario: "ThreeKingdoms194",
+      url: TKShiXieIncenseMourning,
+      credit: "This image is upscaled, reconstructed or assisted by AI-powered models",
+      keywords: ["ThreeKingdoms", "ShiXie", "Jiaozhou", "LuyLau", "Mourning", "Incense", "Carriage", "Seal"],
+   },
    TKReliefForXu: {
       scenario: "ThreeKingdoms194",
       url: TKReliefForXu,

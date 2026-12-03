@@ -40,6 +40,7 @@ import { SyriaJudeaEvents } from "./Rome/SyriaJudeaEvents";
 import { TarraconensisEvents } from "./Rome/TarraconensisEvents";
 import { ThraciaEvents } from "./Rome/ThraciaEvents";
 import { GongsunZanEvents } from "./ThreeKingdoms/GongsunZanEvents";
+import { HanSuiEvents } from "./ThreeKingdoms/HanSuiEvents";
 import { KongRongEvents } from "./ThreeKingdoms/KongRongEvents";
 import { LiJueEvents } from "./ThreeKingdoms/LiJueEvents";
 import { LiuBeiEvents } from "./ThreeKingdoms/LiuBeiEvents";
@@ -47,6 +48,7 @@ import { LiuBiaoEvents } from "./ThreeKingdoms/LiuBiaoEvents";
 import { LiuZhangEvents } from "./ThreeKingdoms/LiuZhangEvents";
 import { LuBuEvents } from "./ThreeKingdoms/LuBuEvents";
 import { MaTengEvents } from "./ThreeKingdoms/MaTengEvents";
+import { ShiXieEvents } from "./ThreeKingdoms/ShiXieEvents";
 import { SunCeEvents } from "./ThreeKingdoms/SunCeEvents";
 import { ThreeKingdomsMissionEvents } from "./ThreeKingdoms/ThreeKingdomsMissionEvents";
 import { YuanShaoEvents } from "./ThreeKingdoms/YuanShaoEvents";
@@ -99,6 +101,7 @@ export const RomeEvents = {
 
 export const ThreeKingdomsEvents = {
    ...GongsunZanEvents,
+   ...HanSuiEvents,
    ...KongRongEvents,
    ...LiJueEvents,
    ...LiuBeiEvents,
@@ -106,6 +109,7 @@ export const ThreeKingdomsEvents = {
    ...LiuZhangEvents,
    ...LuBuEvents,
    ...MaTengEvents,
+   ...ShiXieEvents,
    ...SunCeEvents,
    ...YuanShaoEvents,
    ...YuanShuEvents,

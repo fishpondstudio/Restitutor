@@ -6712,4 +6712,102 @@ export const ZH_TW = {
    TextileProsperityDesc$1$2$3: "$1 Tile Output per unit of production capacity allocated to $2 (up to $3)",
    CharitableUnity: "Charitable Unity",
    CharitableUnityDesc$1$2: "$1 Stability for each core tile producing Grain (up to $2)",
+   TwoBannersInJincheng: "Two Banners in Jincheng",
+   TwoBannersInJinchengDesc:
+      "Our armies are back in Liang after the march on Chang'an ran short of grain. Envoys from Ma Teng's camp bring wine to renew the sworn oath between our two houses. Outside the tent, Qiang horsemen from the Tao River pastures ask whether they are to share their grazing grounds with Wuwei or ride under our banner alone.",
+   RenewOurSwornOathWithMaTeng: "Renew our sworn oath with Ma Teng",
+   MusterTheQiangRidersOfJincheng: "Muster the Qiang riders of Jincheng",
+   TheGatesOfWuwei: "The Gates of Wuwei",
+   TheGatesOfWuweiDesc:
+      "Five districts of the Hexi Corridor now send their tallies to Jincheng. Caravans carrying jade and wool wait at the western gates while the oasis estates bring silver for assessment. Along the pastures, horse breeders who once sold to Ma Teng offer to supply remounts and riders for our next levy.",
+   TaxTheOasisEstatesAndCollectGateTolls: "Tax the oasis estates and collect gate tolls",
+   EnlistTheRemountBreedersOfHexi: "Enlist the remount breeders of Hexi",
+   ZhongYaosLetter: "Zhong Yao's Letter",
+   ZhongYaosLetterDesc:
+      "A courier from the Director of Retainers, Zhong Yao, arrives with a polite letter and an imperial seal. He urges us to end our quarrels in Liang and send one of Han Sui's sons to serve at the court in Xu as a token of good faith. Our senior captains warn that once a son sits behind Cao Cao's walls, our spears will never be wholly our own.",
+   SendOurSonToTheCourtAtXu: "Send our son to the court at Xu",
+   KeepOurKinWithinJincheng: "Keep our kin within Jincheng",
+   TheWeiValleyGranaries: "The Wei Valley Granaries",
+   TheWeiValleyGranariesDesc:
+      "When our horsemen rode toward Chang'an years ago, empty grain carts drove them home. Now five counties of the Wei valley answer to our clerks, and their harvest fills the storehouses along the river. Our quartermasters want the grain packed for the field army; the magistrates ask for surveyors to bring the neglected estates back onto the tax rolls.",
+   FillOurArmyDepotsAlongTheWei: "Fill our army depots along the Wei",
+   SurveyTheEstatesInOurNewCounties: "Survey the estates in our new counties",
+   StockadesOfTheHighPastures: "Stockades of the High Pastures",
+   StockadesOfTheHighPasturesDesc:
+      "Five new stockades now guard the highland trails beyond Jincheng and Longxi. Qiang herders have driven their flocks inside the outer beacons and offer mounted men for the levy in return for pasture charters. The frontier captains who raised the walls ask to stay on as magistrates and hold the districts in our name.",
+   GrantPastureChartersToTheQiang: "Grant pasture charters to the Qiang",
+   PutOurFrontierCaptainsInOffice: "Put our frontier captains in office",
+   TheSaltPansOfHedong: "The Salt Pans of Hedong",
+   TheSaltPansOfHedongDesc: "Our banners have crossed the Yellow River into five districts of Hedong. At the salt marshes, carts already line the dykes waiting for tax tallies. Along the river bends, ferrymen who brought our vanguard over the current offer to train our officers and guide future crossings.",
+   TaxTheSaltPansOfHedong: "Tax the salt pans of Hedong",
+   EnlistRiverBoatmenForOurArmies: "Enlist river boatmen for our armies",
+   RumorsOfAWesternMarch: "Rumors of a Western March",
+   RumorsOfAWesternMarchDesc:
+      "Word reaches Jincheng that Cao Cao's armies are gathering provisions east of the passes. Ten western captains—Yang Qiu, Cheng Yin, Hou Xuan and their peers—ride into our courtyard and urge us to swear a league before Cao Cao's vanguard reaches the Wei. Our clerks advise sending an envoy first, lest we draw a war we might still turn aside.",
+   BindTheWesternCampsAgainstCaoCao: "Bind the western camps against Cao Cao",
+   SendEnvoysToSoundOutCaoCao: "Send envoys to sound out Cao Cao",
+   TheBlottedLetter: "The Blotted Letter",
+   TheBlottedLetterDesc:
+      "A messenger from Cao Cao's lines delivers a silk letter addressed to Han Sui. Whole lines are smeared through with fresh ink, as though someone had scratched out secret terms before letting others read it. Outside our tent, riders are already muttering about our parley across the lines. If we march at once, doubt will follow us into battle; if we halt to clear our name, Cao Cao's earthworks will grow higher by morning.",
+   PressTheAttackBeforeDoubtSpreads: "Press the attack before doubt spreads",
+   HoldCampAndReassureOurCaptains: "Hold camp and reassure our captains",
+   ThirtyYearsInTheSaddle: "Thirty Years in the Saddle",
+   ThirtyYearsInTheSaddleDesc:
+      "Han Sui has outlived Dong Zhuo, Li Jue, and half the lords of the Han, holding Liangzhou for more than thirty years. Now his attendants lift the iron-mounted saddle from the rack by his door and carry out his seal. The elders of Jincheng and the Qiang chieftains wait in the courtyard to see whose hand will take the reins.",
+   OutOfThePasses: "Out of the Passes",
+   OutOfThePassesDesc:
+      "From Jincheng across Guanzhong and Hedong to the Central Plains, the commanderies that once barred the western armies now send their registers to us. The elders ask for a governor's seat in the east to anchor our rule. Our captains want the plains levies enrolled beside our western horse, while the clerks have drawn up rolls to assess the rich fields beyond the passes.",
+   SeatAGovernorInTheEasternPlains: "Seat a governor in the eastern plains",
+   EnrollThePlainsLeviesInOurArmy: "Enroll the plains levies in our army",
+   SurveyTheFieldsOfTheCentralPlains: "Survey the fields of the Central Plains",
+   FourBrothersOfJiaozhou: "Four Brothers of Jiaozhou",
+   FourBrothersOfJiaozhouDesc:
+      "With the northern court in turmoil and the old inspector slain, Shi Xie has set his brothers Shi Yi, Shi Hui, and Shi Wu over Hepu, Jiuzhen, and Nanhai. When his carriage passes through Luy Lâu, bells and chimes sound ahead while foreign merchants walk beside the wheels burning incense. Our clerks await orders on whether to confirm the brothers in their posts first or open new quays so our farms and workshops can supply the South Sea ships.",
+   ConfirmOurBrothersInTheirPosts: "Confirm our brothers in their posts",
+   WelcomeTheSouthSeaMerchants: "Welcome the South Sea merchants",
+   ThePearlWharvesOfNanhai: "The Pearl Wharves of Nanhai",
+   ThePearlWharvesOfNanhaiDesc:
+      "Five coastal districts once held by Liu Yao now clear their cargoes under our seal. At the wharves, pearl divers and spice factors bring manifests of ivory, tortoiseshell, and scented wood from local beds and workshops. Along the estuaries, boatmen and fishermen offer to enroll their villages and drill their crews for coastal campaigns.",
+   LicenseThePearlAndSpiceWharves: "License the pearl and spice wharves",
+   EnrollTheCoastalHouseholds: "Enroll the coastal households",
+   ScholarsAtLuyLau: "Scholars at Luy Lâu",
+   ScholarsAtLuyLauDesc:
+      "War in the Central Plains has driven learned men south over the mountains—Yuan Hui, Xu Jing, Liu Ba, and dozens more now walk the shaded lanes of Luy Lâu with scrolls tucked in their sleeves. Shi Xie still reads the Zuo Zhuan between audiences. We can endow halls where they may lecture to the youths of Jiaozhou, or bring their brushes directly into our diplomatic and civil offices.",
+   EndowLecturesOnTheClassics: "Endow lectures on the Classics",
+   EmployTheNorthernClerksAtCourt: "Employ the northern clerks at court",
+   NorthOfTheFiveRidges: "North of the Five Ridges",
+   NorthOfTheFiveRidgesDesc:
+      "Our banners have crossed the Five Ridges into five districts of southern Jingzhou. Porters are already wearing a smooth track through the stone defiles where armies once marched single file. The magistrates ask us to widen the pass roads for grain carts; the captains would rather enroll the mountain villages along the passes to swell our northern levies.",
+   OpenTheRidgeRoadsToGrainCarts: "Open the ridge roads to grain carts",
+   RaiseLeviesAlongTheFiveRidges: "Raise levies along the Five Ridges",
+   TwoEnvoysInTheSouth: "Two Envoys in the South",
+   TwoEnvoysInTheSouthDesc:
+      "Two boats tie up at our river quay in the same week. One carries Lai Gong, sent south by Liu Biao to govern Jiaozhou in Jingzhou's name. The other brings an edict from Cao Cao's court at Xu confirming Shi Xie as General Who Pacifies the South and granting him oversight of all seven commanderies. Both envoys wait in our hall to see which seal we raise first.",
+   AcceptTheImperialSealFromXu: "Accept the imperial seal from Xu",
+   ReceiveLiuBiaosEnvoyInPeace: "Receive Liu Biao's envoy in peace",
+   TheHighlandRoadToZangke: "The Highland Road to Zangke",
+   TheHighlandRoadToZangkeDesc:
+      "Five districts of the southwestern plateau now answer to our officials. Local headmen bring copper ingots and blocks of salt down from the hills, while their scouts know every gorge leading toward Shu. We can set clerks over the mines and salt wells, or report our pacification of the highland roads to the court and bring the hill guides into camp to instruct our officers.",
+   WorkTheHighlandMinesAndSaltWells: "Work the highland mines and salt wells",
+   EnlistHillGuidesAndReportToCourt: "Enlist hill guides and report to court",
+   TributeOfPearlsAndIvory: "Tribute of Pearls and Ivory",
+   TributeOfPearlsAndIvoryDesc:
+      "Bu Zhi arrives from Jiangdong with troops at his back and polite letters from the Sun court. Our storehouses hold pearls, kingfisher feathers, rhinoceros horn, scented woods, and fine southern cloth. A rich caravan sent north will keep Jiangdong's fleets friendly and our sea lanes open; turning Bu Zhi away keeps our coin at home, though our walls will need fresh garrisons.",
+   SendPearlsAndSpiceToJiangdong: "Send pearls and spice to Jiangdong",
+   TurnBuZhiAwayAndKeepOurCoin: "Turn Bu Zhi away and keep our coin",
+   FromLuyLauToTheYangtze: "From Luy Lâu to the Yangtze",
+   FromLuyLauToTheYangtzeDesc:
+      "With ten districts of Liu Yao's southern shore and the harbors of the Sun clan under our seal, a single junk can now sail from Luy Lâu to the mouth of the Yangtze without lowering its flag. Merchants ask for a charter to run regular coastal convoys; master shipwrights offer to lay down timber yards along the bays and turn the coastal workshops to building hulls and rigging.",
+   CharterTheSouthernSeaLanes: "Charter the southern sea lanes",
+   BuildShipyardsAlongTheCoast: "Build shipyards along the coast",
+   IncenseBesideTheCarriage: "Incense Beside the Carriage",
+   IncenseBesideTheCarriageDesc:
+      "Shi Xie has passed quietly in his ninetieth year, after four decades in which Jiaozhou knew neither famine nor civil war. Scholars from the north, local elders, and foreign merchants line the road outside his hall, each carrying a stick of incense as they once did beside his carriage. His seal lies wrapped in silk for the next governor.",
+   BurnIncenseForTheOldGovernor: "Burn incense for the old governor",
+   MasterOfTheSouthernRivers: "Master of the Southern Rivers",
+   MasterOfTheSouthernRiversDesc:
+      "Registers from the hills of Shu and the broad river towns of Jingzhou now arrive at Luy Lâu alongside manifests from the southern seas. Our senior officers urge us to establish a second seat on the Yangtze; the elders ask that the customs of every southern people be written into our laws; and the merchant guilds propose a permanent bureau to bind river and ocean trade under one seal.",
+   SeatANorthernCourtOnTheYangtze: "Seat a northern court on the Yangtze",
+   BindTheSouthernPeoplesUnderOurLaw: "Bind the southern peoples under our law",
+   OpenABureauOfSouthernCommerce: "Open a bureau of southern commerce",
 };
