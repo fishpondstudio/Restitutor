@@ -543,7 +543,7 @@ const _Province = {
       tiles: [14942294, 14942295, 15007829, 15007830, 15007831],
       culture: "CentralHan",
       religion: "Confucianism",
-      upgrades: ["StableRecruitment", "ExpandedDiplomacy", "TriumphalUnity"],
+      upgrades: ["StableRecruitment", "FriendlyCommerce", "TriumphalUnity"],
    },
    LiuBiao: {
       code: "LP",
@@ -580,7 +580,7 @@ const _Province = {
       ],
       culture: "BaShu",
       religion: "Confucianism",
-      upgrades: ["BountifulHeartland", "TextileProsperity", "DefensiveMobilization"],
+      upgrades: ["BountifulHeartland", "TextileProsperity", "HillfortBastion"],
    },
    YuanShu: {
       code: "YU",
@@ -669,7 +669,7 @@ const _Province = {
       tiles: [15073363, 15073364, 15138899, 15138900, 15204435, 15204436, 15269971],
       culture: "CentralHan",
       religion: "Confucianism",
-      upgrades: ["ConfucianScholarship", "ExpandedDiplomacy", "PeacefulRenown"],
+      upgrades: ["ConfucianScholarship", "ProductiveInvestment", "PeacefulRenown"],
    },
    HanSui: {
       code: "HS",
@@ -682,7 +682,7 @@ const _Province = {
       ],
       culture: "Liangzhou",
       religion: "Confucianism",
-      upgrades: [],
+      upgrades: ["MulticulturalArmy", "CrossroadsCommerce", "MercantileLogistics"],
    },
    ShiXie: {
       code: "SS",
@@ -696,7 +696,7 @@ const _Province = {
       ],
       culture: "Jiaozhi",
       religion: "Confucianism",
-      upgrades: [],
+      upgrades: ["MaritimeProsperity", "CulturalIntegration", "CoastalAdministration"],
    },
    ZhangYan: {
       code: "ZN",
