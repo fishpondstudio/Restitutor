@@ -236,7 +236,7 @@ export function DiplomacyPage({ province }: { province: Province }): React.React
                               disabled={!effect}
                               label={() => (
                                  <>
-                                    {$t(L.CasusBelliEffect)} {effect?.()}
+                                    {$t(L.CasusBelliEffect)} {effect?.(G.save)}
                                  </>
                               )}
                            >

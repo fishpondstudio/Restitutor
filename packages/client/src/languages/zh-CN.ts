@@ -6677,4 +6677,6 @@ export const ZH_CN = {
    SeatANorthernCourtOnTheYangtze: "北上长江，另设治所",
    BindTheSouthernPeoplesUnderOurLaw: "立法以统南方各族",
    OpenABureauOfSouthernCommerce: "设署统管南方商贸",
+   CasusBelliImperialMandate: "奉旨讨贼",
+   Gain$1$2AfterDeclaringWar: "宣战后获得$1$2",
 };

@@ -7141,4 +7141,6 @@ export const DE = {
    SeatANorthernCourtOnTheYangtze: "Einen nördlichen Hof am Jangtse einrichten",
    BindTheSouthernPeoplesUnderOurLaw: "Die Völker des Südens unter unserem Recht vereinen",
    OpenABureauOfSouthernCommerce: "Ein Amt für den Handel im Süden einrichten",
+   CasusBelliImperialMandate: "Kaiserliches Mandat",
+   Gain$1$2AfterDeclaringWar: "Nach einer Kriegserklärung $1 $2 erhalten",
 };

@@ -28,7 +28,7 @@ export function AdoptClientCauseModal({ province }: { province: Province }): Rea
          <div className="box m10">
             {casusBellis.map((cb) => (
                <div key={`${cb.province}:${cb.casusBelli}`} className="row m10">
-                  <FloatingTip label={() => CasusBelli[cb.casusBelli].effect?.()}>
+                  <FloatingTip label={() => CasusBelli[cb.casusBelli].effect?.(G.save)}>
                      <div className="f1">
                         <div>
                            {renderMarkup(`<Province>${cb.province}</Province>`)} ·{" "}

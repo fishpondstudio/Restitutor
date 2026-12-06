@@ -7023,4 +7023,6 @@ export const EN = {
    SeatANorthernCourtOnTheYangtze: "Seat a northern court on the Yangtze",
    BindTheSouthernPeoplesUnderOurLaw: "Bind the southern peoples under our law",
    OpenABureauOfSouthernCommerce: "Open a bureau of southern commerce",
+   CasusBelliImperialMandate: "Imperial Mandate",
+   Gain$1$2AfterDeclaringWar: "Gain $1 $2 after declaring war",
 };

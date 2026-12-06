@@ -56,7 +56,7 @@ export function ThirdCenturyCrisisPage(): React.ReactNode {
          ))}
          <div className="box m10">
             <div className="h3">{$t(L.$1CasusBelli, CasusBelli.ContestedImperium.name())}</div>
-            <div className="m10 text-sm">{CasusBelli.ContestedImperium.effect?.()}</div>
+            <div className="m10 text-sm">{CasusBelli.ContestedImperium.effect?.(G.save)}</div>
          </div>
          <div className="h1">{TimedActions.ThirdCenturyCrisisConversion.name()}</div>
          <div className="m10">

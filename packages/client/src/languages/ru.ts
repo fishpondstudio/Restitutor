@@ -6954,4 +6954,6 @@ export const RU = {
    SeatANorthernCourtOnTheYangtze: "Учредить северный двор на Янцзы",
    BindTheSouthernPeoplesUnderOurLaw: "Объединить южные народы под общим законом",
    OpenABureauOfSouthernCommerce: "Открыть палату южной торговли",
+   CasusBelliImperialMandate: "Императорский мандат",
+   Gain$1$2AfterDeclaringWar: "Получить $1 $2 после объявления войны",
 };

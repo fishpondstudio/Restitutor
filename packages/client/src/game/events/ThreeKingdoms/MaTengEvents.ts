@@ -87,7 +87,7 @@ export const MaTengEvents = {
          {
             label: () => $t(L.PledgeOurArmsAgainstCaoCao),
             resources: { consulPoint: 2 },
-            casusBelli: { CaoCao: { casusBelli: "PublicEnemy", duration: 60 } },
+            casusBelli: { CaoCao: { casusBelli: "ImperialMandate", duration: 60 } },
          },
          {
             label: () => $t(L.KeepOurPeaceWithCaoCao),

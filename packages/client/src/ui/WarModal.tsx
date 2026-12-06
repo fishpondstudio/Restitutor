@@ -254,7 +254,7 @@ export function WarModal({ war }: { war: IWar }): React.ReactNode {
                <div className="h1">{$t(L.CasusBelli)}</div>
                <FloatingTip
                   disabled={!CasusBelli[war.casusBelli].effect}
-                  label={() => CasusBelli[war.casusBelli].effect?.()}
+                  label={() => CasusBelli[war.casusBelli].effect?.(G.save)}
                >
                   <div className="mx10 my5">{CasusBelli[war.casusBelli].name()}</div>
                </FloatingTip>

@@ -95,7 +95,7 @@ export function DeclareWarPage({ province }: { province: Province }): React.Reac
          });
       };
    }, [province, selectedTiles, warGoalTiles]);
-   const effect = CasusBelli[selectedCasusBelli].effect?.();
+   const effect = CasusBelli[selectedCasusBelli].effect?.(G.save);
    if (!relation) {
       return null;
    }

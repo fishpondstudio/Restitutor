@@ -1,8 +1,10 @@
 import { $t, L } from "../../utils/i18n";
+import type { SaveGame } from "../GameState";
+import { getResourceName } from "./ProvinceResources";
 
 export interface ICasusBelliConfig {
    name: () => string;
-   effect?: () => string;
+   effect?: (save: SaveGame) => string;
 }
 
 export const _CasusBelli = {
@@ -36,6 +38,10 @@ export const _CasusBelli = {
    PublicEnemy: {
       name: () => $t(L.PublicEnemy),
       effect: () => $t(L.$1WarPowerFor$2YearsAfterDeclaringWar, "+20%", "2"),
+   },
+   ImperialMandate: {
+      name: () => $t(L.CasusBelliImperialMandate),
+      effect: (save) => $t(L.Gain$1$2AfterDeclaringWar, "+1", getResourceName("consulPoint", save.state.scenario)),
    },
    Reconquista: {
       name: () => $t(L.Reconquista),

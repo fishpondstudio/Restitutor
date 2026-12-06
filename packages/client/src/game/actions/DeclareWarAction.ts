@@ -21,6 +21,7 @@ import {
 import { hasLegacyUpgrade } from "../logic/LegacyUpgradeLogic";
 import { addModifier } from "../logic/ModifierLogic";
 import { addProvinceStat, getProvinceName } from "../logic/ProvinceLogic";
+import { addProvinceResource } from "../logic/ResourceLogic";
 import { requirePeaceBetweenChecks } from "../logic/TreatyLogic";
 import {
    getWarCoalitions,
@@ -255,6 +256,9 @@ export function doOneTimeConsequences(
             save,
          });
       }
+   }
+   if (casusBelli === "ImperialMandate") {
+      addProvinceResource("consulPoint", 1, attacker, save);
    }
    if (casusBelli === "HumiliateRival") {
       addModifier({
