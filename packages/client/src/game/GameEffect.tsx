@@ -71,7 +71,7 @@ export function getGameEffectDesc(effect: IGameEffect, province: Province, save:
             <div key={upgrade}>
                {$t(L.Enact$1, ProvinceUpgrades[upgrade].name())}
                {ProvinceUpgrades[upgrade].desc && (
-                  <div className="text-dimmed text-xs">{ProvinceUpgrades[upgrade].desc()}</div>
+                  <div className="text-dimmed text-xs">{ProvinceUpgrades[upgrade].desc(save)}</div>
                )}
             </div>
          ))}

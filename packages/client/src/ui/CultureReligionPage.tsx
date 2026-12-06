@@ -544,7 +544,7 @@ function IslamicReligionComp(): React.ReactNode {
             {IslamicPolicies.map((policy) => (
                <div className="m10 row" key={policy}>
                   <div className="f1">
-                     <FloatingTip label={() => getProvinceUpgradeDesc(policy)}>
+                     <FloatingTip label={() => getProvinceUpgradeDesc(policy, G.save)}>
                         <div>{ProvinceUpgrades[policy].name()}</div>
                      </FloatingTip>
                   </div>
@@ -554,7 +554,7 @@ function IslamicReligionComp(): React.ReactNode {
                      tooltip={(element) => (
                         <>
                            <div className="h2">{ProvinceUpgrades[policy].name()}</div>
-                           <div className="m10">{getProvinceUpgradeDesc(policy)}</div>
+                           <div className="m10">{getProvinceUpgradeDesc(policy, G.save)}</div>
                            {element}
                         </>
                      )}

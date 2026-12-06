@@ -615,7 +615,7 @@ const _Province = {
       ],
       culture: "NorthernHan",
       religion: "Confucianism",
-      upgrades: [],
+      upgrades: ["HighlandRecruitment", "LittoralRevenues", "HarbourAdministration"],
    },
    TaoQian: {
       code: "TQ",
@@ -718,7 +718,7 @@ const _Province = {
       ],
       culture: "WuYue",
       religion: "Confucianism",
-      upgrades: [],
+      upgrades: ["CohesiveTaxation", "InlandAdministration", "DefensiveMandate"],
    },
    LuBu: {
       code: "LV",

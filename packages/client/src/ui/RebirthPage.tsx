@@ -235,7 +235,7 @@ export function RebirthPage(): React.ReactNode {
                   {idx > 0 && <div className="divider" />}
                   <div className="mx10 my5">
                      <div>{ProvinceUpgrades[upgrade].name()}</div>
-                     <div className="text-dimmed text-sm">{getProvinceUpgradeDesc(upgrade)}</div>
+                     <div className="text-dimmed text-sm">{getProvinceUpgradeDesc(upgrade, G.save)}</div>
                   </div>
                </Fragment>
             ))}

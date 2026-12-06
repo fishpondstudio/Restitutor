@@ -5,14 +5,14 @@ import type { ICondition } from "../actions/GameAction";
 import type { SaveGame } from "../GameState";
 import { Buildings } from "./Building";
 import { Culture } from "./Culture";
-import { Goods } from "./Goods";
 import { type IBaseModifier, type Modifier, modifierToString } from "./Modifier";
 import type { Province } from "./Province";
+import { getResourceName } from "./ProvinceResources";
 import { TimedActions } from "./TimedAction";
 
 export interface IProvinceUpgrade {
    name: () => string;
-   desc?: () => string;
+   desc?: (save: SaveGame) => string;
    modifiers?: Partial<Record<Modifier, IBaseModifier>>;
 }
 
@@ -171,7 +171,8 @@ const _ProvinceUpgrades = {
    },
    ChristianFervor: {
       name: () => $t(L.ChristianFervor),
-      desc: () => $t(L.ChristianFervorDesc),
+      desc: (save) =>
+         $t(L.$1$2PerYearWhileOurReligionIsChristian, "+1", getResourceName("christianity", save.state.scenario)),
    },
    OurOwnDestiny: {
       name: () => $t(L.OurOwnDestiny),
@@ -207,7 +208,8 @@ const _ProvinceUpgrades = {
    },
    BravestOfTheGauls: {
       name: () => $t(L.BravestOfTheGauls),
-      desc: () => $t(L.BravestOfTheGaulsDesc),
+      desc: (save) =>
+         $t(L.$1$2AfterWinningAWarAsLeadAttacker, "+1", getResourceName("generalSkillPoint", save.state.scenario)),
    },
    MartialSociety: {
       name: () => $t(L.MartialSociety),
@@ -219,7 +221,8 @@ const _ProvinceUpgrades = {
    },
    VeteranGenerals: {
       name: () => $t(L.VeteranGenerals),
-      desc: () => $t(L.VeteranGeneralsDesc),
+      desc: (save) =>
+         $t(L.$1$2AfterWinningAWarAsLeadDefender, "+1", getResourceName("generalSkillPoint", save.state.scenario)),
    },
    UnitedFrontier: {
       name: () => $t(L.UnitedFrontier),
@@ -265,7 +268,7 @@ const _ProvinceUpgrades = {
    },
    SenatorialAuthority: {
       name: () => $t(L.SenatorialAuthority),
-      desc: () => $t(L.$1ConsulPointAfterEachConsulElection, "+1"),
+      desc: (save) => $t(L.$1$2AfterEachConsulElection, "+1", getResourceName("consulPoint", save.state.scenario)),
    },
    InclusiveCitizenship: {
       name: () => $t(L.InclusiveCitizenship),
@@ -313,11 +316,17 @@ const _ProvinceUpgrades = {
    },
    GranaryOfTheEmpire: {
       name: () => $t(L.GranaryOfTheEmpire),
-      desc: () => $t(L.GranaryOfTheEmpireDesc$1$2, "+1%", "+50%"),
+      desc: (save) => $t(L.GranaryOfTheEmpireDesc$1$2$3, "+1%", getResourceName("grain", save.state.scenario), "+50%"),
    },
    GrainLogistics: {
       name: () => $t(L.GrainLogistics),
-      desc: () => $t(L.GrainLogisticsDesc$1$2, "-2%", "-20%"),
+      desc: (save) =>
+         $t(
+            L.$1ArmyMaintenanceForEachCoreTileProducing$2UpTo$3,
+            "-2%",
+            getResourceName("grain", save.state.scenario),
+            "-20%",
+         ),
    },
    CavalryLogistics: {
       name: () => $t(L.CavalryLogistics),
@@ -333,7 +342,7 @@ const _ProvinceUpgrades = {
    },
    CoastalMandate: {
       name: () => $t(L.CoastalMandate),
-      desc: () => $t(L.Gain$1ConsulPointWhenCoringACoastalTile, "1"),
+      desc: (save) => $t(L.Gain$1$2WhenCoringACoastalTile, "1", getResourceName("consulPoint", save.state.scenario)),
    },
    MastersOfThePasses: {
       name: () => $t(L.MastersOfThePasses),
@@ -443,7 +452,8 @@ const _ProvinceUpgrades = {
    },
    DefensiveMandate: {
       name: () => $t(L.DefensiveMandate),
-      desc: () => $t(L.DefensiveMandateDesc$1, "+1"),
+      desc: (save) =>
+         $t(L.$1$2AfterWinningAWarAsLeadDefender, "+1", getResourceName("consulPoint", save.state.scenario)),
    },
    DefensiveMobilization: {
       name: () => $t(L.DefensiveMobilization),
@@ -485,7 +495,14 @@ const _ProvinceUpgrades = {
    },
    MilitaryIndustry: {
       name: () => $t(L.MilitaryIndustry),
-      desc: () => $t(L.MilitaryIndustryDesc$1$2, "+1%", "+25%"),
+      desc: (save) =>
+         $t(
+            L.MilitaryIndustryDesc$1$2$3$4,
+            "+1%",
+            getResourceName("armor", save.state.scenario),
+            getResourceName("weapon", save.state.scenario),
+            "+25%",
+         ),
    },
    PluralisticRenown: {
       name: () => $t(L.PluralisticRenown),
@@ -539,7 +556,14 @@ const _ProvinceUpgrades = {
    },
    AbundantProvisions: {
       name: () => $t(L.AbundantProvisions),
-      desc: () => $t(L.AbundantProvisionsDesc$1$2$3$4, "+1%", Goods.bread.name(), Goods.cheese.name(), "+25%"),
+      desc: (save) =>
+         $t(
+            L.AbundantProvisionsDesc$1$2$3$4,
+            "+1%",
+            getResourceName("bread", save.state.scenario),
+            getResourceName("cheese", save.state.scenario),
+            "+25%",
+         ),
    },
    CrossroadsCommerce: {
       name: () => $t(L.CrossroadsCommerce),
@@ -557,11 +581,12 @@ const _ProvinceUpgrades = {
    },
    ChristianCommunities: {
       name: () => $t(L.ChristianCommunities),
-      desc: () => $t(L.ChristianCommunitiesDesc$1$2, "+0.1", "+10"),
+      desc: (save) =>
+         $t(L.ChristianCommunitiesDesc$1$2$3, "+0.1", getResourceName("christianity", save.state.scenario), "+10"),
    },
    EfficientEvangelization: {
       name: () => $t(L.EfficientEvangelization),
-      desc: () => $t(L.$1ChristianInfluenceCostToEvangelizeATile, "-50%"),
+      desc: (save) => $t(L.$1$2CostToEvangelizeATile, "-50%", getResourceName("christianity", save.state.scenario)),
    },
    ApostolicTaxation: {
       name: () => $t(L.ApostolicTaxation),
@@ -569,16 +594,29 @@ const _ProvinceUpgrades = {
    },
    NiloticAbundance: {
       name: () => $t(L.NiloticAbundance),
-      desc: () => $t(L.NiloticAbundanceDesc$1$2, "+25%", Goods.grain.name()),
+      desc: (save) => $t(L.NiloticAbundanceDesc$1$2, "+25%", getResourceName("grain", save.state.scenario)),
    },
    GrainCommerce: {
       name: () => $t(L.GrainCommerce),
-      desc: () => $t(L.GrainCommerceDesc$1$2$3$4, "+10%", Goods.grain.name(), Goods.flour.name(), Goods.bread.name()),
+      desc: (save) =>
+         $t(
+            L.GrainCommerceDesc$1$2$3$4,
+            "+10%",
+            getResourceName("grain", save.state.scenario),
+            getResourceName("flour", save.state.scenario),
+            getResourceName("bread", save.state.scenario),
+         ),
    },
    LivestockCommerce: {
       name: () => $t(L.LivestockCommerce),
-      desc: () =>
-         $t(L.GrainCommerceDesc$1$2$3$4, "+10%", Goods.livestock.name(), Goods.leather.name(), Goods.garments.name()),
+      desc: (save) =>
+         $t(
+            L.GrainCommerceDesc$1$2$3$4,
+            "+10%",
+            getResourceName("livestock", save.state.scenario),
+            getResourceName("leather", save.state.scenario),
+            getResourceName("garments", save.state.scenario),
+         ),
    },
    AlexandrianScholarship: {
       name: () => $t(L.AlexandrianScholarship),
@@ -594,11 +632,13 @@ const _ProvinceUpgrades = {
    },
    MandateOfAuthority: {
       name: () => $t(L.MandateOfAuthority),
-      desc: () => $t(L.MandateOfAuthorityDesc$1$2, "+5%", "+25%"),
+      desc: (save) =>
+         $t(L.$1PrestigeForEachUnspent$2UpTo$3, "+5%", getResourceName("mandate", save.state.scenario), "+25%"),
    },
    LittoralRevenues: {
       name: () => $t(L.LittoralRevenues),
-      desc: () => $t(L.$1MonthlyGoldForEachCoastalEdgeOnCoreTiles, "+1"),
+      desc: (save) =>
+         $t(L.$1Monthly$2ForEachCoastalEdgeOnCoreTiles, "+1", getResourceName("gold", save.state.scenario)),
    },
    PrestigiousAmbition: {
       name: () => $t(L.PrestigiousAmbition),
@@ -626,11 +666,13 @@ const _ProvinceUpgrades = {
    },
    TextileProsperity: {
       name: () => $t(L.TextileProsperity),
-      desc: () => $t(L.TextileProsperityDesc$1$2$3, "+1%", Goods.garments.name(), "+25%"),
+      desc: (save) =>
+         $t(L.TextileProsperityDesc$1$2$3, "+1%", getResourceName("garments", save.state.scenario), "+25%"),
    },
    CharitableUnity: {
       name: () => $t(L.CharitableUnity),
-      desc: () => $t(L.CharitableUnityDesc$1$2, "+1", "+10"),
+      desc: (save) =>
+         $t(L.$1StabilityForEachCoreTileProducing$2UpTo$3, "+1", getResourceName("grain", save.state.scenario), "+10"),
    },
 } as const satisfies Record<string, IProvinceUpgrade>;
 
@@ -689,11 +731,11 @@ export function removeProvinceUpgrade(upgrade: ProvinceUpgrade, province: Provin
    state.provinceUpgrades.delete(upgrade);
 }
 
-export function getProvinceUpgradeDesc(upgrade: ProvinceUpgrade): React.ReactNode {
+export function getProvinceUpgradeDesc(upgrade: ProvinceUpgrade, save: SaveGame): React.ReactNode {
    const def = ProvinceUpgrades[upgrade];
    return (
       <>
-         {def.desc && html(def.desc())}{" "}
+         {def.desc && html(def.desc(save))}{" "}
          {def.modifiers &&
             mapOf(def.modifiers, (modifier, data) => <div key={modifier}>{modifierToString(modifier, data)}</div>)}
       </>

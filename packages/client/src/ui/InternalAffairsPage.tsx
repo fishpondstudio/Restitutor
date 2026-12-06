@@ -271,7 +271,7 @@ export function InternalAffairsPage(): React.ReactNode {
          <div className="h1">{$t(L.ProvincialSpirits)}</div>
          {Province[G.save.state.playerProvince].upgrades.map((upgrade, idx) => (
             <Fragment key={upgrade}>
-               <FloatingTip label={() => getProvinceUpgradeDesc(upgrade)}>
+               <FloatingTip label={() => getProvinceUpgradeDesc(upgrade, G.save)}>
                   <div className="row mx10 my5">
                      <div className="f1">{ProvinceUpgrades[upgrade].name()}</div>
                      <div className="mi sm text-dimmed">info</div>
