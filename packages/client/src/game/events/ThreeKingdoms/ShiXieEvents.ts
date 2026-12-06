@@ -120,7 +120,7 @@ export const ShiXieEvents = {
             label: () => $t(L.AcceptTheImperialSealFromXu),
             resources: { consulPoint: 2 },
             attitudes: { CaoCao: { type: "add", value: 30, duration: 60 } },
-            casusBelli: { LiuBiao: { casusBelli: "ConquestMission", duration: 60 } },
+            casusBelli: { LiuBiao: { casusBelli: "ImperialMandate", duration: 60 } },
          },
          {
             label: () => $t(L.ReceiveLiuBiaosEnvoyInPeace),
