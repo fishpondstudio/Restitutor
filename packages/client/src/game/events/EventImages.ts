@@ -163,12 +163,16 @@ import TKArmyProvisioning from "../../assets/images/events/TKArmyProvisioning.we
 import TKBeihaiMessenger from "../../assets/images/events/TKBeihaiMessenger.webp";
 import TKBrocadeSail from "../../assets/images/events/TKBrocadeSail.webp";
 import TKChenGongFieldCommand from "../../assets/images/events/TKChenGongFieldCommand.webp";
+import TKCoastalCommanderies from "../../assets/images/events/TKCoastalCommanderies.webp";
+import TKCoastalShipping from "../../assets/images/events/TKCoastalShipping.webp";
 import TKCouncilDeliberation from "../../assets/images/events/TKCouncilDeliberation.webp";
 import TKDiplomaticSubsidy from "../../assets/images/events/TKDiplomaticSubsidy.webp";
 import TKDistrictIntegration from "../../assets/images/events/TKDistrictIntegration.webp";
 import TKFrontierHorseFair from "../../assets/images/events/TKFrontierHorseFair.webp";
 import TKGaoShunFormationBreakers from "../../assets/images/events/TKGaoShunFormationBreakers.webp";
 import TKGirdleEdict from "../../assets/images/events/TKGirdleEdict.webp";
+import TKGongsunDuXiangping from "../../assets/images/events/TKGongsunDuXiangping.webp";
+import TKGongsunDuYongning from "../../assets/images/events/TKGongsunDuYongning.webp";
 import TKHanSuiBlottedLetter from "../../assets/images/events/TKHanSuiBlottedLetter.webp";
 import TKHanSuiIronSaddle from "../../assets/images/events/TKHanSuiIronSaddle.webp";
 import TKHanSuiJinchengOath from "../../assets/images/events/TKHanSuiJinchengOath.webp";
@@ -185,6 +189,8 @@ import TKLiuBeiBenevolentAudience from "../../assets/images/events/TKLiuBeiBenev
 import TKLiuBeiCompanions from "../../assets/images/events/TKLiuBeiCompanions.webp";
 import TKLiuBeiRefugeeColumn from "../../assets/images/events/TKLiuBeiRefugeeColumn.webp";
 import TKLiuBeiThreeVisits from "../../assets/images/events/TKLiuBeiThreeVisits.webp";
+import TKLiuYaoCrossing from "../../assets/images/events/TKLiuYaoCrossing.webp";
+import TKLiuYaoYuzhang from "../../assets/images/events/TKLiuYaoYuzhang.webp";
 import TKLuBuHalberdShot from "../../assets/images/events/TKLuBuHalberdShot.webp";
 import TKLuBuVeteranMuster from "../../assets/images/events/TKLuBuVeteranMuster.webp";
 import TKMaChaoReturns from "../../assets/images/events/TKMaChaoReturns.webp";
@@ -193,6 +199,7 @@ import TKMiHengAtXiangyang from "../../assets/images/events/TKMiHengAtXiangyang.
 import TKMilitaryAppointments from "../../assets/images/events/TKMilitaryAppointments.webp";
 import TKMountainPassPreparation from "../../assets/images/events/TKMountainPassPreparation.webp";
 import TKMountainReconciliation from "../../assets/images/events/TKMountainReconciliation.webp";
+import TKMourningDispatches from "../../assets/images/events/TKMourningDispatches.webp";
 import TKNorthernConsolidation from "../../assets/images/events/TKNorthernConsolidation.webp";
 import TKPublicProclamation from "../../assets/images/events/TKPublicProclamation.webp";
 import TKQufuHomecoming from "../../assets/images/events/TKQufuHomecoming.webp";
@@ -257,6 +264,57 @@ interface IEventImage extends ImageWithCredit {
 }
 
 export const EventImage = {
+   TKCoastalCommanderies: {
+      scenario: "ThreeKingdoms194",
+      url: TKCoastalCommanderies,
+      credit: "This image is upscaled, reconstructed or assisted by AI-powered models",
+      keywords: ["ThreeKingdoms", "Bohai", "Coast", "Commanderies", "Delegates", "Reports", "Harbor", "Consolidation"],
+   },
+   TKCoastalShipping: {
+      scenario: "ThreeKingdoms194",
+      url: TKCoastalShipping,
+      credit: "This image is upscaled, reconstructed or assisted by AI-powered models",
+      keywords: ["ThreeKingdoms", "Coast", "Trade", "CargoBoat", "Clerks", "Wharf", "Timber", "Cloth"],
+   },
+   TKGongsunDuXiangping: {
+      scenario: "ThreeKingdoms194",
+      url: TKGongsunDuXiangping,
+      credit: "This image is upscaled, reconstructed or assisted by AI-powered models",
+      keywords: [
+         "ThreeKingdoms",
+         "GongsunDu",
+         "Xiangping",
+         "Liaodong",
+         "Estates",
+         "Registers",
+         "Petitioners",
+         "Guards",
+      ],
+   },
+   TKGongsunDuYongning: {
+      scenario: "ThreeKingdoms194",
+      url: TKGongsunDuYongning,
+      credit: "This image is upscaled, reconstructed or assisted by AI-powered models",
+      keywords: ["ThreeKingdoms", "GongsunDu", "Yongning", "Envoy", "Seal", "ImperialPatent", "Arsenal"],
+   },
+   TKLiuYaoCrossing: {
+      scenario: "ThreeKingdoms194",
+      url: TKLiuYaoCrossing,
+      credit: "This image is upscaled, reconstructed or assisted by AI-powered models",
+      keywords: ["ThreeKingdoms", "LiuYao", "Yangtze", "Que", "Ferry", "Landing", "ImperialCommission"],
+   },
+   TKLiuYaoYuzhang: {
+      scenario: "ThreeKingdoms194",
+      url: TKLiuYaoYuzhang,
+      credit: "This image is upscaled, reconstructed or assisted by AI-powered models",
+      keywords: ["ThreeKingdoms", "LiuYao", "Yuzhang", "CountyLevies", "Loyalty", "Victory", "CityGate"],
+   },
+   TKMourningDispatches: {
+      scenario: "ThreeKingdoms194",
+      url: TKMourningDispatches,
+      credit: "This image is upscaled, reconstructed or assisted by AI-powered models",
+      keywords: ["ThreeKingdoms", "Mourning", "Succession", "Seal", "Dispatches", "Commission", "Officials"],
+   },
    TKHanSuiJinchengOath: {
       scenario: "ThreeKingdoms194",
       url: TKHanSuiJinchengOath,

@@ -9,7 +9,7 @@ export const LiuYaoEvents = {
    LiuYaoEvent1: {
       name: () => $t(L.AnInspectorWithoutHisSeat),
       desc: () => $t(L.AnInspectorWithoutHisSeatDesc),
-      image: EventImage.TKRegionalAdministration,
+      image: EventImage.TKLiuYaoCrossing,
       condition: {
          province: new Set(["LiuYao"]),
          onMap: { YuanShu: true },
@@ -102,7 +102,7 @@ export const LiuYaoEvents = {
    LiuYaoEvent5: {
       name: () => $t(L.ZeRongsBetrayal),
       desc: () => $t(L.ZeRongsBetrayalDesc),
-      image: EventImage.TKCouncilDeliberation,
+      image: EventImage.TKLiuYaoYuzhang,
       condition: {
          province: new Set(["LiuYao"]),
          year: [197, Number.POSITIVE_INFINITY],
@@ -126,7 +126,7 @@ export const LiuYaoEvents = {
    LiuYaoEvent6: {
       name: () => $t(L.TheInspectorsUnfinishedWork),
       desc: () => $t(L.TheInspectorsUnfinishedWorkDesc),
-      image: EventImage.TKJingzhouMourning,
+      image: EventImage.TKMourningDispatches,
       condition: {
          province: new Set(["LiuYao"]),
          year: [198, Number.POSITIVE_INFINITY],
@@ -165,7 +165,7 @@ export const LiuYaoEvents = {
    LiuYaoEvent8: {
       name: () => $t(L.MarketsAlongTheSouthernCoast),
       desc: () => $t(L.MarketsAlongTheSouthernCoastDesc),
-      image: EventImage.TKRiverPortCommerce,
+      image: EventImage.TKCoastalShipping,
       condition: {
          province: new Set(["LiuYao"]),
          annexAndCore: { WangLang: 5, ShiXie: 5 },
@@ -211,7 +211,7 @@ export const LiuYaoEvents = {
    LiuYaoEvent10: {
       name: () => $t(L.TheRiverAndTheHuai),
       desc: () => $t(L.TheRiverAndTheHuaiDesc),
-      image: EventImage.TKRegionalAssembly,
+      image: EventImage.TKSouthernConsolidation,
       condition: {
          province: new Set(["LiuYao"]),
          annexAndCore: { YuanShu: Number.POSITIVE_INFINITY, LiuBiao: 10 },

@@ -10,7 +10,7 @@ export const GongsunDuEvents = {
    GongsunDuEvent1: {
       name: () => $t(L.TheFamiliesOfXiangping),
       desc: () => $t(L.TheFamiliesOfXiangpingDesc),
-      image: EventImage.TKDistrictIntegration,
+      image: EventImage.TKGongsunDuXiangping,
       condition: {
          province: new Set(["GongsunDu"]),
          conditions: function* (province, save): ConditionChecks {
@@ -57,7 +57,7 @@ export const GongsunDuEvents = {
    GongsunDuEvent3: {
       name: () => $t(L.TheWesternApproach),
       desc: () => $t(L.TheWesternApproachDesc),
-      image: EventImage.TKMountainPassPreparation,
+      image: EventImage.TKArmyProvisioning,
       condition: {
          province: new Set(["GongsunDu"]),
          annexAndCore: { GongsunZan: 5 },
@@ -78,7 +78,7 @@ export const GongsunDuEvents = {
    GongsunDuEvent4: {
       name: () => $t(L.ASealForYongning),
       desc: () => $t(L.ASealForYongningDesc),
-      image: EventImage.TKCouncilDeliberation,
+      image: EventImage.TKGongsunDuYongning,
       condition: {
          province: new Set(["GongsunDu"]),
          year: [196, Number.POSITIVE_INFINITY],
@@ -105,7 +105,7 @@ export const GongsunDuEvents = {
    GongsunDuEvent5: {
       name: () => $t(L.AFootholdAcrossTheSea),
       desc: () => $t(L.AFootholdAcrossTheSeaDesc),
-      image: EventImage.TKRiverPortCommerce,
+      image: EventImage.TKCoastalShipping,
       condition: {
          province: new Set(["GongsunDu"]),
          annexAndCore: { KongRong: 5 },
@@ -147,7 +147,7 @@ export const GongsunDuEvents = {
    GongsunDuEvent7: {
       name: () => $t(L.TheSealOfLiaodong),
       desc: () => $t(L.TheSealOfLiaodongDesc),
-      image: EventImage.TKJingzhouMourning,
+      image: EventImage.TKMourningDispatches,
       condition: {
          province: new Set(["GongsunDu"]),
          year: [204, Number.POSITIVE_INFINITY],
@@ -186,7 +186,7 @@ export const GongsunDuEvents = {
    GongsunDuEvent9: {
       name: () => $t(L.SouthernMarketsForLiaodong),
       desc: () => $t(L.SouthernMarketsForLiaodongDesc),
-      image: EventImage.TKRiverPortCommerce,
+      image: EventImage.TKCoastalShipping,
       condition: {
          province: new Set(["GongsunDu"]),
          annexAndCore: { KongRong: Number.POSITIVE_INFINITY, TaoQian: Number.POSITIVE_INFINITY },
@@ -211,7 +211,7 @@ export const GongsunDuEvents = {
    GongsunDuEvent10: {
       name: () => $t(L.MasterOfTheBohaiShore),
       desc: () => $t(L.MasterOfTheBohaiShoreDesc),
-      image: EventImage.TKRegionalAdministration,
+      image: EventImage.TKCoastalCommanderies,
       condition: {
          province: new Set(["GongsunDu"]),
          annexAndCore: {
