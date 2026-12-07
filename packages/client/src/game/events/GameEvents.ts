@@ -53,6 +53,8 @@ import { MaTengEvents } from "./ThreeKingdoms/MaTengEvents";
 import { ShiXieEvents } from "./ThreeKingdoms/ShiXieEvents";
 import { SunCeEvents } from "./ThreeKingdoms/SunCeEvents";
 import { ThreeKingdomsMissionEvents } from "./ThreeKingdoms/ThreeKingdomsMissionEvents";
+import { WangLangEvents } from "./ThreeKingdoms/WangLangEvents";
+import { YanBaihuEvents } from "./ThreeKingdoms/YanBaihuEvents";
 import { YuanShaoEvents } from "./ThreeKingdoms/YuanShaoEvents";
 import { YuanShuEvents } from "./ThreeKingdoms/YuanShuEvents";
 import { ZhangLuEvents } from "./ThreeKingdoms/ZhangLuEvents";
@@ -115,6 +117,8 @@ export const ThreeKingdomsEvents = {
    ...MaTengEvents,
    ...ShiXieEvents,
    ...SunCeEvents,
+   ...WangLangEvents,
+   ...YanBaihuEvents,
    ...YuanShaoEvents,
    ...YuanShuEvents,
    ...ZhangLuEvents,

@@ -736,7 +736,7 @@ const _Province = {
       tiles: [15073371, 15073372, 15138906, 15138908, 15204442],
       culture: "WuYue",
       religion: "Confucianism",
-      upgrades: [],
+      upgrades: ["InfantryPredominance", "PrestigiousAmbition", "CrossroadsTaxDistricts"],
    },
    WangLang: {
       code: "WL",
@@ -748,7 +748,7 @@ const _Province = {
       ],
       culture: "WuYue",
       religion: "Confucianism",
-      upgrades: [],
+      upgrades: ["FocusedGovernance", "CoastalLogistics", "CarpathianRiches"],
    },
 } as const satisfies Record<string, IProvinceConfig>;
 

@@ -221,12 +221,18 @@ import TKShiXieTwoEnvoys from "../../assets/images/events/TKShiXieTwoEnvoys.webp
 import TKSouthernConsolidation from "../../assets/images/events/TKSouthernConsolidation.webp";
 import TKTanStreamLeap from "../../assets/images/events/TKTanStreamLeap.webp";
 import TKThroneAtShouchun from "../../assets/images/events/TKThroneAtShouchun.webp";
+import TKWangLangGulingCrossing from "../../assets/images/events/TKWangLangGulingCrossing.webp";
+import TKWangLangKuaijiShrine from "../../assets/images/events/TKWangLangKuaijiShrine.webp";
+import TKWangLangXuSummons from "../../assets/images/events/TKWangLangXuSummons.webp";
 import TKWesternCampaignCounsel from "../../assets/images/events/TKWesternCampaignCounsel.webp";
 import TKWhiteCladBoatmen from "../../assets/images/events/TKWhiteCladBoatmen.webp";
 import TKWhiteHorseRoll from "../../assets/images/events/TKWhiteHorseRoll.webp";
 import TKXiaoyaoLeap from "../../assets/images/events/TKXiaoyaoLeap.webp";
 import TKXinyeRefuge from "../../assets/images/events/TKXinyeRefuge.webp";
 import TKXuHuangTraining from "../../assets/images/events/TKXuHuangTraining.webp";
+import TKYanBaihuWuStockade from "../../assets/images/events/TKYanBaihuWuStockade.webp";
+import TKYanBaihuYanYuDeparture from "../../assets/images/events/TKYanBaihuYanYuDeparture.webp";
+import TKYanBaihuYuhangPines from "../../assets/images/events/TKYanBaihuYuhangPines.webp";
 import TKYijingBeacon from "../../assets/images/events/TKYijingBeacon.webp";
 import TKYijingGranaries from "../../assets/images/events/TKYijingGranaries.webp";
 import TKYuanShuBetrothalGifts from "../../assets/images/events/TKYuanShuBetrothalGifts.webp";
@@ -264,6 +270,42 @@ interface IEventImage extends ImageWithCredit {
 }
 
 export const EventImage = {
+   TKWangLangKuaijiShrine: {
+      scenario: "ThreeKingdoms194",
+      url: TKWangLangKuaijiShrine,
+      credit: "This image is upscaled, reconstructed or assisted by AI-powered models",
+      keywords: ["ThreeKingdoms", "WangLang", "Kuaiji", "Shanyin", "Shrine", "YuFan", "Offerings", "Rites"],
+   },
+   TKWangLangGulingCrossing: {
+      scenario: "ThreeKingdoms194",
+      url: TKWangLangGulingCrossing,
+      credit: "This image is upscaled, reconstructed or assisted by AI-powered models",
+      keywords: ["ThreeKingdoms", "WangLang", "Guling", "Qiantang", "Refugees", "Ferry", "YuFan", "Palisade"],
+   },
+   TKWangLangXuSummons: {
+      scenario: "ThreeKingdoms194",
+      url: TKWangLangXuSummons,
+      credit: "This image is upscaled, reconstructed or assisted by AI-powered models",
+      keywords: ["ThreeKingdoms", "WangLang", "Shanyin", "Xu", "Summons", "Envoy", "Scroll", "Lamp", "Dusk"],
+   },
+   TKYanBaihuWuStockade: {
+      scenario: "ThreeKingdoms194",
+      url: TKYanBaihuWuStockade,
+      credit: "This image is upscaled, reconstructed or assisted by AI-powered models",
+      keywords: ["ThreeKingdoms", "YanBaihu", "Wu", "Stockade", "HillClans", "Strongmen", "Muster", "Banners"],
+   },
+   TKYanBaihuYanYuDeparture: {
+      scenario: "ThreeKingdoms194",
+      url: TKYanBaihuYanYuDeparture,
+      credit: "This image is upscaled, reconstructed or assisted by AI-powered models",
+      keywords: ["ThreeKingdoms", "YanBaihu", "YanYu", "Wu", "MountainPass", "Horse", "Departure", "Parley"],
+   },
+   TKYanBaihuYuhangPines: {
+      scenario: "ThreeKingdoms194",
+      url: TKYanBaihuYuhangPines,
+      credit: "This image is upscaled, reconstructed or assisted by AI-powered models",
+      keywords: ["ThreeKingdoms", "YanBaihu", "Yuhang", "Pines", "Aftermath", "BrokenBlade", "Banner", "Seal"],
+   },
    TKCoastalCommanderies: {
       scenario: "ThreeKingdoms194",
       url: TKCoastalCommanderies,

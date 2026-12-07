@@ -4185,7 +4185,6 @@ export const EN = {
    TimedActionProclaimConquestDesc$1: "Proclaiming conquest grants us a $1 casus belli against a neighboring province whose attitude towards us is negative.",
    InfantryPredominance: "Infantry Predominance",
    InfantryPredominanceDesc$1$2$3: "$1 War Power for each $2 Infantry Unit composition (up to $3)",
-   CarpathianRiches: "Carpathian Riches",
    $1TileOutputOnCoreHillAndMountainTiles: "$1 Tile Output on core Hill and Mountain tiles",
    HighlandAdministration: "Highland Administration",
    $1GoverningCostOnCoreHillAndMountainTiles: "$1 Governing Cost on core Hill and Mountain tiles",
@@ -7121,4 +7120,105 @@ export const EN = {
       "From the Huai valley across the Yangtze into ten commanderies of Jingzhou, grain boats, tax accounts, and military dispatches now converge on a single court. Territories long divided among rival lords have grown too vast for one seat alone; our senior clerks propose a second regional capital, while the merchants petition for a permanent bureau to govern the river trade.",
    EstablishASecondRegionalSeat: "Establish a second regional seat",
    EstablishABureauOfRiverCommerce: "Establish a bureau of river commerce",
+   HighlandProsperity: "Highland Prosperity",
+   TheRitesOfKuaiji: "The Rites of Kuaiji",
+   TheRitesOfKuaijiDesc:
+      "Recommended by Tao Qian to govern Kuaiji, Wang Lang has taken his seat at Shanyin with the blunt local scholar Yu Fan as his Officer of Merit. The county accounts reveal heavy sums spent every year on lavish sacrifices at the old shrine of Qin Shi Huang, while great southern estates await fresh assessment. Our clerks ask whether to abolish the wasteful rites to ease the people's burden or win over the local gentry by confirming their offices.",
+   AbolishTheShrinesLavishLevies: "Abolish the shrine's lavish levies",
+   ConfirmTheLocalGentryInOffice: "Confirm the local gentry in office",
+   TheCrossingAtGuling: "The Crossing at Guling",
+   TheCrossingAtGulingDesc:
+      "Sun Ce's warboats are pressing south through Jiangdong, and fugitives from Wu clamor at the ferries of the Qiantang River seeking Kuaiji's protection. Yu Fan warns that sheltering them will draw the Sun banners down upon Guling and urges us to negotiate before a blow is struck. Yet Wang Lang holds that a magistrate cannot turn away those who come to him in distress; the riverbank stockades wait for his word.",
+   HoldGulingAndDefyTheSunClan: "Hold Guling and defy the Sun clan",
+   HeedYuFanAndParleyWithSunCe: "Heed Yu Fan and parley with Sun Ce",
+   BeyondTheQiantang: "Beyond the Qiantang",
+   BeyondTheQiantangDesc:
+      "Every town and hill stockade once held by Yan Baihu north of the Qiantang now answers to Shanyin. Ferrymen cross freely between Kuaiji and Wu without halting at rival checkpoints, bringing fresh land registers alongside surrendered blades. Our officials ask whether to enter the newly pacified estates onto our tax rolls first or enroll the hillmen who once followed the White Tiger into our own levies.",
+   RegisterTheEstatesOfWuCommandery: "Register the estates of Wu Commandery",
+   EnrollTheSurrenderedHillLevies: "Enroll the surrendered hill levies",
+   ASummonsFromXu: "A Summons from Xu",
+   ASummonsFromXuDesc:
+      "A courier from Cao Cao's court at Xu arrives at Shanyin carrying an imperial summons praising Wang Lang's classical learning and offering him senior office beside the throne. Our clerks note that answering with courtesy and gifts will secure imperial recognition for Kuaiji; our captains reply that an invitation north is only a polite way of emptying our seat and urge us to keep our defenses ready.",
+   HonorTheCourtAndSendEnvoysNorth: "Honor the court and send envoys north",
+   DeclineTheSummonsAndGuardKuaiji: "Decline the summons and guard Kuaiji",
+   MastersOfTheRiverMouth: "Masters of the River Mouth",
+   MastersOfTheRiverMouthDesc:
+      "The banners of the Sun clan have been driven from Guangling and the mouth of the Yangtze, leaving their docks, salt depots, and riverboats in Kuaiji's hands. Harbor masters bring tallies of northern and coastal cargoes eager to clear customs under a single seal, while naval captains ask for funds to refit the captured warboats and train crews for campaigns further upriver.",
+   OpenCustomsHousesAtTheEstuary: "Open customs houses at the estuary",
+   RefitTheCapturedRiverSquadrons: "Refit the captured river squadrons",
+   PacifyingTheInlandHills: "Pacifying the Inland Hills",
+   PacifyingTheInlandHillsDesc:
+      "Ten inland districts once governed by Liu Yao now send their accounts east to Shanyin. Roads through the hills of Danyang and Yuzhang link our coastal seats to the interior river valleys, stretching our old county offices to their limit. Our senior clerks propose installing permanent civil magistrates across the valleys, while our officers prefer military posts guarding the western passes.",
+   SetMagistratesOverTheInlandValleys: "Set magistrates over the inland valleys",
+   GarrisonThePassesToYuzhang: "Garrison the passes to Yuzhang",
+   CommentariesAndLenientLaws: "Commentaries and Lenient Laws",
+   CommentariesAndLenientLawsDesc:
+      "Even amid years of war, Wang Lang has sheltered refugee scholars from the north and completed his commentaries on the Book of Changes and the Spring and Autumn. Beside those scrolls lie his memorials arguing that harsh punishments and heavy corvée empty the villages faster than any army. We can endow county halls to teach his commentaries to future clerks, or enact his lenient code so households return in confidence to their fields and looms.",
+   EndowAcademiesForTheClassics: "Endow academies for the Classics",
+   IssueACodeOfLenientLaws: "Issue a code of lenient laws",
+   HomecomingToXu: "Homecoming to Xu",
+   HomecomingToXuDesc:
+      "Decades after Wang Lang left his native Xu Province to take office in the south, Kuaiji's seal now governs all of Xu and five districts of Huainan. Merchant junks sail unbroken from the timber bays of Dongye past the Yangtze to the salt wharves of the north. Shipmasters petition for regular coastal trading charters, while artisans ask to expand the shipyards and workshops supplying both shores.",
+   CharterCoastalShippingToDongye: "Charter coastal shipping to Dongye",
+   ExpandTheShipyardsAndWorkshops: "Expand the shipyards and workshops",
+   TheLastDebate: "The Last Debate",
+   TheLastDebateDesc:
+      "White-haired and leaning on his staff, Wang Lang spent his final morning as he spent his whole life—arguing over heaven's mandate, the Classics, and the duties of a ruler until his voice failed him. Before dusk the old scholar-governor passed quietly in his hall, leaving neatly tied commentaries beside the seal of Kuaiji. His clerks gather in mourning robes to hand that seal to his successor.",
+   LayDownHisBrushAndTakeTheSeal: "Lay down his brush and take the seal",
+   FromTheYangtzeToTheSouthSea: "From the Yangtze to the South Sea",
+   FromTheYangtzeToTheSouthSeaDesc:
+      "Dispatches from ten districts of Jiaozhou arrive by sea alongside grain accounts from ten commanderies of Jingzhou, binding the southern coast to the middle Yangtze under one administration. What began as a scholar's commandery at Shanyin now spans river valleys, coastal bays, and mountain prefectures. Our ministers propose establishing a permanent framework for this southern realm.",
+   EstablishASecondRegionalCapital: "Establish a second regional capital",
+   CharterABureauOfMaritimeTrade: "Charter a bureau of maritime trade",
+   BindTheSouthernProvincesByLaw: "Bind the southern provinces by law",
+   KingOfVirtueOfEasternWu: "King of Virtue of Eastern Wu",
+   KingOfVirtueOfEasternWuDesc:
+      "Imperial administrators hold fine seals, yet across Wu Commandery it is Yan Baihu whom the hill clans and armed gentry obey. Local strongmen such as Zou Tuo and Qian Tong have brought over ten thousand followers to his stockades, hailing him as King of Virtue of Eastern Wu. Our captains await word on whether to muster the hill bands for war first or share out local dues to bind the strongmen closely to our rule.",
+   MusterTheHillClansUnderOurBanner: "Muster the hill clans under our banner",
+   ShareDuesWithTheLocalStrongmen: "Share dues with the local strongmen",
+   YanYuRidesNorth: "Yan Yu Rides North",
+   YanYuRidesNorthDesc:
+      "Sun Ce's troops are gathering north of Wu, and scouts report that his officers speak of Yan Baihu as little better than a mountain bandit. Yan Baihu's younger brother Yan Yu, famed for his speed and daring, offers to ride to Sun Ce's camp and demand an equal partition of Jiangdong. Older hill captains warn that Sun Ce will never share Wu and urge keeping Yan Yu at home to guard the passes.",
+   SendYanYuToDemandHalfJiangdong: "Send Yan Yu to demand half Jiangdong",
+   KeepYanYuAndFortifyTheHillPasses: "Keep Yan Yu and fortify the hill passes",
+   AcrossTheQiantang: "Across the Qiantang",
+   AcrossTheQiantangDesc:
+      "Hemmed in by northern armies, our elders look south across the Qiantang River toward Wang Lang in Kuaiji. Wang Lang has a scholar's reputation for keeping faith with neighbors in need, and envoys from Wu could secure his backing before trouble reaches our gates. Yet some of our hill leaders scoff at courtly letters and would sooner strike Kuaiji's rich border granaries while its garrisons are thin.",
+   SeekASouthernPactWithWangLang: "Seek a southern pact with Wang Lang",
+   RaidKuaijisGranariesBeforeHeMoves: "Raid Kuaiji's granaries before he moves",
+   BreakTheLittleConqueror: "Break the Little Conqueror",
+   BreakTheLittleConquerorDesc:
+      "Sun Ce boasted that our hillmen would scatter at the first charge, yet three of his own river districts now fly the White Tiger's banner. Captured stockades along the Yangtze still hold stacked spears and barges of campaign grain. We can turn his forward camps into recruiting posts for our army, or send the seized grain south so our villages prosper under the peace we have won.",
+   TurnSunCesCampsIntoOurGarrisons: "Turn Sun Ce's camps into our garrisons",
+   SeizeTheRiverGrainForOurVillages: "Seize the river grain for our villages",
+   TheAmbushInTheHillsOfYuhang: "The Ambush in the Hills of Yuhang",
+   TheAmbushInTheHillsOfYuhangDesc:
+      "On a tour of the wooded hill stockades around Yuhang, Yan Baihu's escort was caught in a sudden ambush led by local rivals under Dong Xi. The White Tiger fought on foot until his blade broke, falling beneath the pines where his rebellion first began. Riders have brought his banner and seal back to Wu so the chieftains and clerks may choose the next governor to carry his authority forward.",
+   CarryTheWhiteTigersSealOnward: "Carry the White Tiger's seal onward",
+   TheSouthernShoreOfKuaiji: "The Southern Shore of Kuaiji",
+   TheSouthernShoreOfKuaijiDesc:
+      "Five rich districts of Kuaiji south of the Qiantang now answer to Wu. The county treasuries and canal-side estates that once funded Wang Lang's halls lie open to our tax collectors, while the hill counties behind Shanyin are full of hardy youths accustomed to mountain warfare. Our stewards ask whether to tax the estates first or levy fresh troops from the southern hills.",
+   TaxTheRichEstatesOfShanyin: "Tax the rich estates of Shanyin",
+   RecruitFromKuaijisHillCounties: "Recruit from Kuaiji's hill counties",
+   LordOfTheShanyueHills: "Lord of the Shanyue Hills",
+   LordOfTheShanyueHillsDesc:
+      "Pushing west into eight districts once claimed by Liu Yao, our rule now reaches deep into the Shanyue hills of Danyang and Yuzhang. Unlike northern magistrates who treated the hill clans as rebels, our captains know their trails and customs. We can bring the highland headmen into our civil offices to steady the expanding frontier, or organize their fighters into permanent mountain brigades.",
+   BringTheHillHeadmenIntoOurOffices: "Bring the hill headmen into our offices",
+   FormMountainBrigadesForOurMarches: "Form mountain brigades for our marches",
+   HarborsFromDongyeToWu: "Harbors from Dongye to Wu",
+   HarborsFromDongyeToWuDesc:
+      "From the Yangtze estuary down every cove of Kuaiji to the distant timber harbors of Dongye, the entire eastern seaboard now flies our flag. What began as a hill-country confederacy in Wu commands deepwater anchorages, salt pans, and shipwright yards. Sea merchants petition for regular coastal trading charters, while master builders offer to turn the sheltered bays into busy shipyards and workshops.",
+   CharterMerchantJunksAlongTheCoast: "Charter merchant junks along the coast",
+   TurnTheCoastalBaysIntoShipyards: "Turn the coastal bays into shipyards",
+   AcrossTheYangtze: "Across the Yangtze",
+   AcrossTheYangtzeDesc:
+      "Northern lords once dismissed the White Tiger's following as hill bandits who dared not leave their ridges, yet five districts of Huainan and five of Xu now send their grain carts down to our river ferries. Our generals ask to stack the harvest in forward depots for a deeper drive into the plains, while our clerks urge surveying the rich northern estates for steady taxation.",
+   FillOurWarDepotsNorthOfTheRiver: "Fill our war depots north of the river",
+   SurveyTheNorthernPlainsForRevenue: "Survey the northern plains for revenue",
+   ATigerOnTheNorthernPlains: "A Tiger on the Northern Plains",
+   ATigerOnTheNorthernPlainsDesc:
+      "With Xu, Huainan, and Cao Cao's heartland brought under Wu's seal, the hill chieftain's banner that first rose in the ridges of Wucheng now flies across the Central Plains. A realm stretching from the southern hills beyond the Huai can no longer be ruled like a highland stockade. Our senior officers and clerks lay three charters before us to establish our northern rule for good.",
+   CharterANorthernRevenueBureau: "Charter a northern revenue bureau",
+   RaisePermanentNorthernLevies: "Raise permanent northern levies",
+   SeatASecondCourtBeyondTheHuai: "Seat a second court beyond the Huai",
 };

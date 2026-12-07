@@ -411,7 +411,7 @@ const _ProvinceUpgrades = {
       desc: () => $t(L.InfantryPredominanceDesc$1$2$3, "+1%", "1%", "+25%"),
    },
    CarpathianRiches: {
-      name: () => $t(L.CarpathianRiches),
+      name: () => $t(L.HighlandProsperity),
       desc: () => $t(L.$1TileOutputOnCoreHillAndMountainTiles, "+25%"),
    },
    HighlandAdministration: {

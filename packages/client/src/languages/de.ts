@@ -4244,7 +4244,6 @@ export const DE = {
    TimedActionProclaimConquestDesc$1: "Wenn wir eine Eroberung verkünden, erhalten wir den Casus Belli „$1“ gegen eine benachbarte Provinz, deren Haltung uns gegenüber negativ ist.",
    InfantryPredominance: "Vorherrschaft der Infanterie",
    InfantryPredominanceDesc$1$2$3: "$1 Kriegsmacht für jeden Infanterieanteil von $2 (bis zu $3)",
-   CarpathianRiches: "Reichtümer der Karpaten",
    $1TileOutputOnCoreHillAndMountainTiles: "$1 Gebietsertrag in Kerngebieten mit Hügel- oder Gebirgsgelände",
    HighlandAdministration: "Hochlandverwaltung",
    $1GoverningCostOnCoreHillAndMountainTiles: "$1 Verwaltungskosten in Kerngebieten mit Hügel- oder Gebirgsgelände",
@@ -7240,4 +7239,105 @@ export const DE = {
       "Vom Huai-Tal über den Jangtse bis in zehn Kommandanturen Jingzhous laufen Kornschiffe, Steuerrechnungen und Militärberichte nun an einem einzigen Hof zusammen. Die lange unter rivalisierenden Herren geteilten Lande sind für einen einzigen Amtssitz zu weitläufig geworden. Unsere leitenden Schreiber schlagen eine zweite Regionalhauptstadt vor, während die Kaufleute um eine ständige Behörde für den Flusshandel bitten.",
    EstablishASecondRegionalSeat: "Einen zweiten regionalen Amtssitz einrichten",
    EstablishABureauOfRiverCommerce: "Eine Behörde für den Flusshandel einrichten",
+   HighlandProsperity: "Wohlstand im Hochland",
+   TheRitesOfKuaiji: "Die Riten von Kuaiji",
+   TheRitesOfKuaijiDesc:
+      "Auf Tao Qians Empfehlung zum Verwalter von Kuaiji ernannt, hat Wang Lang seinen Sitz in Shanyin bezogen. Der freimütige örtliche Gelehrte Yu Fan dient ihm als Beamter für Verdienste. Die Kreisrechnungen weisen jährlich hohe Ausgaben für üppige Opfer am alten Schrein Qin Shi Huangs aus, während die großen südlichen Güter auf eine neue Veranlagung warten. Unsere Schreiber fragen, ob wir die verschwenderischen Riten abschaffen sollen, um das Volk zu entlasten, oder den örtlichen Landadel durch Bestätigung seiner Ämter gewinnen.",
+   AbolishTheShrinesLavishLevies: "Die üppigen Abgaben für den Schrein abschaffen",
+   ConfirmTheLocalGentryInOffice: "Den örtlichen Landadel im Amt bestätigen",
+   TheCrossingAtGuling: "Die Überfahrt bei Guling",
+   TheCrossingAtGulingDesc:
+      "Sun Ces Kriegsschiffe drängen durch Jiangdong nach Süden. Flüchtlinge aus Wu suchen an den Fähren des Qiantang Schutz in Kuaiji. Yu Fan warnt, ihre Aufnahme werde die Banner der Sun nach Guling locken, und drängt auf Verhandlungen, ehe der erste Schlag fällt. Doch Wang Lang hält daran fest, dass ein Verwalter Menschen in Not nicht abweisen darf. Die Palisaden am Flussufer warten auf sein Wort.",
+   HoldGulingAndDefyTheSunClan: "Guling halten und dem Clan der Sun trotzen",
+   HeedYuFanAndParleyWithSunCe: "Yu Fan folgen und mit Sun Ce verhandeln",
+   BeyondTheQiantang: "Jenseits des Qiantang",
+   BeyondTheQiantangDesc:
+      "Jede Stadt und jede Bergfeste nördlich des Qiantang, die einst Yan Baihu hielt, untersteht nun Shanyin. Fährleute verkehren frei zwischen Kuaiji und Wu, ohne an fremden Kontrollstellen anzuhalten, und bringen neue Grundbücher neben abgegebenen Klingen. Unsere Beamten fragen, ob wir zuerst die befriedeten Güter in die Steuerlisten aufnehmen oder die Bergbewohner, die einst dem Weißen Tiger folgten, in unser Aufgebot einreihen sollen.",
+   RegisterTheEstatesOfWuCommandery: "Die Güter der Kommandantur Wu erfassen",
+   EnrollTheSurrenderedHillLevies: "Die unterworfenen Bergaufgebote eingliedern",
+   ASummonsFromXu: "Ein Ruf aus Xu",
+   ASummonsFromXuDesc:
+      "Ein Bote von Cao Caos Hof in Xu trifft in Shanyin mit einer kaiserlichen Vorladung ein. Sie preist Wang Langs Kenntnis der Klassiker und bietet ihm ein hohes Amt an der Seite des Thrones. Unsere Schreiber meinen, eine höfliche Antwort mit Geschenken sichere Kuaiji die kaiserliche Anerkennung. Unsere Hauptleute erwidern, die Einladung nach Norden sei nur ein höflicher Versuch, unseren Sitz zu verwaisen, und drängen auf Verteidigungsbereitschaft.",
+   HonorTheCourtAndSendEnvoysNorth: "Den Hof ehren und Gesandte nach Norden schicken",
+   DeclineTheSummonsAndGuardKuaiji: "Die Vorladung ablehnen und Kuaiji schützen",
+   MastersOfTheRiverMouth: "Herren der Flussmündung",
+   MastersOfTheRiverMouthDesc:
+      "Die Banner des Clans der Sun wurden aus Guangling und von der Mündung des Jangtse vertrieben. Ihre Docks, Salzlager und Flussboote sind nun in Kuaijis Hand. Hafenmeister bringen Listen nördlicher und küstennaher Ladungen, die unter einem einzigen Siegel verzollt werden wollen. Flottenführer bitten dagegen um Mittel, um die erbeuteten Kriegsschiffe auszubessern und Mannschaften für Feldzüge weiter flussaufwärts auszubilden.",
+   OpenCustomsHousesAtTheEstuary: "Zollhäuser an der Flussmündung eröffnen",
+   RefitTheCapturedRiverSquadrons: "Die erbeuteten Flussgeschwader ausrüsten",
+   PacifyingTheInlandHills: "Die Hügel des Hinterlandes befrieden",
+   PacifyingTheInlandHillsDesc:
+      "Zehn Bezirke im Hinterland, einst von Liu Yao regiert, schicken ihre Rechnungen nun ostwärts nach Shanyin. Straßen durch die Hügel von Danyang und Yuzhang verbinden unsere Küstensitze mit den Flusstälern im Landesinneren und bringen die alten Kreisämter an ihre Grenzen. Unsere leitenden Schreiber schlagen ständige zivile Verwalter in den Tälern vor, während unsere Offiziere militärische Posten an den westlichen Pässen bevorzugen.",
+   SetMagistratesOverTheInlandValleys: "Verwalter über die Täler des Hinterlandes einsetzen",
+   GarrisonThePassesToYuzhang: "Die Pässe nach Yuzhang mit Garnisonen besetzen",
+   CommentariesAndLenientLaws: "Kommentare und milde Gesetze",
+   CommentariesAndLenientLawsDesc:
+      "Selbst in den Kriegsjahren hat Wang Lang geflüchtete Gelehrte aus dem Norden aufgenommen und seine Kommentare zum Buch der Wandlungen und zu den Frühlings- und Herbstannalen vollendet. Neben den Schriftrollen liegen seine Denkschriften: Harte Strafen und schwere Frondienste entvölkern Dörfer schneller als jedes Heer. Wir können Kreisschulen stiften, die seine Kommentare künftigen Schreibern vermitteln, oder seine milden Gesetze erlassen, damit die Familien vertrauensvoll zu Feldern und Webstühlen zurückkehren.",
+   EndowAcademiesForTheClassics: "Akademien für die Klassiker stiften",
+   IssueACodeOfLenientLaws: "Ein mildes Gesetzbuch erlassen",
+   HomecomingToXu: "Heimkehr nach Xu",
+   HomecomingToXuDesc:
+      "Jahrzehnte nachdem Wang Lang seine Heimatprovinz Xu verließ, um im Süden ein Amt anzutreten, herrscht Kuaijis Siegel nun über ganz Xu und fünf Bezirke Huainans. Handelsdschunken segeln ungehindert von den Holzhäfen Dongyes am Jangtse vorbei zu den Salzkajen des Nordens. Schiffsführer bitten um regelmäßige Küstenhandelsprivilegien, während Handwerker die Werften und Werkstätten erweitern wollen, die beide Küsten versorgen.",
+   CharterCoastalShippingToDongye: "Küstenschifffahrt nach Dongye privilegieren",
+   ExpandTheShipyardsAndWorkshops: "Die Werften und Werkstätten erweitern",
+   TheLastDebate: "Die letzte Debatte",
+   TheLastDebateDesc:
+      "Weißhaarig und auf seinen Stab gestützt, verbrachte Wang Lang seinen letzten Morgen wie sein ganzes Leben: Er stritt über das Mandat des Himmels, die Klassiker und die Pflichten eines Herrschers, bis seine Stimme versagte. Vor Einbruch der Dunkelheit starb der alte Gelehrte und Verwalter still in seiner Halle. Neben dem Siegel von Kuaiji hinterließ er sorgfältig verschnürte Kommentare. Seine Schreiber versammeln sich in Trauergewändern, um das Siegel seinem Nachfolger zu übergeben.",
+   LayDownHisBrushAndTakeTheSeal: "Seinen Pinsel niederlegen und das Siegel übernehmen",
+   FromTheYangtzeToTheSouthSea: "Vom Jangtse zum Südmeer",
+   FromTheYangtzeToTheSouthSeaDesc:
+      "Berichte aus zehn Bezirken Jiaozhous treffen über See zusammen mit Kornrechnungen aus zehn Kommandanturen Jingzhous ein. Sie verbinden die Südküste und den mittleren Jangtse unter einer Verwaltung. Was als Kommandantur eines Gelehrten in Shanyin begann, umfasst nun Flusstäler, Küstenbuchten und Bergpräfekturen. Unsere Minister schlagen vor, diesem südlichen Reich eine dauerhafte Ordnung zu geben.",
+   EstablishASecondRegionalCapital: "Eine zweite Regionalhauptstadt gründen",
+   CharterABureauOfMaritimeTrade: "Eine Behörde für den Seehandel einrichten",
+   BindTheSouthernProvincesByLaw: "Die südlichen Provinzen durch Gesetze vereinen",
+   KingOfVirtueOfEasternWu: "Tugendhafter König von Ost-Wu",
+   KingOfVirtueOfEasternWuDesc:
+      "Kaiserliche Verwalter tragen prächtige Siegel, doch in der Kommandantur Wu gehorchen die Bergclans und der bewaffnete Landadel Yan Baihu. Örtliche Machthaber wie Zou Tuo und Qian Tong haben über zehntausend Gefolgsleute in seine Bergfesten geführt und rufen ihn zum Tugendhaften König von Ost-Wu aus. Unsere Hauptleute warten auf die Entscheidung, ob wir zuerst die Bergscharen zum Krieg aufbieten oder die örtlichen Abgaben teilen, um die Machthaber enger an unsere Herrschaft zu binden.",
+   MusterTheHillClansUnderOurBanner: "Die Bergclans unter unserem Banner sammeln",
+   ShareDuesWithTheLocalStrongmen: "Abgaben mit den örtlichen Machthabern teilen",
+   YanYuRidesNorth: "Yan Yu reitet nach Norden",
+   YanYuRidesNorthDesc:
+      "Sun Ces Truppen sammeln sich nördlich von Wu. Kundschafter berichten, seine Offiziere hielten Yan Baihu kaum für mehr als einen Bergbanditen. Yan Baihus jüngerer Bruder Yan Yu, berühmt für Schnelligkeit und Wagemut, bietet an, in Sun Ces Lager zu reiten und eine gleichberechtigte Teilung Jiangdongs zu fordern. Ältere Berghauptleute warnen, Sun Ce werde Wu niemals teilen, und drängen darauf, Yan Yu zur Bewachung der Pässe daheimzubehalten.",
+   SendYanYuToDemandHalfJiangdong: "Yan Yu aussenden, um die Hälfte Jiangdongs zu fordern",
+   KeepYanYuAndFortifyTheHillPasses: "Yan Yu zurückhalten und die Bergpässe befestigen",
+   AcrossTheQiantang: "Über den Qiantang",
+   AcrossTheQiantangDesc:
+      "Von nördlichen Heeren bedrängt, blicken unsere Ältesten südwärts über den Qiantang zu Wang Lang in Kuaiji. Der Gelehrte ist dafür bekannt, Nachbarn in Not die Treue zu halten. Gesandte aus Wu könnten seine Unterstützung sichern, bevor das Unheil unsere Tore erreicht. Doch einige unserer Bergführer spotten über höfische Briefe und würden lieber Kuaijis reiche Grenzspeicher überfallen, solange seine Garnisonen schwach sind.",
+   SeekASouthernPactWithWangLang: "Einen südlichen Pakt mit Wang Lang suchen",
+   RaidKuaijisGranariesBeforeHeMoves: "Kuaijis Kornspeicher vor seinem Eingreifen überfallen",
+   BreakTheLittleConqueror: "Den Kleinen Eroberer brechen",
+   BreakTheLittleConquerorDesc:
+      "Sun Ce prahlte, unsere Bergbewohner würden beim ersten Angriff auseinanderlaufen. Doch nun weht über drei seiner Flussbezirke das Banner des Weißen Tigers. In eroberten Palisadenlagern am Jangtse liegen noch gestapelte Speere und Lastkähne voller Feldzugskorn. Wir können seine vorgeschobenen Lager zu Rekrutierungsstellen unseres Heeres machen oder das erbeutete Korn nach Süden schicken, damit unsere Dörfer im erkämpften Frieden gedeihen.",
+   TurnSunCesCampsIntoOurGarrisons: "Sun Ces Lager zu unseren Garnisonen machen",
+   SeizeTheRiverGrainForOurVillages: "Das Korn am Fluss für unsere Dörfer beschlagnahmen",
+   TheAmbushInTheHillsOfYuhang: "Der Hinterhalt in den Hügeln von Yuhang",
+   TheAmbushInTheHillsOfYuhangDesc:
+      "Bei einer Rundreise zu den bewaldeten Bergfesten um Yuhang geriet Yan Baihus Geleit in einen plötzlichen Hinterhalt örtlicher Rivalen unter Dong Xi. Der Weiße Tiger kämpfte zu Fuß, bis seine Klinge zerbrach, und fiel unter den Kiefern, wo sein Aufstand einst begonnen hatte. Reiter haben sein Banner und sein Siegel nach Wu zurückgebracht, damit die Häuptlinge und Schreiber den nächsten Verwalter wählen, der seine Herrschaft fortführt.",
+   CarryTheWhiteTigersSealOnward: "Das Siegel des Weißen Tigers weitertragen",
+   TheSouthernShoreOfKuaiji: "Das Südufer von Kuaiji",
+   TheSouthernShoreOfKuaijiDesc:
+      "Fünf reiche Bezirke Kuaijis südlich des Qiantang unterstehen nun Wu. Die Kreiskassen und Güter an den Kanälen, die einst Wang Langs Hallen finanzierten, stehen unseren Steuereinnehmern offen. Die Bergkreise hinter Shanyin sind voller zäher junger Männer, die an den Gebirgskrieg gewöhnt sind. Unsere Verwalter fragen, ob wir zuerst die Güter besteuern oder frische Truppen aus den südlichen Hügeln ausheben sollen.",
+   TaxTheRichEstatesOfShanyin: "Die reichen Güter von Shanyin besteuern",
+   RecruitFromKuaijisHillCounties: "In Kuaijis Bergkreisen rekrutieren",
+   LordOfTheShanyueHills: "Herr der Shanyue-Berge",
+   LordOfTheShanyueHillsDesc:
+      "Mit unserem Vorstoß nach Westen in acht einst von Liu Yao beanspruchte Bezirke reicht unsere Herrschaft nun tief in die Shanyue-Berge von Danyang und Yuzhang. Anders als nördliche Verwalter, die die Bergclans als Rebellen behandelten, kennen unsere Hauptleute deren Pfade und Bräuche. Wir können die Häuptlinge des Hochlands in unsere Zivilämter aufnehmen, um die wachsende Grenze zu festigen, oder ihre Krieger zu ständigen Gebirgsbrigaden formen.",
+   BringTheHillHeadmenIntoOurOffices: "Die Berghäuptlinge in unsere Ämter aufnehmen",
+   FormMountainBrigadesForOurMarches: "Gebirgsbrigaden für unsere Grenzlande bilden",
+   HarborsFromDongyeToWu: "Häfen von Dongye bis Wu",
+   HarborsFromDongyeToWuDesc:
+      "Von der Mündung des Jangtse über jede Bucht Kuaijis bis zu den fernen Holzhäfen Dongyes weht nun unsere Flagge an der gesamten Ostküste. Was als Bündnis der Berglande von Wu begann, beherrscht Tiefwasserankerplätze, Salzgärten und Schiffswerften. Seehändler bitten um regelmäßige Küstenhandelsprivilegien, während Baumeister anbieten, die geschützten Buchten in geschäftige Werften und Werkstätten zu verwandeln.",
+   CharterMerchantJunksAlongTheCoast: "Handelsdschunken an der Küste privilegieren",
+   TurnTheCoastalBaysIntoShipyards: "Die Küstenbuchten in Werften verwandeln",
+   AcrossTheYangtze: "Über den Jangtse",
+   AcrossTheYangtzeDesc:
+      "Nördliche Fürsten taten die Anhänger des Weißen Tigers einst als Bergbanditen ab, die sich nicht von ihren Höhen wagten. Doch jetzt schicken fünf Bezirke Huainans und fünf aus Xu ihre Kornwagen zu unseren Flussfähren. Unsere Generäle wollen die Ernte in vorgeschobenen Lagern für einen tieferen Vorstoß in die Ebenen stapeln, während unsere Schreiber zur Vermessung der reichen nördlichen Güter für stetige Steuereinnahmen raten.",
+   FillOurWarDepotsNorthOfTheRiver: "Unsere Kriegslager nördlich des Flusses füllen",
+   SurveyTheNorthernPlainsForRevenue: "Die nördlichen Ebenen für Steuereinnahmen vermessen",
+   ATigerOnTheNorthernPlains: "Ein Tiger auf den nördlichen Ebenen",
+   ATigerOnTheNorthernPlainsDesc:
+      "Xu, Huainan und Cao Caos Kernland unterstehen nun Wus Siegel. Das Banner des Berghäuptlings, das einst auf den Höhen Wuchengs aufstieg, weht jetzt über der Zentralebene. Ein Reich, das von den südlichen Hügeln bis jenseits des Huai reicht, lässt sich nicht mehr wie eine Bergfeste regieren. Unsere leitenden Offiziere und Schreiber legen uns drei Ordnungen vor, um unsere Herrschaft im Norden dauerhaft zu begründen.",
+   CharterANorthernRevenueBureau: "Eine nördliche Steuerbehörde einrichten",
+   RaisePermanentNorthernLevies: "Ständige nördliche Aufgebote ausheben",
+   SeatASecondCourtBeyondTheHuai: "Einen zweiten Hof jenseits des Huai einrichten",
 };
