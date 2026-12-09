@@ -2,7 +2,7 @@
 
 ## Shared prompt
 
-Use this block in each generation prompt, followed by the scene brief and explicit roles for the supplied references:
+Use this block in each generation prompt, followed by the scene brief. Number references in attachment order and state what to use and what to ignore for each: “Image 1 supplies ink linework and pigment texture only. Image 2 supplies the commander's likeness; ignore its armor, pose and background.”
 
 > Heroic Three Kingdoms storytelling in classical Chinese Gongbi painting (工笔画): meticulous fine-line ink contouring, smooth mineral pigment washes and traditional illustrated-history linework. Depict Late Eastern Han / Three Kingdoms clothing, not later theatrical costumes. Expressive faces, purposeful gestures, clear silhouettes and one strong focal action readable at game-dialog size. Fine natural line variation, carefully delineated textiles, armor lacing, architecture and landscape. Subtle ivory paper fibers and mineral pigment granulation, not a brown aging filter or noisy overlay. Choose a scene-specific balance of vermilion, malachite, azurite, ochre, charcoal, ivory and restrained gold; do not give every scene the same beige ground and robe colors. Layered pictorial depth, deliberate negative space and controlled light-dark contrast. Movement, weather, painted night or firelight are welcome when appropriate to the story. No 3D, photorealism, photographic faces, anime, oil painting, cinematic post-processing or blur. No text, pseudo-characters, captions, logos, watermark, lettered seals, frames or collage. Opaque square background.
 
@@ -14,6 +14,12 @@ Use this block in each generation prompt, followed by the scene brief and explic
 - **Reconstruction:** an identified original guides compositional relationships, not identity or wardrobe by default. Apply the source-verification requirements in [production.md](production.md).
 
 Do not use a complete previous event image as the default composition reference. It encourages repeated staging and propagates defects; use it only for a deliberate targeted edit or reconstruction.
+
+## Targeted repairs
+
+Identify one visible defect by location, describe the correction and end with what must stay unchanged: “Reconnect the reins to the foreground rider's left hand. Keep the rider's face, the horse's pose and the surrounding formation unchanged.”
+
+Optional reading: [Google's Nano Banana 3 prompting guide](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) has more examples of directing references and edits.
 
 ## Historical wardrobe
 

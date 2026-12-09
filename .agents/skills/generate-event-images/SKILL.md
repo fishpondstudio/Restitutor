@@ -34,9 +34,9 @@ Read [art-direction.md](references/art-direction.md) for the shared prompt, refe
 
 Default to reimagined Gongbi scenes. Reconstruct a specific source only when requested or when it materially fits an iconic event; follow the source and credit rules in [production.md](references/production.md).
 
-Use `GEMINI_API_KEY` with Nano Banana. Verify `gemini-nano-banana-2.1` through the provider's model listing before generation. If unavailable, verify a supported successor in Google's official documentation; do not silently switch provider. Never log or persist the key, reference bytes or base64 responses.
+Use Nano Banana 3 (`gemini-nano-banana-3`) for generation and edits. The existing `generateContent` workflow with `GEMINI_API_KEY` can be retained; see [Google's Nano Banana 3 developer guide](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3). Verify the model is available through the configured provider's model listing before generation. If unavailable, report the access issue rather than substituting another model or provider. Never log or persist the key, reference bytes or base64 responses.
 
-Generate **1024×1024, square 1:1**, normally two distinct candidates per image group—not per event. Allow at most two additional targeted repair/regeneration requests per image. Bound concurrency and transient retries; do not retry permanent failures or rerun completed jobs. Use unique candidate filenames.
+Request native **1K** output at **1:1** (1024×1024), normally two distinct candidates per image group—not per event. Allow at most two additional targeted repair/regeneration requests per image. Bound concurrency and transient retries; do not retry permanent failures or rerun completed jobs. Use unique candidate filenames.
 
 ## 3. Inspect and select
 
