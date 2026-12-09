@@ -7380,6 +7380,8 @@ export const ES = {
       "In the encampment at Dongshi, Zhang Yang's own officer Yang Chou slipped into his commander's tent by night and murdered him, hoping to carry the Grand Marshal's head to Cao Cao. Before dawn, the loyal captain Sui Gu struck Yang Chou down in vengeance and rallied the grieving troops at Shequan. With Zhang Yang's seal recovered from the bloodstained tent, the clerks and officers of Henei present it to the next governor to hold his lands together.",
    AvengeTheFallenAndTakeTheSeal: "Avenge the fallen and take the seal",
    AcrossTheYellowRiver: "Across the Yellow River",
+   AcrossTheYellowRiverToChenliuDesc:
+      "With Cao Cao's heartland south of the Yellow River brought under Yewang's seal, our couriers ride from Henei to Chenliu on the plains of Yanzhou without pausing at rival barriers. County records and grain depots from both banks now strain our old commandery offices. Our senior clerks propose extending Yewang's civil bureaus across the river, while our generals favor permanent military posts commanding every crossing.",
    ExtendYewangsOfficesAcrossTheRiver: "Extend Yewang's offices across the river",
    GarrisonTheSouthernRiverCrossings: "Garrison the southern river crossings",
    TheRoadBackToChangan: "The Road Back to Chang'an",
@@ -7398,6 +7400,4 @@ export const ES = {
    SeatASecondCourtBesideTheCapitals: "Seat a second court beside the capitals",
    SurveyTheEstatesOfBothCapitals: "Survey the estates of both capitals",
    RaisePermanentArmiesForTheRealm: "Raise permanent armies for the realm",
-   AcrossTheYellowRiverToChenliuDesc:
-      "With Cao Cao's heartland south of the Yellow River brought under Yewang's seal, our couriers ride from Henei to Chenliu on the plains of Yanzhou without pausing at rival barriers. County records and grain depots from both banks now strain our old commandery offices. Our senior clerks propose extending Yewang's civil bureaus across the river, while our generals favor permanent military posts commanding every crossing.",
 };
