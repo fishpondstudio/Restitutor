@@ -648,7 +648,7 @@ const _Province = {
       ],
       culture: "NorthernHan",
       religion: "Confucianism",
-      upgrades: [],
+      upgrades: ["TreatyRevenues", "FortifiedAdministration", "VeteranGenerals"],
    },
    MaTeng: {
       code: "MT",
@@ -705,7 +705,7 @@ const _Province = {
       tiles: [14811216, 14811217, 14811218, 14876753, 14876754],
       culture: "NorthernHan",
       religion: "Confucianism",
-      upgrades: [],
+      upgrades: ["MartialSociety", "InlandAmbition", "HighlandLogistics"],
    },
    LiuYao: {
       code: "YA",

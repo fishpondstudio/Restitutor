@@ -58,6 +58,8 @@ import { YanBaihuEvents } from "./ThreeKingdoms/YanBaihuEvents";
 import { YuanShaoEvents } from "./ThreeKingdoms/YuanShaoEvents";
 import { YuanShuEvents } from "./ThreeKingdoms/YuanShuEvents";
 import { ZhangLuEvents } from "./ThreeKingdoms/ZhangLuEvents";
+import { ZhangYanEvents } from "./ThreeKingdoms/ZhangYanEvents";
+import { ZhangYangEvents } from "./ThreeKingdoms/ZhangYangEvents";
 
 export const RomeEvents = {
    ...LugdunensisEvents,
@@ -122,6 +124,8 @@ export const ThreeKingdomsEvents = {
    ...YuanShaoEvents,
    ...YuanShuEvents,
    ...ZhangLuEvents,
+   ...ZhangYanEvents,
+   ...ZhangYangEvents,
    ...ThreeKingdomsMissionEvents,
 } as const satisfies Record<string, IGameEventConfig>;
 

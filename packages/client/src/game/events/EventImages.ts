@@ -237,6 +237,12 @@ import TKYijingBeacon from "../../assets/images/events/TKYijingBeacon.webp";
 import TKYijingGranaries from "../../assets/images/events/TKYijingGranaries.webp";
 import TKYuanShuBetrothalGifts from "../../assets/images/events/TKYuanShuBetrothalGifts.webp";
 import TKYuanShuHoneyWater from "../../assets/images/events/TKYuanShuHoneyWater.webp";
+import TKZhangYanAnguoPatent from "../../assets/images/events/TKZhangYanAnguoPatent.webp";
+import TKZhangYanBlackMountains from "../../assets/images/events/TKZhangYanBlackMountains.webp";
+import TKZhangYangDongshiMuster from "../../assets/images/events/TKZhangYangDongshiMuster.webp";
+import TKZhangYangDongshiTreachery from "../../assets/images/events/TKZhangYangDongshiTreachery.webp";
+import TKZhangYangWanderingCourt from "../../assets/images/events/TKZhangYangWanderingCourt.webp";
+import TKZhangYanYijingSmoke from "../../assets/images/events/TKZhangYanYijingSmoke.webp";
 import TKZhaoYunReunion from "../../assets/images/events/TKZhaoYunReunion.webp";
 import TolbiacBattle from "../../assets/images/events/TolbiacBattle.webp";
 import ToledoBridge from "../../assets/images/events/ToledoBridge.webp";
@@ -270,6 +276,42 @@ interface IEventImage extends ImageWithCredit {
 }
 
 export const EventImage = {
+   TKZhangYangWanderingCourt: {
+      scenario: "ThreeKingdoms194",
+      url: TKZhangYangWanderingCourt,
+      credit: "This image is upscaled, reconstructed or assisted by AI-powered models",
+      keywords: ["ThreeKingdoms", "ZhangYang", "YellowRiver", "Luoyang", "GrainCarts", "Ferry", "Timber", "Convoy"],
+   },
+   TKZhangYangDongshiMuster: {
+      scenario: "ThreeKingdoms194",
+      url: TKZhangYangDongshiMuster,
+      credit: "This image is upscaled, reconstructed or assisted by AI-powered models",
+      keywords: ["ThreeKingdoms", "ZhangYang", "Dongshi", "Bingzhou", "Cavalry", "Dispatch", "Muster", "Autumn"],
+   },
+   TKZhangYangDongshiTreachery: {
+      scenario: "ThreeKingdoms194",
+      url: TKZhangYangDongshiTreachery,
+      credit: "This image is upscaled, reconstructed or assisted by AI-powered models",
+      keywords: ["ThreeKingdoms", "ZhangYang", "Dongshi", "SuiGu", "Tent", "Night", "Lantern", "Seal", "Succession"],
+   },
+   TKZhangYanBlackMountains: {
+      scenario: "ThreeKingdoms194",
+      url: TKZhangYanBlackMountains,
+      credit: "This image is upscaled, reconstructed or assisted by AI-powered models",
+      keywords: ["ThreeKingdoms", "ZhangYan", "Taihang", "BlackMountains", "Stockade", "Pass", "Commission", "Muster"],
+   },
+   TKZhangYanYijingSmoke: {
+      scenario: "ThreeKingdoms194",
+      url: TKZhangYanYijingSmoke,
+      credit: "This image is upscaled, reconstructed or assisted by AI-powered models",
+      keywords: ["ThreeKingdoms", "ZhangYan", "Yijing", "Taihang", "Smoke", "Beacon", "Scout", "Dusk", "March"],
+   },
+   TKZhangYanAnguoPatent: {
+      scenario: "ThreeKingdoms194",
+      url: TKZhangYanAnguoPatent,
+      credit: "This image is upscaled, reconstructed or assisted by AI-powered models",
+      keywords: ["ThreeKingdoms", "ZhangYan", "Anguo", "Envoy", "ImperialPatent", "Seal", "TimberHall", "Diplomacy"],
+   },
    TKWangLangKuaijiShrine: {
       scenario: "ThreeKingdoms194",
       url: TKWangLangKuaijiShrine,

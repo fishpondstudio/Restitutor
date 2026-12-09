@@ -674,6 +674,10 @@ const _ProvinceUpgrades = {
       desc: (save) =>
          $t(L.$1StabilityForEachCoreTileProducing$2UpTo$3, "+1", getResourceName("grain", save.state.scenario), "+10"),
    },
+   HighlandLogistics: {
+      name: () => $t(L.HighlandLogistics),
+      desc: () => $t(L.$1ArmyMaintenanceForEachCoreHillOrMountainTileUpTo$2, "-2%", "-25%"),
+   },
 } as const satisfies Record<string, IProvinceUpgrade>;
 
 export type ProvinceUpgrade = keyof typeof _ProvinceUpgrades;

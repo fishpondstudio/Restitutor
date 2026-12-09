@@ -25,7 +25,7 @@ import {
 } from "./ProvinceLogic";
 import { provinceResourceOf } from "./ResourceLogic";
 import { hasScenarioFlag } from "./ScenarioLogic";
-import { getTileManpower } from "./TileLogic";
+import { getTileManpower, getTileTerrain } from "./TileLogic";
 import { endTimedActionAndResetCooldown, getTimedActionTimeLeft, startTimedAction } from "./TimedActionLogic";
 import {
    getCharacterInSlot,
@@ -195,6 +195,21 @@ export function getArmyMaintenanceCost(
          name: ProvinceUpgrades.CavalryLogistics.name(),
          value: -Math.min(cavalryUnit * 0.005, 0.25),
       });
+   }
+   if (hasProvinceUpgrade("HighlandLogistics", province, save)) {
+      let highlandTileCount = 0;
+      for (const tile of getProvinceCoreTilesCached(province, save)) {
+         const terrain = getTileTerrain(tile);
+         if (terrain === "Hill" || terrain === "Mountain") {
+            ++highlandTileCount;
+         }
+      }
+      if (highlandTileCount > 0) {
+         breakdown.multiply.push({
+            name: ProvinceUpgrades.HighlandLogistics.name(),
+            value: -Math.min(highlandTileCount * 0.02, 0.25),
+         });
+      }
    }
    if (hasProvinceUpgrade("MercantileLogistics", province, save)) {
       const tradeCount = getProvinceTrades(province, save).size;

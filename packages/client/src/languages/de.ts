@@ -7340,4 +7340,106 @@ export const DE = {
    CharterANorthernRevenueBureau: "Eine nördliche Steuerbehörde einrichten",
    RaisePermanentNorthernLevies: "Ständige nördliche Aufgebote ausheben",
    SeatASecondCourtBeyondTheHuai: "Einen zweiten Hof jenseits des Huai einrichten",
+   HighlandLogistics: "Gebirgslogistik",
+   $1ArmyMaintenanceForEachCoreHillOrMountainTileUpTo$2: "$1 Armeeunterhalt für jedes Kerngebiet mit Hügel- oder Gebirgsgelände (bis zu $2)",
+   TheBlackMountainConfederacy: "Der Bund der Schwarzen Berge",
+   TheBlackMountainConfederacyDesc:
+      "Auf den Kämmen des Taihang unterstehen Häuptlinge, die einst als versprengte Gesetzlose kämpften, nun Zhang Yan, der Fliegenden Schwalbe. Da der Han-Hof unsere Bergfesten nicht einnehmen konnte, verlieh er ihm selbst das Siegel des Hofgenerals zur Niederschlagung von Unruhen und das Recht, örtliche Beamte zu ernennen. Vor unserer Halle fordern die Berghauptleute, ihre Scharen für Beutezüge in die Ebene zu schulen. Die Ältesten der Täler bitten dagegen darum, ihre Felder unter unserem vom Hof verliehenen Siegel erfassen zu lassen.",
+   MusterTheMountainBandsForWar: "Die Bergscharen zum Krieg aufbieten",
+   RegisterTheValleysUnderOurSeal: "Die Täler unter unserem Siegel erfassen",
+   EnvoysFromYouzhou: "Gesandte aus Youzhou",
+   EnvoysFromYouzhouDesc:
+      "Reiter aus Gongsun Zans Grenzlagern haben die nördlichen Pässe überquert und drängen in ihren Briefen auf eine gemeinsame Front gegen Yuan Shao. Unten in der Ebene nennen Yuan Shaos Amtsleute unsere Gefolgschaft noch immer Bergbanditen und warten auf eine Gelegenheit, unsere Täler abzuriegeln. Ein Bündnis mit Youzhou eröffnet uns den Weg zu einem gemeinsamen Angriff auf die Provinz Ji. Halten wir uns heraus, können wir die Höhen befestigen und zusehen, wie sich die beiden Fürsten des Nordens gegenseitig schwächen.",
+   SwearAMountainPactWithGongsunZan: "Mit Gongsun Zan einen Bund in den Bergen schwören",
+   FortifyTheRidgesAndWatchBothLords: "Die Höhen befestigen und beide Fürsten beobachten",
+   DownFromTheRidges: "Hinab von den Höhen",
+   DownFromTheRidgesDesc:
+      "Jahrelang verspotteten die großen Familien von Ji das Heer der Schwarzen Berge als Bergvolk, das von Wurzeln und gestohlenem Korn lebte. Nun schicken vier Bezirke der Hebei-Ebene ihre Wagen direkt zu unseren Pässen. Unsere Verwalter drängen darauf, in den fruchtbaren Flussorten den Ackerbau auszubauen, um unsere wachsende Gefolgschaft zu ernähren. Die Hauptleute wollen dagegen in den Dörfern der Ebene ein reguläres Heer ausheben, das jedem Fürsten in offener Schlacht begegnen kann.",
+   SeizeTheGrainOfTheNorthernPlains: "Das Getreide der nördlichen Ebenen in Besitz nehmen",
+   EnrollThePlainVillagesIntoOurLevy: "In den Dörfern der Ebene unser Aufgebot ausheben",
+   TheSmokeOverYijing: "Rauch über Yijing",
+   TheSmokeOverYijingDesc:
+      "Gongsun Xu ritt aus dem belagerten Yijing, um Entsatz zu erbitten. Auf seinen Ruf hin sind unsere Truppen in drei Abteilungen aus den Bergen herabgezogen. Doch unsere Späher sehen Stunden, bevor unsere Vorhut in Stellung ist, eine Signalsäule bei Yijing aufsteigen. Sie fürchten, Yuan Shao habe Gongsun Zans Brief abgefangen und wolle uns in einen Hinterhalt locken. Unsere Hauptleute warten auf das Zeichen zum Angriff auf Yuan Shaos Linien oder zum sicheren Rückzug in den Taihang.",
+   DriveOurColumnsTowardYijing: "Unsere Truppen auf Yijing vorrücken lassen",
+   WithdrawOurBannersToTheTaihang: "Unsere Truppen in den Taihang zurückziehen",
+   BothSlopesOfTheTaihang: "Zu beiden Seiten des Taihang",
+   BothSlopesOfTheTaihangDesc:
+      "Sechs Bezirke westlich des Taihang, die einst von Yewang aus verwaltet wurden, unterstehen nun unseren Offizieren. Wir halten beide Flanken des Gebirges und kontrollieren damit sowohl das Eisenhandwerk aus Shangdang als auch die Salzstraßen durch die Hochtäler. Unsere Schreiber möchten Zollstellen an den Talstraßen einrichten. Unsere Hauptleute würden lieber die Westpässe gegen einen Gegenvorstoß aus Henei oder Guanzhong befestigen.",
+   TaxTheSaltAndIronOfTheValleys: "Salz und Eisen aus den Tälern besteuern",
+   GarrisonTheWesternMountainPasses: "Die westlichen Gebirgspässe mit Garnisonen sichern",
+   MastersOfYeAndJi: "Herren über Ye und Ji",
+   MastersOfYeAndJiDesc:
+      "Yuan Shaos letzte Kommandantur hat ihr Siegel übergeben. Das Banner des Heeres der Schwarzen Berge weht nun über den Toren von Ye. Die großen Hallen, einst für vier Generationen höchster Würdenträger erbaut, stehen Männern offen, die früher in Bergfesten Rat hielten. Um die weiten Ebenen von Ji zu regieren, brauchen wir mehr als Berghauptleute. Wir müssen entscheiden, ob wir die Ämter von Ye mit eigenen Schreibern besetzen oder die eroberten Garnisonen zum Kern eines stehenden Heeres machen.",
+   StaffYesHallsWithOurOwnClerks: "Die Ämter von Ye mit eigenen Schreibern besetzen",
+   TurnThePlainsGarrisonsIntoOurArmy: "Die Garnisonen der Ebene in unser Heer eingliedern",
+   TheSealOfAnguo: "Das Siegel von Anguo",
+   TheSealOfAnguoDesc:
+      "Ein Gesandter von Cao Caos Hof bringt eine kaiserliche Ernennungsurkunde. Sie macht Zhang Yan zum General, der den Norden befriedet, und zum Marquis von Anguo. Das Heer der Schwarzen Berge soll seinen Platz unter den regulären Befehlshabern des Reiches einnehmen. Nehmen wir die Ehren des Hofes an, gewinnen wir die Gunst des Kaisers und sichern den Frieden an unserer Südflanke. Weisen wir die Urkunde zurück, behalten wir unsere Freiheit, doch unsere Hauptleute warnen, dass wir damit Cao Caos Zorn auf uns ziehen.",
+   AcceptCaoCaosPatentOfAnguo: "Cao Caos Ernennungsurkunde für Anguo annehmen",
+   RefuseTheSealAndKeepTheHillsFree: "Das Siegel ablehnen und die Berge frei halten",
+   ToTheBohaiShore: "An die Küste des Bohai-Meeres",
+   ToTheBohaiShoreDesc:
+      "Aus unseren Tälern im Landesinneren sind wir durch sechs Bezirke Youzhous und vier Bezirke Qingzhous vorgedrungen. Unser Siegel gilt nun bis zu den Salzmarschen und Tiefwasserhäfen des Bohai-Meeres. Händler von der ganzen Nordküste bitten um das Recht, Getreide, Eisen und Holz zwischen unseren Häfen zu befördern. Die Schiffbauer an der Küste bitten um Holz und Geld, um die Werften und Werkstätten an den Buchten auszubauen.",
+   CharterMerchantSailsOnTheBohai: "Den Handelsschiffen auf dem Bohai-Meer Fahrrechte gewähren",
+   BuildShipyardsAndCoastalWorkshops: "Werften und Werkstätten an der Küste bauen",
+   TheNameOfZhangNiujue: "Der Name Zhang Niujue",
+   TheNameOfZhangNiujueDesc:
+      "Lange bevor er als Zhang Yan bekannt wurde, leistete der junge Chu Yan dem sterbenden Rebellenführer Zhang Niujue einen Eid und nahm dessen Namen an, um die Bergbevölkerung zusammenzuhalten. Nach Jahrzehnten des Krieges und der Herrschaft ist Zhang Yan nun friedlich in seiner Halle gestorben. Wo einst nur Bergfesten standen, hinterlässt er ein beständiges Herrschaftsgebiet. Seine Ältesten wickeln das Siegel in Seide und legen es in die Hände seines Nachfolgers.",
+   HonorHisNameAndCarryTheSealOn: "Seinen Namen ehren und das Siegel weitertragen",
+   FromTheMountainsToTheYellowRiver: "Aus den Bergen an den Gelben Fluss",
+   FromTheMountainsToTheYellowRiverDesc:
+      "Von den westlichen Gipfeln Bingzhous und Heneis bis über den Gelben Fluss in die einst von Cao Cao und Lu Bu beherrschten Ebenen gebietet der Bund aus den Schwarzen Bergen nun über das Herz Nordchinas. Ein Reich aus Gebirgspässen, Furten und ummauerten Hauptstädten lässt sich nicht länger wie eine Bergfeste regieren. Unsere leitenden Offiziere und Schreiber legen uns drei Ordnungen vor, um unsere Herrschaft im Norden dauerhaft zu sichern.",
+   CharterARevenueBureauForTheNorth: "Eine Steuerbehörde für den Norden einrichten",
+   RaisePermanentNorthernArmies: "Stehende Heere für den Norden aufstellen",
+   SeatASecondCourtOnThePlains: "Einen zweiten Hof in der Ebene einrichten",
+   TheCrossroadsOfHenei: "Die Wegkreuzung von Henei",
+   TheCrossroadsOfHeneiDesc:
+      "Als Verwalter von Henei hält Zhang Yang Yewang und die Gebirgspässe von Bingzhou, über die Flüchtlinge, Gesandte und umherziehende Hauptleute zwischen Guanzhong und den östlichen Ebenen verkehren. Unser Statthalter ist für seine Milde und Gastfreundschaft bekannt, doch an jeder Grenze rüsten seine Rivalen auf. Die örtlichen Verwalter möchten Vertriebene am fruchtbaren Nordufer des Gelben Flusses ansiedeln, während unsere Hauptleute die Reiter aus Shangdang und Yunzhong aufbieten wollen.",
+   SettleRefugeesOnTheRiverFarms: "Flüchtlinge auf den Höfen am Fluss ansiedeln",
+   MusterTheHorsemenOfBingzhou: "Die Reiter aus Bingzhou aufbieten",
+   GrainForTheWanderingCourt: "Getreide für den Hof auf der Flucht",
+   GrainForTheWanderingCourtDesc:
+      "Yewang erreicht die Nachricht, dass Kaiser Xian vor den Kämpfen in Chang'an geflohen ist und in Lumpen den Gelben Fluss überquert hat. Seine Minister müssen unterwegs nach Nahrung suchen. Zhang Yang ist der nächstgelegene Fürst mit vollen Kornspeichern und freien Straßen nach Luoyang. Ziehen wir mit Kornwagen und Zimmerleuten nach Süden, geleiten den Hof und bauen in den Ruinen neue Hallen, gewinnen wir die Gunst des Kaisers und dauerhaftes Wohlwollen. Versammeln wir unsere Hauptleute an den Furten, können wir im Namen des Kaisers gegen Li Jues Verfolgung vorgehen.",
+   EscortTheCourtAndRebuildLuoyang: "Den Hof geleiten und Luoyang wiederaufbauen",
+   HoldTheFordsAgainstLiJuesPursuit: "Die Furten gegen Li Jues Verfolger halten",
+   TheTaihangStrongholds: "Die Festen des Taihang",
+   TheTaihangStrongholdsDesc:
+      "Die Festen der Schwarzen Berge auf den Höhen des Taihang gehorchen nun Yewang, statt unsere östlichen Täler zu plündern. Die Saumpfade von Bingzhou in die Hebei-Ebene sind frei und unterstehen einem einzigen Siegel. Unsere Schreiber bringen neue Verzeichnisse der Felder im Hochland, die in die Steuerlisten aufgenommen werden können. Unsere Hauptleute wollen die Bergspäher anwerben, die jeden Engpass des Gebirges kennen.",
+   SurveyTheHiddenMountainValleys: "Die verborgenen Bergtäler vermessen",
+   EnlistTheScoutsOfTheTaihang: "Die Späher des Taihang anwerben",
+   DongZhaosLetterFromXu: "Dong Zhaos Brief aus Xu",
+   DongZhaosLetterFromXuDesc:
+      "Dong Zhao, der einst an Zhang Yangs Seite in Henei diente, schreibt von Cao Caos Hof in Xu. Da sich der kaiserliche Haushalt südlich des Flusses niederlässt, bittet er um freie Straßen, Getreidelieferungen und freundschaftlichen Briefwechsel. Unsere Schreiber meinen, dass uns die Treue zu Xu kaiserliche Ehren einbringt und die Südgrenze befriedet. Unsere Offiziere warnen, dass Henei am Gelben Fluss eingeengt bliebe, wenn wir Cao Cao die Gewalt über den Hof überlassen.",
+   SendEnvoysAndProvisionsToXu: "Gesandte und Vorräte nach Xu schicken",
+   GuardOurCrossingsOnTheYellowRiver: "Unsere Übergänge am Gelben Fluss bewachen",
+   ADebtOfBingzhou: "Eine alte Schuld aus Bingzhou",
+   ADebtOfBingzhouDesc:
+      "Boten reiten mit dringenden Bitten Lu Bus in Yewang ein. Cao Caos Heere setzen ihm schwer zu. Als Li Jue vor Jahren ein Kopfgeld auf Lu Bu aussetzte, gewährte Zhang Yang seinem alten Kameraden aus Bingzhou Zuflucht, statt ihn zu verraten. Unsere Truppen sammeln sich bereits in Dongshi. Wir können ausrücken und Cao Caos Flanke bedrohen, um Lu Bu zu entlasten, oder ihm insgeheim Rat senden und Heneis Speicher aus einem weiteren Krieg heraushalten.",
+   MarchFromDongshiToRelieveLuBu: "Von Dongshi aus Lu Bu zu Hilfe ziehen",
+   SendQuietCounselAndHoldHenei: "Insgeheim Rat senden und Henei halten",
+   TreacheryAtDongshi: "Verrat in Dongshi",
+   TreacheryAtDongshiDesc:
+      "Im Lager von Dongshi schlich sich Zhang Yangs eigener Offizier Yang Chou nachts in das Zelt seines Befehlshabers und ermordete ihn. Er hoffte, Cao Cao den Kopf des Großmarschalls bringen zu können. Noch vor Tagesanbruch erschlug der treue Hauptmann Sui Gu den Mörder aus Rache und sammelte die trauernden Truppen bei Shequan. Zhang Yangs Siegel wurde aus dem blutbefleckten Zelt geborgen. Die Schreiber und Offiziere Heneis überreichen es dem nächsten Statthalter, damit er Zhang Yangs Land zusammenhält.",
+   AvengeTheFallenAndTakeTheSeal: "Den Gefallenen rächen und das Siegel übernehmen",
+   AcrossTheYellowRiver: "Jenseits des Gelben Flusses",
+   AcrossTheYellowRiverToChenliuDesc:
+      "Cao Caos Kernland südlich des Gelben Flusses untersteht nun Yewangs Siegel. Unsere Boten reiten von Henei nach Chenliu in der Ebene von Yanzhou, ohne an den Schlagbäumen rivalisierender Fürsten anhalten zu müssen. Die Bezirksregister und Kornspeicher beider Ufer überlasten unsere alten Kommandanturämter. Unsere leitenden Schreiber wollen Yewangs Zivilverwaltung auf das andere Ufer ausdehnen, während unsere Generäle dauerhafte Militärposten an allen Übergängen bevorzugen.",
+   ExtendYewangsOfficesAcrossTheRiver: "Yewangs Verwaltung auf das andere Ufer ausdehnen",
+   GarrisonTheSouthernRiverCrossings: "Die südlichen Flussübergänge mit Garnisonen sichern",
+   TheRoadBackToChangan: "Der Weg zurück nach Chang'an",
+   TheRoadBackToChanganDesc:
+      "Alle westlichen Bezirke Li Jues schicken ihre Register nun über Hedong und den Tong-Pass nach Osten. Chang'an und das Wei-Tal unterstehen damit unserem Siegel. Auf derselben Straße, auf der Zhang Yang einst auf die ausgehungerte kaiserliche Reisegesellschaft traf, sind Händler und Amtsboten wieder sicher unterwegs. Unsere Minister möchten die kaiserlichen Poststationen wiederherstellen, um unser Ansehen am Hof zu heben. Unsere Quartiermeister wollen die erbeuteten Ernten des Wei-Tals als Vorräte für die Feldheere einlagern.",
+   RestoreTheImperialRoadToChangan: "Die Kaiserstraße nach Chang'an wiederherstellen",
+   ProvisionOurWesternFieldArmies: "Unsere westlichen Feldheere mit Vorräten versorgen",
+   FromBingzhouToTheHebeiPlain: "Von Bingzhou in die Hebei-Ebene",
+   FromBingzhouToTheHebeiPlainDesc:
+      "Über die Pässe des Taihang sind wir nach Ye und in die reichen Kommandanturen von Ji hinabgezogen. Unser Siegel verbindet nun Eisen und Holz aus Bingzhou mit Getreide und Tuch aus der nördlichen Ebene. Händler, die einst rivalisierenden Fürsten Zoll zahlten, bitten um feste Handelsrechte zwischen Yewang und Ye. Die Meister der Zünfte bieten an, die Webereien, Gießereien und Werkstätten auszubauen, die beide Regionen versorgen.",
+   CharterTradeFromBingzhouToYe: "Den Handel von Bingzhou nach Ye privilegieren",
+   ExpandTheWorkshopsAcrossJiAndYe: "Die Werkstätten in Ji und Ye ausbauen",
+   GuardianOfTheTwoCapitals: "Hüter der beiden Hauptstädte",
+   GuardianOfTheTwoCapitalsDesc:
+      "Von Chang'an hinter den westlichen Pässen bis nach Luoyang und in die fruchtbaren Flussebenen, um die einst Cao Cao und Lu Bu stritten, unterstehen beide kaiserlichen Hauptstädte nun Henei. Was als stiller Zufluchtsort in Yewang begann, ist zum Rückgrat des Han-Kernlands geworden. Unsere Minister legen uns drei Ordnungen vor, um eine dauerhafte Herrschaft im Reich zu begründen.",
+   SeatASecondCourtBesideTheCapitals: "Nahe den Hauptstädten einen zweiten Hof einrichten",
+   SurveyTheEstatesOfBothCapitals: "Die Güter beider Hauptstädte vermessen",
+   RaisePermanentArmiesForTheRealm: "Stehende Heere für das Reich aufstellen",
 };

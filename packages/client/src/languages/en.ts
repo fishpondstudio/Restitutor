@@ -7221,4 +7221,106 @@ export const EN = {
    CharterANorthernRevenueBureau: "Charter a northern revenue bureau",
    RaisePermanentNorthernLevies: "Raise permanent northern levies",
    SeatASecondCourtBeyondTheHuai: "Seat a second court beyond the Huai",
+   HighlandLogistics: "Highland Logistics",
+   $1ArmyMaintenanceForEachCoreHillOrMountainTileUpTo$2: "$1 Army Maintenance for each core Hill or Mountain tile (up to $2)",
+   TheBlackMountainConfederacy: "The Black Mountain Confederacy",
+   TheBlackMountainConfederacyDesc:
+      "Across the Taihang ridges, chieftains who once fought as scattered outlaws now answer to Zhang Yan, the Flying Swallow. Unable to dislodge our mountain stockades, the Han court itself granted him the seal of General of the Household Who Pacifies Difficulty, with leave to appoint local officials. Outside our hall, hill captains call to drill the bands for raids onto the plains, while valley elders ask to register their fields under our court-sanctioned seal.",
+   MusterTheMountainBandsForWar: "Muster the mountain bands for war",
+   RegisterTheValleysUnderOurSeal: "Register the valleys under our seal",
+   EnvoysFromYouzhou: "Envoys from Youzhou",
+   EnvoysFromYouzhouDesc:
+      "Riders from Gongsun Zan's frontier camps have climbed the northern passes with letters urging a joint front against Yuan Shao. On the plains below, Yuan Shao's prefects still call our followers mountain bandits and wait for a chance to seal our valleys shut. Swearing a pact with Youzhou opens the road to strike Ji Province together; holding aloof lets us fortify the ridges and watch both northern lords bleed each other white.",
+   SwearAMountainPactWithGongsunZan: "Swear a mountain pact with Gongsun Zan",
+   FortifyTheRidgesAndWatchBothLords: "Fortify the ridges and watch both lords",
+   DownFromTheRidges: "Down from the Ridges",
+   DownFromTheRidgesDesc:
+      "For years the great families of Ji mocked the Black Mountain host as hillmen who lived on roots and stolen grain. Now four districts of the Hebei plain send their carts straight to our passes. Our stewards urge turning the fertile river towns to steady farming for our growing following, while our captains want to enroll the plains villages into a regular army able to meet any lord in open battle.",
+   SeizeTheGrainOfTheNorthernPlains: "Seize the grain of the northern plains",
+   EnrollThePlainVillagesIntoOurLevy: "Enroll the plain villages into our levy",
+   TheSmokeOverYijing: "The Smoke Over Yijing",
+   TheSmokeOverYijingDesc:
+      "Gongsun Xu rode out of besieged Yijing begging for relief, and our columns have marched down from the mountains in three divisions to answer the call. Yet our forward scouts sight a column of signal smoke rising near Yijing hours before our own vanguard is in position, and fear Yuan Shao has intercepted Gongsun Zan's letter to spring an ambush. Our captains await the signal to charge into Yuan Shao's lines or pull back safely to the Taihang ridges.",
+   DriveOurColumnsTowardYijing: "Drive our columns toward Yijing",
+   WithdrawOurBannersToTheTaihang: "Withdraw our banners to the Taihang",
+   BothSlopesOfTheTaihang: "Both Slopes of the Taihang",
+   BothSlopesOfTheTaihangDesc:
+      "Six districts west of the Taihang ridges, once governed from Yewang, now answer to our officers. With both flanks of the mountain range in our hands, ironwork from Shangdang and salt roads through the highland valleys pass solely under our watch. Our clerks ask to set tax stations along the valley roads, while our captains prefer fortifying the western passes against any countermarch from Henei or Guanzhong.",
+   TaxTheSaltAndIronOfTheValleys: "Tax the salt and iron of the valleys",
+   GarrisonTheWesternMountainPasses: "Garrison the western mountain passes",
+   MastersOfYeAndJi: "Masters of Ye and Ji",
+   MastersOfYeAndJiDesc:
+      "The last commandery of Yuan Shao has surrendered its seal, and the banners of the Black Mountain host now fly above the gates of Ye. Great halls built for four generations of grand excellencies lie open to men who once held council in mountain stockades. Governing the broad plains of Ji requires more than hill captains; we must decide whether to fill Ye's bureaus with our own clerks or turn its captured garrisons into the core of a standing army.",
+   StaffYesHallsWithOurOwnClerks: "Staff Ye's halls with our own clerks",
+   TurnThePlainsGarrisonsIntoOurArmy: "Turn the plains garrisons into our army",
+   TheSealOfAnguo: "The Seal of Anguo",
+   TheSealOfAnguoDesc:
+      "An envoy arrives from Cao Cao's court bearing an imperial patent naming Zhang Yan General Who Pacifies the North and Marquis of Anguo, inviting the Black Mountain host to take its place among the empire's regular commanders. Accepting the court's honors secures imperial favor and keeps our southern flank at peace; turning the patent away preserves our freedom, though our captains warn it will invite Cao Cao's wrath.",
+   AcceptCaoCaosPatentOfAnguo: "Accept Cao Cao's patent of Anguo",
+   RefuseTheSealAndKeepTheHillsFree: "Refuse the seal and keep the hills free",
+   ToTheBohaiShore: "To the Bohai Shore",
+   ToTheBohaiShoreDesc:
+      "Pushing out of our landlocked valleys through six districts of Youzhou and four of Qingzhou, our seal now reaches the salt marshes and deepwater harbors of the Bohai Sea. Merchants from across the northern coast seek charters to carry grain, iron, and timber between our ports, while coastal shipwrights ask for timber and coin to expand the yards and workshops along the bays.",
+   CharterMerchantSailsOnTheBohai: "Charter merchant sails on the Bohai",
+   BuildShipyardsAndCoastalWorkshops: "Build shipyards and coastal workshops",
+   TheNameOfZhangNiujue: "The Name of Zhang Niujue",
+   TheNameOfZhangNiujueDesc:
+      "Long before he was known as Zhang Yan, the boy called Chu Yan swore an oath to the dying rebel chief Zhang Niujue and took his name to hold the mountain people together. Now, after decades of war and council, Zhang Yan has passed quietly in his hall, leaving a lasting domain where once there were only hill stockades. His elders wrap the seal in silk and place it in the hands of his successor.",
+   HonorHisNameAndCarryTheSealOn: "Honor his name and carry the seal on",
+   FromTheMountainsToTheYellowRiver: "From the Mountains to the Yellow River",
+   FromTheMountainsToTheYellowRiverDesc:
+      "From the western peaks of Bingzhou and Henei across the Yellow River into the plains once held by Cao Cao and Lu Bu, the confederacy born in the Black Mountains now commands the heart of northern China. A realm of mountain passes, river fords, and walled capitals can no longer be ruled like a hill stronghold. Our senior officers and clerks lay three charters before us to secure our northern rule for good.",
+   CharterARevenueBureauForTheNorth: "Charter a revenue bureau for the north",
+   RaisePermanentNorthernArmies: "Raise permanent northern armies",
+   SeatASecondCourtOnThePlains: "Seat a second court on the plains",
+   TheCrossroadsOfHenei: "The Crossroads of Henei",
+   TheCrossroadsOfHeneiDesc:
+      "Appointed Administrator of Henei, Zhang Yang holds Yewang and the highland passes of Bingzhou where refugees, envoys, and wandering captains cross between Guanzhong and the eastern plains. Known for his mild hand and generous table, our governor faces rivals arming on every frontier. Local stewards ask to settle displaced households on the rich north bank of the Yellow River, while our captains urge mustering the horsemen of Shangdang and Yunzhong.",
+   SettleRefugeesOnTheRiverFarms: "Settle refugees on the river farms",
+   MusterTheHorsemenOfBingzhou: "Muster the horsemen of Bingzhou",
+   GrainForTheWanderingCourt: "Grain for the Wandering Court",
+   GrainForTheWanderingCourtDesc:
+      "Word reaches Yewang that Emperor Xian has fled the fighting in Chang'an and crossed the Yellow River in rags while his ministers forage for food along the road. Zhang Yang is the nearest lord with full granaries and open roads to Luoyang. Marching south with grain carts and carpenters to escort the court and raise new halls among the ruins will earn imperial favor and lasting goodwill, while rallying our captains along the river fords lets us proclaim a mandate against Li Jue's pursuit.",
+   EscortTheCourtAndRebuildLuoyang: "Escort the court and rebuild Luoyang",
+   HoldTheFordsAgainstLiJuesPursuit: "Hold the fords against Li Jue's pursuit",
+   TheTaihangStrongholds: "The Taihang Strongholds",
+   TheTaihangStrongholdsDesc:
+      "The Black Mountain stockades along the Taihang ridges now answer to Yewang instead of raiding our eastern valleys. Pack roads linking Bingzhou to the Hebei plain lie open under a single seal. Our clerks bring fresh tallies of upland fields ready to enter the tax rolls, while our captains wish to enlist the mountain scouts who know every defile along the range.",
+   SurveyTheHiddenMountainValleys: "Survey the hidden mountain valleys",
+   EnlistTheScoutsOfTheTaihang: "Enlist the scouts of the Taihang",
+   DongZhaosLetterFromXu: "Dong Zhao's Letter from Xu",
+   DongZhaosLetterFromXuDesc:
+      "Dong Zhao, who once served beside Zhang Yang in Henei, writes from Cao Cao's court at Xu asking for open roads, grain shipments, and friendly letters as the emperor's household settles south of the river. Our clerks argue that keeping faith with Xu will bring imperial honors and quiet our southern border; our officers warn that yielding the court's authority to Cao Cao leaves Henei hemmed in along the Yellow River.",
+   SendEnvoysAndProvisionsToXu: "Send envoys and provisions to Xu",
+   GuardOurCrossingsOnTheYellowRiver: "Guard our crossings on the Yellow River",
+   ADebtOfBingzhou: "A Debt of Bingzhou",
+   ADebtOfBingzhouDesc:
+      "Couriers ride into Yewang with urgent pleas from Lu Bu, now pressed hard by Cao Cao's armies. Years ago, when Li Jue placed a bounty on his fellow Bingzhou officer's head, Zhang Yang sheltered Lu Bu rather than betray an old comrade. Our troops are already assembling at Dongshi: we can march out to threaten Cao Cao's flank in Lu Bu's relief, or send quiet counsel and keep Henei's granaries out of another war.",
+   MarchFromDongshiToRelieveLuBu: "March from Dongshi to relieve Lu Bu",
+   SendQuietCounselAndHoldHenei: "Send quiet counsel and hold Henei",
+   TreacheryAtDongshi: "Treachery at Dongshi",
+   TreacheryAtDongshiDesc:
+      "In the encampment at Dongshi, Zhang Yang's own officer Yang Chou slipped into his commander's tent by night and murdered him, hoping to carry the Grand Marshal's head to Cao Cao. Before dawn, the loyal captain Sui Gu struck Yang Chou down in vengeance and rallied the grieving troops at Shequan. With Zhang Yang's seal recovered from the bloodstained tent, the clerks and officers of Henei present it to the next governor to hold his lands together.",
+   AvengeTheFallenAndTakeTheSeal: "Avenge the fallen and take the seal",
+   AcrossTheYellowRiver: "Across the Yellow River",
+   AcrossTheYellowRiverToChenliuDesc:
+      "With Cao Cao's heartland south of the Yellow River brought under Yewang's seal, our couriers ride from Henei to Chenliu on the plains of Yanzhou without pausing at rival barriers. County records and grain depots from both banks now strain our old commandery offices. Our senior clerks propose extending Yewang's civil bureaus across the river, while our generals favor permanent military posts commanding every crossing.",
+   ExtendYewangsOfficesAcrossTheRiver: "Extend Yewang's offices across the river",
+   GarrisonTheSouthernRiverCrossings: "Garrison the southern river crossings",
+   TheRoadBackToChangan: "The Road Back to Chang'an",
+   TheRoadBackToChanganDesc:
+      "All of Li Jue's western districts now send their registers east through Hedong and Tong Pass, placing Chang'an and the Wei valley under our seal. Along the very road where Zhang Yang once met the starving imperial carriage, merchants and official couriers move in safety again. Our ministers ask to restore the imperial post stations to raise our standing at court, while our quartermasters want the captured Wei valley harvests stocked for the field armies.",
+   RestoreTheImperialRoadToChangan: "Restore the imperial road to Chang'an",
+   ProvisionOurWesternFieldArmies: "Provision our western field armies",
+   FromBingzhouToTheHebeiPlain: "From Bingzhou to the Hebei Plain",
+   FromBingzhouToTheHebeiPlainDesc:
+      "Descending from the Taihang passes into Ye and the rich commanderies of Ji, our seal now joins the iron and timber of Bingzhou to the grain and cloth of the northern plain. Merchants who once paid tolls to rival lords petition for regular trading charters between Yewang and Ye, while master craftsmen offer to expand the looms, foundries, and workshops supplying both regions.",
+   CharterTradeFromBingzhouToYe: "Charter trade from Bingzhou to Ye",
+   ExpandTheWorkshopsAcrossJiAndYe: "Expand the workshops across Ji and Ye",
+   GuardianOfTheTwoCapitals: "Guardian of the Two Capitals",
+   GuardianOfTheTwoCapitalsDesc:
+      "From Chang'an behind the western passes to Luoyang and the rich river plains once contested by Cao Cao and Lu Bu, both imperial capitals now answer to Henei. What began as a quiet refuge at Yewang has grown into the anchor of the Han heartland. Our ministers lay three charters before us to establish a lasting order across the realm.",
+   SeatASecondCourtBesideTheCapitals: "Seat a second court beside the capitals",
+   SurveyTheEstatesOfBothCapitals: "Survey the estates of both capitals",
+   RaisePermanentArmiesForTheRealm: "Raise permanent armies for the realm",
 };
