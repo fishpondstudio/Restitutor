@@ -1,4 +1,4 @@
-export const VersionNumber = 34;
+export const VersionNumber = 35;
 export const Version = `0.${VersionNumber}`;
 export const SupportedSaveVersion = 11;
 export const GoldenRatio = (1 + Math.sqrt(5)) / 2;
