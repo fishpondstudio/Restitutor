@@ -39,6 +39,7 @@ import { SiciliaEvents } from "./Rome/SiciliaEvents";
 import { SyriaJudeaEvents } from "./Rome/SyriaJudeaEvents";
 import { TarraconensisEvents } from "./Rome/TarraconensisEvents";
 import { ThraciaEvents } from "./Rome/ThraciaEvents";
+import { CaoCaoEvents } from "./ThreeKingdoms/CaoCaoEvents";
 import { GongsunDuEvents } from "./ThreeKingdoms/GongsunDuEvents";
 import { GongsunZanEvents } from "./ThreeKingdoms/GongsunZanEvents";
 import { HanSuiEvents } from "./ThreeKingdoms/HanSuiEvents";
@@ -52,6 +53,7 @@ import { LuBuEvents } from "./ThreeKingdoms/LuBuEvents";
 import { MaTengEvents } from "./ThreeKingdoms/MaTengEvents";
 import { ShiXieEvents } from "./ThreeKingdoms/ShiXieEvents";
 import { SunCeEvents } from "./ThreeKingdoms/SunCeEvents";
+import { TaoQianEvents } from "./ThreeKingdoms/TaoQianEvents";
 import { ThreeKingdomsMissionEvents } from "./ThreeKingdoms/ThreeKingdomsMissionEvents";
 import { WangLangEvents } from "./ThreeKingdoms/WangLangEvents";
 import { YanBaihuEvents } from "./ThreeKingdoms/YanBaihuEvents";
@@ -106,6 +108,7 @@ export const RomeEvents = {
 } as const satisfies Record<string, IGameEventConfig>;
 
 export const ThreeKingdomsEvents = {
+   ...CaoCaoEvents,
    ...GongsunDuEvents,
    ...GongsunZanEvents,
    ...HanSuiEvents,
@@ -119,6 +122,7 @@ export const ThreeKingdomsEvents = {
    ...MaTengEvents,
    ...ShiXieEvents,
    ...SunCeEvents,
+   ...TaoQianEvents,
    ...WangLangEvents,
    ...YanBaihuEvents,
    ...YuanShaoEvents,

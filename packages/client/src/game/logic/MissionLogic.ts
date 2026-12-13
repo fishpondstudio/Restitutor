@@ -180,6 +180,18 @@ export function* requireProvinceNameOverrideChecks(
    );
 }
 
+export function* requireProvinceNameOverrideNotEqualChecks(
+   province: Province,
+   nameOverride: ProvinceNameOverride,
+   save: SaveGame,
+): ConditionChecks {
+   (yield save.state.provinces[province]?.nameOverride !== nameOverride)?.describe(
+      province === save.state.playerProvince
+         ? $t(L.WeAreNotKnownAs$1, ProvinceNameOverrides[nameOverride]())
+         : $t(L.$1IsNotKnownAs$2, Province[province].name(), ProvinceNameOverrides[nameOverride]()),
+   );
+}
+
 export function setProvinceNameOverrideEffect(nameOverride: ProvinceNameOverride): ICustomEffect {
    return {
       execute: (province, save) => {
@@ -340,6 +352,13 @@ export function* minCoreCoastalTileChecks(minimum: number, province: Province, s
 
 export function* governmentTierChecks(tier: GovernmentTier, province: Province, save: SaveGame): ConditionChecks {
    (yield save.state.provinces[province]?.tier === tier)?.describe($t(L.OurRankIs$1, GovernmentTier[tier].name()));
+}
+
+export function* minGovernmentTierChecks(min: GovernmentTier, province: Province, save: SaveGame): ConditionChecks {
+   const tier = save.state.provinces[province]?.tier;
+   (yield tier !== undefined && GovernmentTier[tier].slots >= GovernmentTier[min].slots)?.describe(
+      $t(L.OurRankIs$1OrHigher, GovernmentTier[min].name()),
+   );
 }
 
 export function* maxGovernmentTierChecks(max: GovernmentTier, province: Province, save: SaveGame): ConditionChecks {

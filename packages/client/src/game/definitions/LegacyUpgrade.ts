@@ -286,8 +286,8 @@ export class LegacyUpgradeDefinitions {
    AttitudeOnTrade: ILegacyUpgradeDefinition = {
       requires: ["InfiltrationRate1"],
       position: [6, 5],
-      name: () => "+10 Attitude For Each Trade",
-      desc: () => "Each active trade with a province increases their attitude towards by 10.",
+      name: () => $t(L.$1AttitudeForEachTrade, "+10"),
+      desc: () => $t(L.EachActiveTradeWithAProvinceIncreasesItsAttitudeTowardsUsBy$1, "10"),
    } as const;
    ImproveRelationsRate1: ILegacyUpgradeModifier = {
       requires: ["ProductionUpgrade1"],

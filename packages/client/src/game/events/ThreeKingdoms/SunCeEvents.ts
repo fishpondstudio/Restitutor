@@ -4,9 +4,11 @@ import { tkCharacterSuccessionEffect } from "../../logic/GovernorLogic";
 import {
    governmentTierChecks,
    minCoreCoastalTileChecks,
+   minGovernmentTierChecks,
    minGovernorSonsChecks,
    notAnnexedChecks,
    requireProvinceNameOverrideChecks,
+   requireProvinceNameOverrideNotEqualChecks,
    setProvinceNameOverrideEffect,
 } from "../../logic/MissionLogic";
 import {
@@ -469,14 +471,19 @@ export const SunCeEvents = {
          province: new Set(["SunCe"]),
          year: [229, Number.POSITIVE_INFINITY],
          conditions: function* (province, save): ConditionChecks {
-            yield* governmentTierChecks("Tier4", province, save);
+            yield* minGovernmentTierChecks("Tier3", province, save);
+            yield* requireProvinceNameOverrideNotEqualChecks(province, "EmpireOfChina", save);
          },
       },
       buttons: [
-         { label: () => $t(L.SendEmbassiesToNeighboringCourts), resources: { mandate: 1, diplomatic: 100 } },
          {
-            label: () => $t(L.EstablishTheImperialSecretariat),
-            modifiers: { AdministrativePoint: { type: "add", value: 1, duration: 60 } },
+            label: () => $t(L.AnnounceTheDynastyOfWu),
+            modifiers: { GoverningCapacity: { type: "add", value: 100 } },
+            custom: [setProvinceNameOverrideEffect("Wu")],
+         },
+         {
+            label: () => $t(L.KeepOurTitleAndExpandTheOffices),
+            modifiers: { AdministrativePoint: { type: "add", value: 1 } },
          },
       ],
    },

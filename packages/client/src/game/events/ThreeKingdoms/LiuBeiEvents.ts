@@ -4,7 +4,10 @@ import type { ConditionChecks } from "../../logic/Calculation";
 import {
    isCoreTileChecks,
    minCoreTileChecks,
+   minGovernmentTierChecks,
    provinceResourceChecks,
+   requireProvinceNameOverrideNotEqualChecks,
+   setProvinceNameOverrideEffect,
    victoryCountChecks,
 } from "../../logic/MissionLogic";
 import {
@@ -424,37 +427,27 @@ export const LiuBeiEvents = {
       ],
    },
    LiuBeiEvent17: {
-      name: () => $t(L.TheRoadTowardHanRestoration),
-      desc: () => $t(L.TheRoadTowardHanRestorationDesc),
-      image: EventImage.TKMountainPassPreparation,
+      name: () => $t(L.TheContinuationOfHan),
+      desc: () => $t(L.TheContinuationOfHanDesc),
+      image: EventImage.TKRegionalAssembly,
       condition: {
          province: new Set(["LiuBei"]),
-         year: [219, Number.POSITIVE_INFINITY],
-         onMap: { CaoCao: true },
-         annexAndCore: { LiuZhang: Number.POSITIVE_INFINITY, ZhangLu: Number.POSITIVE_INFINITY },
+         year: [221, Number.POSITIVE_INFINITY],
+         annexAndCore: { LiuZhang: Number.POSITIVE_INFINITY, ZhangLu: 6 },
          conditions: function* (province, save): ConditionChecks {
-            yield* requireNoPatronsChecks("CaoCao", save);
-            yield* requirePeaceBetweenChecks(province, "CaoCao", save);
+            yield* minGovernmentTierChecks("Tier3", province, save);
+            yield* requireProvinceNameOverrideNotEqualChecks(province, "EmpireOfChina", save);
          },
       },
       buttons: [
          {
-            label: () => $t(L.PressOurClaimToCaoCaosLands),
-            modifiers: {
-               WarPower: { type: "multiply", value: 0.1, duration: 36 },
-               LandTax: { type: "multiply", value: -0.1, duration: 36 },
-            },
-            casusBelli: {
-               CaoCao: { casusBelli: "ConquestMission", duration: 60 },
-            },
+            label: () => $t(L.ProclaimTheContinuationOfHan),
+            custom: [setProvinceNameOverrideEffect("Han")],
+            modifiers: { GoverningCapacity: { type: "add", value: 100 } },
          },
          {
-            label: () => $t(L.RestoreTheFieldsAndTreasury),
-            modifiers: {
-               WarPower: { type: "multiply", value: -0.1, duration: 36 },
-               LandTax: { type: "multiply", value: 0.1, duration: 36 },
-               TileOutput: { type: "multiply", value: 0.1, duration: 36 },
-            },
+            label: () => $t(L.HonorTheAncestorsWithoutANewTitle),
+            modifiers: { AdministrativePoint: { type: "add", value: 1 } },
          },
       ],
    },

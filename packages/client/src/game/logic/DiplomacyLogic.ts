@@ -75,7 +75,7 @@ export function getAttitudeTowards(fromProvince: Province, toProvince: Province,
    }
    if (relations?.trade) {
       breakdown.add.push({
-         name: `Trade from ${getProvinceName(toProvince, save)}`,
+         name: $t(L.TradeFrom$1, getProvinceName(toProvince, save)),
          value: 10,
       });
    }
