@@ -7512,4 +7512,6 @@ export const UA = {
    TradeFrom$1: "Торгівля від провінції $1",
    TheYellowDragonEraDesc:
       "У Сякоу з'явився жовтий дракон, а з південних округ до нас дійшли звістки про фенікса. Наші міністри проголошують, що Небо дало свою відповідь. В Учані зведено вівтар, і воєначальники, що пішли за родом Сунь через Янцзи, збираються поруч із синами своїх давніх побратимів. Вони просять нас проголосити династію У й започаткувати еру Жовтого дракона.",
+   $1HasFallen: "$1 Has Fallen",
+   GameOverDesc$1: "Our last holdings have been seized, and $1 has ceased to exist. This run has come to an end, but the legacy we have accumulated endures - through Rebirth, we shall rise again.",
 };
