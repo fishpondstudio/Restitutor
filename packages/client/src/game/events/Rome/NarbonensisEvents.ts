@@ -440,8 +440,9 @@ export const NarbonensisEvents = {
                         Province.Narbonensis.name(),
                      ),
                   execute: (province, save) => {
-                     annexTiles({ tiles: [9175112], core: true, province: "Italia", save });
+                     // Gain before giving, so losing 9175112 can never leave us without tiles
                      annexTiles({ tiles: [9175113], core: true, province, save });
+                     annexTiles({ tiles: [9175112], core: true, province: "Italia", save });
                   },
                },
             ],

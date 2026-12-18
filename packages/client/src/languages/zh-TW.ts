@@ -7337,6 +7337,8 @@ export const ZH_TW = {
    $1AttitudeForEachTrade: "$1 Attitude for Each Trade",
    EachActiveTradeWithAProvinceIncreasesItsAttitudeTowardsUsBy$1: "Each active trade with a province increases its attitude towards us by $1.",
    TradeFrom$1: "Trade from $1",
-   TheYellowDragonEraDescV2:
+   TheYellowDragonEraDesc:
       "A yellow dragon has appeared at Xiakou, and reports of a phoenix have reached us from the commanderies of the south. Our ministers declare that Heaven has given its answer. At Wuchang an altar has been raised, and the officers who followed the Sun family across the Yangtze gather beside the sons of their old companions. They petition us to proclaim the dynasty of Wu and inaugurate the Yellow Dragon era.",
+   $1HasFallen: "$1 Has Fallen",
+   GameOverDesc$1: "Our last holdings have been seized, and $1 has ceased to exist. This run has come to an end, but the legacy we have accumulated endures - through Rebirth, we shall rise again.",
 };

@@ -7106,5 +7106,7 @@ export const ZH_CN = {
    $1AttitudeForEachTrade: "每项贸易提供 $1 态度",
    EachActiveTradeWithAProvinceIncreasesItsAttitudeTowardsUsBy$1: "与行省进行的每项贸易都会使该行省对我们的态度提高 $1。",
    TradeFrom$1: "来自$1的贸易",
-   TheYellowDragonEraDescV2: "夏口有黄龙现身，南方诸郡也传来凤凰出没的奏报。群臣皆言，天意已明。武昌已筑高坛，当年追随孙氏渡江的将领与故交之子并肩而立，请我们立国号为吴，改元黄龙。",
+   TheYellowDragonEraDesc: "夏口有黄龙现身，南方诸郡也传来凤凰出没的奏报。群臣皆言，天意已明。武昌已筑高坛，当年追随孙氏渡江的将领与故交之子并肩而立，请我们立国号为吴，改元黄龙。",
+   $1HasFallen: "$1已然覆灭",
+   GameOverDesc$1: "我们最后的领地已被夺取，$1已不复存在。本轮游戏就此结束，但我们积累的传承仍将延续——通过重生，我们必将再度崛起。",
 };

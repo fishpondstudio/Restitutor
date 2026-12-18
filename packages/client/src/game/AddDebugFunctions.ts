@@ -28,10 +28,12 @@ import { resetGame, saveGame } from "./LoadSave";
 import { monthToDate } from "./logic/GameDateTime";
 import { ensureHeir, findFamilyById, GovernorMaxExcl, GovernorMinIncl } from "./logic/GovernorLogic";
 import { rebirth } from "./logic/LegacyUpgradeLogic";
+import { annexTiles } from "./logic/MissionLogic";
 import { spawnProvince } from "./logic/ProvinceLogic";
 import { addProvinceResource } from "./logic/ResourceLogic";
 import { getNameGenerator } from "./logic/ScenarioLogic";
 import { settleTile } from "./logic/SettlementLogic";
+import { getProvincesByDistance } from "./logic/TileLogic";
 import { startTimedAction } from "./logic/TimedActionLogic";
 import { type IWar, WarFlag, WarLogFlag } from "./logic/WarLogic";
 import { DefaultShortcuts } from "./ShortcutDefinition";
@@ -241,6 +243,24 @@ export function addDebugFunctions(): void {
    globalThis.settle = (tile: Tile, province: Province) => {
       settleTile(tile, province, G.save);
       RefreshTiles.emit({ tiles: [tile], options: { indicator: true, visual: true } });
+   };
+
+   // @ts-expect-error
+   globalThis.loseAllTiles = () => {
+      const player = G.save.state.playerProvince;
+      const capital = G.save.state.provinces[player]?.capital;
+      if (capital === undefined) {
+         return;
+      }
+      const conqueror = getProvincesByDistance(capital, G.save).find((province) => province !== player);
+      if (!conqueror) {
+         return;
+      }
+      const tiles = Array.from(G.save.state.tiles)
+         .filter(([_, data]) => data.province === player)
+         .map(([tile]) => tile);
+      annexTiles({ tiles, province: conqueror, save: G.save });
+      GameStateUpdated.emit();
    };
 
    // @ts-expect-error
