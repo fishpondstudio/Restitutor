@@ -26,6 +26,7 @@ export interface IScenario {
    provinceResourceNames?: Partial<Record<ProvinceResource, () => string>>;
    timedActionNames?: Partial<Record<TimedAction, () => string>>;
    socialClassNames?: Partial<Record<SocialClass, () => string>>;
+   steamId?: number;
 }
 
 export const Scenarios = {

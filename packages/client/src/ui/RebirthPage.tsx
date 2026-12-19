@@ -1,7 +1,8 @@
 import { Select } from "@mantine/core";
 import { cls, entriesOf, hasFlag, setFlag } from "@project/shared/src/utils/Helper";
-import { Fragment, useState } from "react";
+import { Fragment, useEffect, useState } from "react";
 import { unlockAchievement } from "../game/Achievement";
+import { RetailSteamId } from "../game/definitions/Constant";
 import { Culture } from "../game/definitions/Culture";
 import { AlwaysFreeProvinces, Province } from "../game/definitions/Province";
 import { getProvinceUpgradeDesc, ProvinceUpgrades } from "../game/definitions/ProvinceUpgrades";
@@ -17,7 +18,8 @@ import { getDefaultProvinceForScenario, getLegacyPointsNextRun, rebirth } from "
 import { getProvinceName, getProvinceOriginalGreatWorks } from "../game/logic/ProvinceLogic";
 import { purchaseMobile, restorePurchaseMobile } from "../game/Mobile";
 import { isMobilePlatform } from "../game/NativeUtils";
-import { Scenarios } from "../game/scenarios/Scenarios";
+import { type Scenario, Scenarios } from "../game/scenarios/Scenarios";
+import { isSteam, openUrl, SteamClient } from "../rpc/SteamClient";
 import { WorldScene } from "../scenes/WorldScene";
 import { G, GameFlags } from "../utils/Global";
 import { refreshOnTypedEvent } from "../utils/Hook";
@@ -94,43 +96,7 @@ export function RebirthPage(): React.ReactNode {
                         {G.save.state.scenario === key ? (
                            <div className="mi sm text-primary">check_circle</div>
                         ) : (
-                           <button
-                              className="btn text-sm"
-                              onClick={() => {
-                                 if (isDemo) {
-                                    showError($t(L.ThisFeatureIsNotAvailableInTheFreeDemo));
-                                    return;
-                                 }
-                                 showPanel(ConfirmModal, {
-                                    title: $t(L.LoadANewScenario),
-                                    message: $t(L.LoadANewScenarioConfirm),
-                                    confirm: {
-                                       label: $t(L.RebirthAndLoad),
-                                       class: "text-primary",
-                                       onClick: async () => {
-                                          const province = getDefaultProvinceForScenario(key);
-                                          if (province) {
-                                             showLoading();
-                                             rebirth(province, G.save);
-                                             if (legacyPointsNextRun.value >= 10) {
-                                                unlockAchievement("Rebirth");
-                                             }
-                                             G.save.options.flag = setFlag(
-                                                G.save.options.flag,
-                                                GameOptionFlag.HideTutorial,
-                                             );
-                                             await saveGame(G.save);
-                                             const params = new URLSearchParams(window.location.search);
-                                             params.set("next", "rebirth");
-                                             window.location.search = params.toString();
-                                          }
-                                       },
-                                    },
-                                 });
-                              }}
-                           >
-                              {$t(L.Load)}
-                           </button>
+                           <ScenarioButton scenario={key} />
                         )}
                      </div>
                   </div>
@@ -276,5 +242,88 @@ export function RebirthPage(): React.ReactNode {
             </button>
          </div>
       </SidebarComp>
+   );
+}
+
+// iOS/Android: Enable all for retail and only scenarios w/o steamId for demo
+// Steam: Enable scenarios w/o steamId for all. Scenarios w/ steamId require DLC installed, unless in beta (not Demo)
+
+function ScenarioButton({ scenario }: { scenario: Scenario }): React.ReactNode {
+   const steamId = Scenarios[scenario].steamId;
+   const [isDLCInstalled, setIsDLCInstalled] = useState(false);
+   const [betaName, setBetaName] = useState("");
+   useEffect(() => {
+      if (isSteam()) {
+         if (steamId) {
+            SteamClient.isDLCInstalled(steamId).then(setIsDLCInstalled);
+         }
+         SteamClient.getBetaName().then(setBetaName);
+      }
+   }, [steamId]);
+   if (!steamId || import.meta.env.DEV) {
+      return <LoadScenarioButton scenario={scenario} />;
+   }
+   if (hasFlag(G.flags, GameFlags.Demo)) {
+      return <ScenarioStorePageButton scenario={scenario} />;
+   }
+   if (isSteam()) {
+      if (isDLCInstalled || betaName === "beta") {
+         return <LoadScenarioButton scenario={scenario} />;
+      }
+      return <ScenarioStorePageButton scenario={scenario} />;
+   }
+   if (isMobilePlatform()) {
+      return <LoadScenarioButton scenario={scenario} />;
+   }
+   return <ScenarioStorePageButton scenario={scenario} />;
+}
+
+function ScenarioStorePageButton({ scenario }: { scenario: Scenario }): React.ReactNode {
+   const steamId = Scenarios[scenario].steamId ?? RetailSteamId;
+   const url = `https://store.steampowered.com/app/${steamId}`;
+   return (
+      <div className="mi sm pointer text-primary" onClick={() => openUrl(url)}>
+         open_in_new
+      </div>
+   );
+}
+
+function LoadScenarioButton({ scenario }: { scenario: Scenario }): React.ReactNode {
+   return (
+      <button
+         className="btn text-sm"
+         onClick={() => {
+            if (hasFlag(G.flags, GameFlags.Demo)) {
+               showError($t(L.ThisFeatureIsNotAvailableInTheFreeDemo));
+               return;
+            }
+            showPanel(ConfirmModal, {
+               title: $t(L.LoadANewScenario),
+               message: $t(L.LoadANewScenarioConfirm),
+               confirm: {
+                  label: $t(L.RebirthAndLoad),
+                  class: "text-primary",
+                  onClick: async () => {
+                     const province = getDefaultProvinceForScenario(scenario);
+                     if (province) {
+                        const legacyPointsNextRun = getLegacyPointsNextRun(G.save);
+                        showLoading();
+                        rebirth(province, G.save);
+                        if (legacyPointsNextRun.value >= 10) {
+                           unlockAchievement("Rebirth");
+                        }
+                        G.save.options.flag = setFlag(G.save.options.flag, GameOptionFlag.HideTutorial);
+                        await saveGame(G.save);
+                        const params = new URLSearchParams(window.location.search);
+                        params.set("next", "rebirth");
+                        window.location.search = params.toString();
+                     }
+                  },
+               },
+            });
+         }}
+      >
+         {$t(L.Load)}
+      </button>
    );
 }

@@ -1,6 +1,7 @@
 import { keysOf } from "@project/shared/src/utils/Helper";
 import { $t, L } from "../../utils/i18n";
 import { ChineseNameGenerator } from "../ChineseNames";
+import { ThreeKingdomsSteamId } from "../definitions/Constant";
 import { ThreeKingdomsEvents } from "../events/GameEvents";
 import { TKWarlords } from "../ThreeKingdoms/TKWarlord";
 import { getCulturesFromProvinces, getReligionsFromProvinces } from "./ScenarioHelper";
@@ -46,4 +47,5 @@ export const ThreeKingdoms194: IScenario = {
       ReligiousClass: () => $t(L.SocialClassClergy),
       MilitaryClass: () => $t(L.SocialClassMilitary),
    },
+   steamId: ThreeKingdomsSteamId,
 };

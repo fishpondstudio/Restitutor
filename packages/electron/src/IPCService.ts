@@ -63,6 +63,10 @@ export class IPCService {
       return this._client.utils.getAppId();
    }
 
+   public isDLCInstalled(appId: number): boolean {
+      return this._client.apps.isDlcInstalled(appId);
+   }
+
    public getBetaName(): string {
       return this._client.apps.currentBetaName() ?? "";
    }

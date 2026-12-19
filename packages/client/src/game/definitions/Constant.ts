@@ -1,10 +1,10 @@
-export const VersionNumber = 35;
-export const Version = `0.${VersionNumber}`;
+export const Version = "1.0";
 export const SupportedSaveVersion = 11;
 export const GoldenRatio = (1 + Math.sqrt(5)) / 2;
 
 export const RetailSteamId = 4431750;
 export const DemoSteamId = 4481710;
+export const ThreeKingdomsSteamId = 5391410;
 export const DiscordUrl = "https://discord.gg/hANhARJFac";
 export const SteamUrl = "https://store.steampowered.com/app/4431750/?utm_source=InGame";
 export const SteamCommunityUrl = "https://steamcommunity.com/app/4431750/?utm_source=InGame";
