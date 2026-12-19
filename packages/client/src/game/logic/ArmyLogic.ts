@@ -181,6 +181,12 @@ export function getArmyMaintenanceCost(
          });
       }
    }
+   if (
+      hasProvinceUpgrade("DefensiveLogistics", province, save) &&
+      wars.some((war) => war.defender === province && war.actualWarScore < war.requiredWarScore)
+   ) {
+      breakdown.multiply.push({ name: ProvinceUpgrades.DefensiveLogistics.name(), value: -0.2 });
+   }
    if (hasProvinceUpgrade("GrainLogistics", province, save)) {
       const grainTileCount = countProvinceTiles({ core: true, goods: "grain" }, province, save);
       if (grainTileCount > 0) {

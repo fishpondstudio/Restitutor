@@ -7673,4 +7673,8 @@ export const DE = {
       "In Xiakou ist ein gelber Drache erschienen, und aus den südlichen Kommandanturen wird uns von einem Phönix berichtet. Unsere Minister erklären, der Himmel habe seine Antwort gegeben. In Wuchang wurde ein Altar errichtet. Dort versammeln sich die Offiziere, die einst der Familie Sun über den Jangtse folgten, neben den Söhnen ihrer alten Gefährten. Sie bitten uns, die Wu-Dynastie auszurufen und die Ära des Gelben Drachen einzuleiten.",
    $1HasFallen: "$1 ist gefallen",
    GameOverDesc$1: "Unsere letzten Besitztümer wurden eingenommen, und $1 hat aufgehört zu existieren. Dieser Durchlauf ist zu Ende, doch das Vermächtnis, das wir angesammelt haben, bleibt bestehen - durch die Wiedergeburt werden wir uns erneut erheben.",
+   GrainRecruitment: "Rekrutierung in Getreideanbaugebieten",
+   $1ManpowerForEachCoreTileProducing$2UpTo$3: "$1 Mannstärke für jedes Kerngebiet, das $2 erzeugt (bis zu $3)",
+   DefensiveLogistics: "Verteidigungslogistik",
+   DefensiveLogisticsDesc$1: "$1 Armeeunterhalt während eines Krieges als Hauptverteidiger (mehrere Kriege sind nicht kumulativ)",
 };

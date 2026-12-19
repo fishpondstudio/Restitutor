@@ -534,7 +534,7 @@ const _Province = {
       tiles: [14745687, 14811222, 14811223, 14811224, 14876758, 14876759],
       culture: "CentralHan",
       religion: "Confucianism",
-      upgrades: [],
+      upgrades: ["GrainRecruitment", "ExperiencedCommand", "AdministrativeExpansion"],
    },
    LiuBei: {
       code: "LB",
@@ -624,7 +624,7 @@ const _Province = {
       tiles: [15073365, 15073366, 15073367, 15073368, 15138902, 15138903],
       culture: "CentralHan",
       religion: "Confucianism",
-      upgrades: [],
+      upgrades: ["LittoralTaxDistricts", "TradeProfitForEachTrade", "DefensiveLogistics"],
    },
    ZhangLu: {
       code: "ZL",

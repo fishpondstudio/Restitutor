@@ -184,6 +184,15 @@ function _getTileManpower(tile: Tile, save: SaveGame): IValueBreakdown {
          value: Math.min(countProvinceTiles({ culture: "Anatolian", core: true }, data.province, save) * 0.01, 0.5),
       });
    }
+   if (hasProvinceUpgrade("GrainRecruitment", data.province, save)) {
+      const grainTileCount = countProvinceTiles({ core: true, goods: "grain" }, data.province, save);
+      if (grainTileCount > 0) {
+         breakdown.multiply.push({
+            name: ProvinceUpgrades.GrainRecruitment.name(),
+            value: Math.min(grainTileCount * 0.02, 0.5),
+         });
+      }
+   }
    if (hasProvinceUpgrade("StableRecruitment", data.province, save)) {
       breakdown.multiply.push({
          name: ProvinceUpgrades.StableRecruitment.name(),

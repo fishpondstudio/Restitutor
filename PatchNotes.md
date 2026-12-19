@@ -1,83 +1,27 @@
-## Imperial Mandate (奉旨讨贼)
+## Proclaiming a Dynasty
 
-Imperial Mandate is a new Casus Belli that grants 1 Imperial Favor when you declare war. Several events now grants this casus belli to better reflect the history.
+Cao Cao, Liu Bei, and Sun Ce can now proclaim their own dynasties as Wei, Han, and Wu. The proclamation renames your realm and grants 100 Governing Capacity. Alternatively, decline the title and gain 1 monthly Administrative Point. These events require the rank of King or higher, and are unavailable if your realm is already known as the Empire of China.
 
-## Han Sui
+- **Cao Cao:** From 220, once you have annexed and cored all of Yuan Shao's, Lu Bu's, Tao Qian's, Yuan Shu's, and Kong Rong's lands, accept the abdication of Emperor Xian.
+- **Liu Bei:** From 221, once you have annexed and cored all of Liu Zhang's lands and six of Zhang Lu's tiles, proclaim the continuation of Han. This replaces "The Road Toward Han Restoration".
+- **Sun Ce:** From 229, proclaim the Yellow Dragon era. The event no longer requires the rank of Emperor.
 
-- **Multicultural Army:** Gain 5% War Power for each culture present on your core tiles, up to 50%.
-- **Crossroads Commerce:** Gain 10% Trade Profit per neighboring province, up to 50%.
-- **Mercantile Logistics:** Reduce Army Maintenance by 10% per active trade.
+## Cao Cao
 
-Renew your sworn oath with Ma Teng or muster the Qiang riders of Jincheng under your own banner. From 199, Zhong Yao asks you to send a son to court at Xu. If you face Cao Cao in battle from 211 onward, a letter with whole lines blotted out casts doubt on your loyalty. Press the attack for War Power or hold camp to restore Stability.
+Begin in the three counties of Yan that held out against Lu Bu. Take three of Lu Bu's tiles to recover Yan and confirm the loyal magistrates, pardon those who submitted, or replace the doubtful garrisons. Take all of his lands with Zhang Liao in your service to face the prisoners at White Gate, where you can provide for Chen Gong's family or restore Zhang Liao to field command.
 
-Settle five frontier tiles to grant pasture rights to Qiang herders or appoint your captains as magistrates. March east through the Wei valley and the salt pans of Hedong to establish a regional capital on Cao Cao's plains, recruit levies, or survey the fields for Land Tax and Tile Output.
+From 195, after three victories with Dian Wei at your side, bring Xu Chu into your guard or give him your finest troops. From 196, Xun Yu recommends Guo Jia and Xun You once you have doubled your starting territory. With three victories, welcome the emperor to Xu for Prestige, Land Tax, or War Power. Take three tiles each from Yuan Shu and Tao Qian to settle displaced families on vacant land.
 
-## Shi Xie
+When grain runs short in a war against Yuan Shu from 197, borrow the quartermaster's head for War Power, admit that the order came from you for Prestige, or buy the missing provisions. From 198, after five victories, your horse tramples the wheat: let a lock of hair answer for your head, or declare the commander exempt. From 199, share green plums and warm wine with Liu Bei, and welcome Zhang Xiu despite the death of Cao Ang at Wancheng. From 200, Guan Yu leaves his seal and untouched gold behind.
 
-- **Maritime Prosperity:** Gain 10% Trade Profit per Harbour.
-- **Cultural Integration:** Reduce Culture Conversion Cost by 20%.
-- **Coastal Administration:** Reduce Governing Cost by 20% on core coastal tiles.
+At war with Yuan Shao from 200, ride for Wuchao under enemy banners to cut his War Power or hold your camps for Defense. Take three of his tiles to find the letters your officers wrote to him, then burn them unread or investigate the correspondents. Take all of his lands to bring Cao Pi into your council at Ye. From 207, lure Xu Shu with a letter in his mother's hand, and from 208, at the rank of Duke or higher, send Sima Yi a second summons.
 
-Confirm your brothers in their posts or welcome merchants from the South Seas. From 203, accept the imperial seal from Xu for an Imperial Mandate against Liu Biao or receive his envoy in peace. From 210, decide whether to send pearls and spices to Jiangdong or turn Bu Zhi away and strengthen your defenses.
+From 208, after taking five of Liu Biao's tiles, sing before the river, chain your ships against Sun Ce, and meet Guan Yu again on the road through Huarong. From 210, hold the Bronze Sparrow Terrace to bring Cao Zhi to court and settle his rivalry with Cao Pi. From 211, discard your red robe when Ma Chao gives chase, and take lands from Li Jue, Ma Teng, and Han Sui to plant your government beyond Tong Pass. From 212, send Xun Yu an empty box for an Imperial Favor at the cost of Stability. Take Hanzhong from Zhang Lu, then decide what to do about Yang Xiu's "chicken ribs".
 
-Take the coast from Liu Yao and Sun Ce to charter southern sea lanes or build shipyards. Annex and core 15 tiles each from Liu Biao and Liu Zhang to establish a court on the Yangtze, add a Tolerated Culture, or open a bureau of southern commerce.
+From 220, Cao Cao's last instructions pass the government to Cao Pi. At the rank of King or higher, recruit Sima Shi and Sima Zhao from 228, and Deng Ai and Zhong Hui after the incident at the Gaoping Tombs in 249, where you decide who holds power at court.
 
-## Liu Yao
+## Tao Qian
 
-- **Cohesive Taxation:** Gain 0.2% Land Tax per 1% Cultural Cohesion.
-- **Inland Administration:** Reduce Tile Maintenance by 20% on core inland tiles.
-- **Defensive Mandate:** Gain 1 Imperial Favor after winning a war as lead defender.
+In 194, send Mi Zhu to Beihai to appeal to Kong Rong or recall your troops to defend Xu, and entrust four thousand men of Danyang to Liu Bei or keep them under your own banner. From 195, Tao Qian makes his last offer of Xu and dies.
 
-Invoke your imperial commission against Yuan Shu or use your resources to staff the inspectorate. Fortify the river landings from 195, then decide whether to claim an Imperial Mandate against Sun Ce or send envoys and guard the river.
-
-Take and core three of Sun Ce's tiles to recruit the captured districts' levies or restore village production. Bring all of Yuan Shu's lands and ten of Liu Biao's tiles under your administration to establish a second regional seat or charter a bureau of river commerce.
-
-## Gongsun Du
-
-- **Highland Recruitment:** Gain 25% Manpower on core Hill and Mountain tiles.
-- **Littoral Revenues:** Gain 1 Gold per month for each coastal edge on a core tile.
-- **Harbour Administration:** Gain 10 Governing Capacity for each Harbour on a core tile.
-
-Bring Liaodong's great estates onto the tax rolls or give their sons posts in your administration. From 195, open halls for refugee scholars or settle their households on idle land. When Cao Cao's seal arrives from 196 onward, display it and send envoys or lock it away in the arsenal.
-
-Push west into Gongsun Zan's territory to reinforce the garrisons or restore abandoned farms. Cross the sea and annex and core the lands of Kong Rong and Tao Qian to charter trade between your holdings or expand the workshops and shipyards.
-
-## Wang Lang
-
-- **Focused Governance:** Gain 1 monthly government point matching your current government focus.
-- **Coastal Logistics:** Reduce Tile Maintenance by 20% on core coastal tiles.
-- **Highland Prosperity:** Gain 25% Tile Output on core Hill and Mountain tiles.
-
-From 196, hold Guling against Sun Ce or heed Yu Fan's advice and negotiate. Two years later, Cao Cao's summons offers another choice: send envoys north or stay to defend Kuaiji. From 213, endow academies for the Classics or issue a code of lenient laws.
-
-Take Sun Ce's lands to open customs houses at the estuary or refit his river squadrons. Annex and core ten tiles each from Shi Xie and Liu Biao to establish a second regional capital, charter a maritime trade bureau, or gain a Tolerated Culture.
-
-## Yan Baihu
-
-- **Infantry Predominance:** Gain 1% War Power per 1% Infantry Unit composition, up to 25%.
-- **Prestigious Ambition:** Reduce required War Score by 20% when attacking a province with higher Prestige than yours.
-- **Crossroads Tax Districts:** Gain 5% Land Tax per neighboring province, up to 50%.
-
-From 195, send Yan Yu to demand half of Jiangdong from Sun Ce or keep him home to fortify the hill passes. From 196, seek a pact with Wang Lang or raid Kuaiji's granaries before he can move against you.
-
-Unite Sun Ce's and Wang Lang's coastal lands to charter merchant junks or turn the bays into shipyards. Conquer and core the territories of Yuan Shu, Tao Qian, and Cao Cao to collect northern taxes, raise permanent levies, or seat a second court beyond the Huai.
-
-## Zhang Yang
-
-- **Treaty Revenues:** Gain 5% Land Tax per diplomatic treaty.
-- **Fortified Administration:** Reduce Tile Governing Cost by 10% per Castra or Citadel.
-- **Veteran Generals:** Gain 1 General Skill Point after winning a war as lead defender.
-
-From 195, escort the imperial court and rebuild Luoyang or hold the fords against Li Jue's pursuit for an Imperial Mandate against him. From 197, march from Dongshi to relieve Lu Bu against Cao Cao or offer private counsel and keep your troops in Henei.
-
-Recruit scouts in the Taihang and restore the imperial road to Chang'an. Annex and core the lands of Li Jue, Cao Cao, and Lu Bu to seat a second court, survey the estates of both capitals for Land Tax, or raise permanent armies for Manpower.
-
-## Zhang Yan
-
-- **Martial Society:** Gain 1% War Power per 1% Actual Conscription.
-- **Inland Ambition:** Reduce required War Score by 20% when attacking a landlocked province.
-- **Highland Logistics:** Reduce Army Maintenance by 2% per core Hill or Mountain tile, up to 25%.
-
-Swear a mountain pact with Gongsun Zan against Yuan Shao or fortify the ridges and watch both rivals. From 199, decide whether to march to Yijing or withdraw into the Taihang. From 205, Cao Cao offers the title of Marquis of Anguo. Accept his seal or keep the hills independent.
-
-Take four of Yuan Shao's tiles to seize the grain of the northern plains or enroll the villages in your levy. Reach the Bohai coast through Gongsun Zan's and Kong Rong's lands to charter merchant sailings or expand your shipyards and workshops.
+Open the northern salt road through Kong Rong's lands, the ferries of the Huai from Yuan Shu, and the western approaches to Xu through Xiaopei. Take Sun Ce's lands to control the mouth of the Yangtze, and conquer Cao Cao's lands and three of Lu Bu's tiles to settle old grievances in Yan. Annex and core the lands of Kong Rong, Sun Ce, Yan Baihu, and Wang Lang to establish an eastern capital, charter the merchants of the coast, or expand the coastal settlements.

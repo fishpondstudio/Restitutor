@@ -7109,4 +7109,8 @@ export const ZH_CN = {
    TheYellowDragonEraDesc: "夏口有黄龙现身，南方诸郡也传来凤凰出没的奏报。群臣皆言，天意已明。武昌已筑高坛，当年追随孙氏渡江的将领与故交之子并肩而立，请我们立国号为吴，改元黄龙。",
    $1HasFallen: "$1已然覆灭",
    GameOverDesc$1: "我们最后的领地已被夺取，$1已不复存在。本轮游戏就此结束，但我们积累的传承仍将延续——通过重生，我们必将再度崛起。",
+   GrainRecruitment: "粮区征募",
+   $1ManpowerForEachCoreTileProducing$2UpTo$3: "每个生产$2的核心地块提供 $1 人力（上限 $3）",
+   DefensiveLogistics: "防御后勤",
+   DefensiveLogisticsDesc$1: "作为主导防守方参战时，军队维护费 $1（多场战争不叠加）",
 };

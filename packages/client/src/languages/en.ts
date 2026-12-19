@@ -7554,4 +7554,8 @@ export const EN = {
       "A yellow dragon has appeared at Xiakou, and reports of a phoenix have reached us from the commanderies of the south. Our ministers declare that Heaven has given its answer. At Wuchang an altar has been raised, and the officers who followed the Sun family across the Yangtze gather beside the sons of their old companions. They petition us to proclaim the dynasty of Wu and inaugurate the Yellow Dragon era.",
    $1HasFallen: "$1 Has Fallen",
    GameOverDesc$1: "Our last holdings have been seized, and $1 has ceased to exist. This run has come to an end, but the legacy we have accumulated endures - through Rebirth, we shall rise again.",
+   GrainRecruitment: "Grain Recruitment",
+   $1ManpowerForEachCoreTileProducing$2UpTo$3: "$1 Manpower for each core tile producing $2 (up to $3)",
+   DefensiveLogistics: "Defensive Logistics",
+   DefensiveLogisticsDesc$1: "$1 Army Maintenance while fighting a war as lead defender (multiple wars do not stack)",
 };

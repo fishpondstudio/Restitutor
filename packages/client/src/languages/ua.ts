@@ -7514,4 +7514,8 @@ export const UA = {
       "У Сякоу з'явився жовтий дракон, а з південних округ до нас дійшли звістки про фенікса. Наші міністри проголошують, що Небо дало свою відповідь. В Учані зведено вівтар, і воєначальники, що пішли за родом Сунь через Янцзи, збираються поруч із синами своїх давніх побратимів. Вони просять нас проголосити династію У й започаткувати еру Жовтого дракона.",
    $1HasFallen: "$1 Has Fallen",
    GameOverDesc$1: "Our last holdings have been seized, and $1 has ceased to exist. This run has come to an end, but the legacy we have accumulated endures - through Rebirth, we shall rise again.",
+   GrainRecruitment: "Grain Recruitment",
+   $1ManpowerForEachCoreTileProducing$2UpTo$3: "$1 Manpower for each core tile producing $2 (up to $3)",
+   DefensiveLogistics: "Defensive Logistics",
+   DefensiveLogisticsDesc$1: "$1 Army Maintenance while fighting a war as lead defender (multiple wars do not stack)",
 };
