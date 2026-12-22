@@ -1,6 +1,7 @@
 import type { Language } from "@project/shared/src/rpc/ServerMessageTypes";
 import type { Tile } from "@project/shared/src/utils/Helper";
 import type { Culture } from "../definitions/Culture";
+import type { GovernmentTier } from "../definitions/GovernmentTier";
 import type { GreatWork } from "../definitions/GreatWork";
 import { Province } from "../definitions/Province";
 import type { ProvinceResource } from "../definitions/ProvinceResources";
@@ -26,6 +27,7 @@ export interface IScenario {
    provinceResourceNames?: Partial<Record<ProvinceResource, () => string>>;
    timedActionNames?: Partial<Record<TimedAction, () => string>>;
    socialClassNames?: Partial<Record<SocialClass, () => string>>;
+   governmentTierNames?: Partial<Record<GovernmentTier, () => string>>;
    steamId?: number;
 }
 

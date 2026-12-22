@@ -3,7 +3,7 @@ import { $t, L } from "../../utils/i18n";
 import type { ICondition } from "../actions/GameAction";
 import { OfferPatronageAction } from "../actions/TreatyActions";
 import { Culture } from "../definitions/Culture";
-import { GovernmentTier } from "../definitions/GovernmentTier";
+import { GovernmentTier, getGovernmentTierName } from "../definitions/GovernmentTier";
 import { durationToString } from "../definitions/Modifier";
 import { Province } from "../definitions/Province";
 import { type ProvinceNameOverride, ProvinceNameOverrides } from "../definitions/ProvinceNameOverrides";
@@ -138,7 +138,7 @@ export function annexTileEffect(tile: Tile, core: boolean): ICustomEffect {
 
 export function changeGovernmentTierEffect(tier: GovernmentTier): ICustomEffect {
    return {
-      desc: (province, save) => $t(L.OurRankIsNow$1, GovernmentTier[tier].name()),
+      desc: (province, save) => $t(L.OurRankIsNow$1, getGovernmentTierName(tier, save.state.scenario)),
       execute: (province, save) => {
          const state = save.state.provinces[province];
          if (state && GovernmentTier[tier].slots > GovernmentTier[state.tier].slots) {
@@ -351,20 +351,22 @@ export function* minCoreCoastalTileChecks(minimum: number, province: Province, s
 }
 
 export function* governmentTierChecks(tier: GovernmentTier, province: Province, save: SaveGame): ConditionChecks {
-   (yield save.state.provinces[province]?.tier === tier)?.describe($t(L.OurRankIs$1, GovernmentTier[tier].name()));
+   (yield save.state.provinces[province]?.tier === tier)?.describe(
+      $t(L.OurRankIs$1, getGovernmentTierName(tier, save.state.scenario)),
+   );
 }
 
 export function* minGovernmentTierChecks(min: GovernmentTier, province: Province, save: SaveGame): ConditionChecks {
    const tier = save.state.provinces[province]?.tier;
    (yield tier !== undefined && GovernmentTier[tier].slots >= GovernmentTier[min].slots)?.describe(
-      $t(L.OurRankIs$1OrHigher, GovernmentTier[min].name()),
+      $t(L.OurRankIs$1OrHigher, getGovernmentTierName(min, save.state.scenario)),
    );
 }
 
 export function* maxGovernmentTierChecks(max: GovernmentTier, province: Province, save: SaveGame): ConditionChecks {
    const tier = save.state.provinces[province]?.tier;
    (yield tier !== undefined && GovernmentTier[tier].slots <= GovernmentTier[max].slots)?.describe(
-      $t(L.OurRankIs$1OrLower, GovernmentTier[max].name()),
+      $t(L.OurRankIs$1OrLower, getGovernmentTierName(max, save.state.scenario)),
    );
 }
 
@@ -411,7 +413,7 @@ export function* provinceUsedResourceChecks(
 
 export function* minGovernorSonsChecks(minimum: number, province: Province, save: SaveGame): ConditionChecks {
    const sons = save.state.provinces[province]?.governor.children.filter((child) => child.male !== null).length ?? 0;
-   (yield sons >= minimum)?.describe($t(L.OurGovernorHasAtLeast$1Sons, formatNumber(minimum)), {
+   (yield sons >= minimum)?.describe($t(L.OurLeaderHasAtLeast$1Sons, formatNumber(minimum)), {
       progress: [sons, minimum],
    });
 }

@@ -41,6 +41,7 @@ import {
 import { CasusBelli } from "../game/definitions/CasusBelli";
 import { Culture } from "../game/definitions/Culture";
 import { TreatyNames } from "../game/definitions/Diplomacy";
+import { getGovernmentTierName } from "../game/definitions/GovernmentTier";
 import { Modifiers } from "../game/definitions/Modifier";
 import type { Province } from "../game/definitions/Province";
 import { isChristianReligion, Religion } from "../game/definitions/Religion";
@@ -130,7 +131,7 @@ export function DiplomacyPage({ province }: { province: Province }): React.React
             <div className={cls("f1", isMe ? "" : "box m10")}>
                <div className="h1">{getProvinceName(province, G.save)}</div>
                <div className="row my5 mx10">
-                  <div className="f1">{$t(L.Governor)}</div>
+                  <div className="f1">{getGovernmentTierName(theirState.tier, G.save.state.scenario)}</div>
                   <div className="text-display">{formatPersonName(theirState.governor.male.name)}</div>
                </div>
                <div className="row my5 mx10">

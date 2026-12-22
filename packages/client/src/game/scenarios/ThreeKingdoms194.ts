@@ -47,5 +47,8 @@ export const ThreeKingdoms194: IScenario = {
       ReligiousClass: () => $t(L.SocialClassClergy),
       MilitaryClass: () => $t(L.SocialClassMilitary),
    },
+   governmentTierNames: {
+      Tier1: () => $t(L.TKGovernor),
+   },
    steamId: ThreeKingdomsSteamId,
 };

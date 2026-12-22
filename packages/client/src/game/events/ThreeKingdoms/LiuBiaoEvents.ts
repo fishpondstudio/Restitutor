@@ -176,8 +176,8 @@ export const LiuBiaoEvents = {
       ],
    },
    LiuBiaoEvent9: {
-      name: () => $t(L.TheGovernorsPassing),
-      desc: () => $t(L.TheGovernorsPassingDesc),
+      name: () => $t(L.ThePassingOfLiuBiao),
+      desc: () => $t(L.ThePassingOfLiuBiaoDesc),
       image: EventImage.TKJingzhouMourning,
       condition: {
          province: new Set(["LiuBiao"]),

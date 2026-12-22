@@ -173,11 +173,7 @@ export function SummonGovernorAction(ourProvince: Province, clientProvince: Prov
          addModifier({
             modifier: "Prestige",
             type: "multiply",
-            name: $t(
-               L.$1Summoned$2sGovernor,
-               getProvinceName(ourProvince, save),
-               getProvinceName(clientProvince, save),
-            ),
+            name: $t(L.$1Summoned$2sLeader, getProvinceName(ourProvince, save), getProvinceName(clientProvince, save)),
             value: 0.1,
             duration: TimedActions.SummonGovernor.duration,
             province: ourProvince,
@@ -186,11 +182,7 @@ export function SummonGovernorAction(ourProvince: Province, clientProvince: Prov
          addModifier({
             modifier: "Prestige",
             type: "multiply",
-            name: $t(
-               L.$1Summoned$2sGovernor,
-               getProvinceName(clientProvince, save),
-               getProvinceName(ourProvince, save),
-            ),
+            name: $t(L.$1Summoned$2sLeader, getProvinceName(ourProvince, save), getProvinceName(clientProvince, save)),
             value: -0.1,
             duration: TimedActions.SummonGovernor.duration,
             province: clientProvince,

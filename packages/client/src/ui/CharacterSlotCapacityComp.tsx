@@ -1,5 +1,5 @@
 import { formatNumber } from "@project/shared/src/utils/Helper";
-import { GovernmentTier } from "../game/definitions/GovernmentTier";
+import { GovernmentTier, getGovernmentTierName } from "../game/definitions/GovernmentTier";
 import { GameStateUpdated } from "../game/Events";
 import { getUsedCharacterSlots } from "../game/logic/TKCharacterLogic";
 import { G } from "../utils/Global";
@@ -13,14 +13,15 @@ export function CharacterSlotCapacityComp(): React.ReactNode {
    if (!state) {
       return null;
    }
-   const tier = GovernmentTier[state.tier];
+   const { slots } = GovernmentTier[state.tier];
+   const tierName = getGovernmentTierName(state.tier, G.save.state.scenario);
    return (
       <>
          <div>
-            {getUsedCharacterSlots(G.save.state.playerProvince, G.save)}/{tier.slots}
+            {getUsedCharacterSlots(G.save.state.playerProvince, G.save)}/{slots}
          </div>
-         <FloatingTip label={() => $t(L.CharacterSlotCapacityDesc$1$2, tier.name(), formatNumber(tier.slots))}>
-            <div>({tier.name()})</div>
+         <FloatingTip label={() => $t(L.CharacterSlotCapacityDesc$1$2, tierName, formatNumber(slots))}>
+            <div>({tierName})</div>
          </FloatingTip>
       </>
    );

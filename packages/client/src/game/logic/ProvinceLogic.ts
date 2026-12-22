@@ -420,7 +420,7 @@ export function getProvinceGovernmentPoint(type: GovernorPower, province: Provin
    if (!state) {
       return breakdown;
    }
-   breakdown.add.push({ name: $t(L.FromGovernor), value: state.governor.male[type] });
+   breakdown.add.push({ name: $t(L.FromLeader), value: state.governor.male[type] });
    const fromAdvisor = state.advisors[type].selected?.level ?? 0;
    if (fromAdvisor > 0) {
       breakdown.add.push({ name: $t(L.FromAdvisor), value: fromAdvisor });

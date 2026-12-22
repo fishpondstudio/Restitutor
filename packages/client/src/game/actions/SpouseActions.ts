@@ -178,7 +178,7 @@ export function TakeLoverAction(province: Province, save: SaveGame): IGameAction
       condition: finalizeCondition([
          ...timedActionConditions({ action: "TakeLover" }, province, save),
          {
-            name: $t(L.OurGovernorIsAtLeast$1YearsOld, "15"),
+            name: $t(L.OurLeaderIsAtLeast$1YearsOld, "15"),
             value: state.governor.male.age >= MinimumOffspringAge,
          },
       ]),

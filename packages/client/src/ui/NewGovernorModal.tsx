@@ -20,9 +20,9 @@ export function NewGovernorModal({
 }): React.ReactNode {
    return (
       <GenericEventModal
-         title={$t(L.ANewGovernor)}
+         title={$t(L.ANewLeader)}
          content={$t(
-            L.ANewGovernorDesc$1$2$3$4$5$6,
+            L.ANewLeaderDesc$1$2$3$4$5$6,
             formatPersonName(governor.male.name),
             formatNumber(governor.male.administrative),
             formatNumber(governor.male.diplomatic),
@@ -36,7 +36,7 @@ export function NewGovernorModal({
             <GameEventButton
                key="0"
                tooltip={<div className="m10">{getGameEffectDesc(NewGovernorEffect, province, G.save)}</div>}
-               label={$t(L.AllHailTheNewGovernor)}
+               label={$t(L.AllHailTheNewLeader)}
                onClick={hideModal}
             />,
          ]}

@@ -216,7 +216,7 @@ export const HanSuiEvents = {
       },
       buttons: [
          {
-            label: () => $t(L.PassTheSealToTheNextGovernor),
+            label: () => $t(L.PassTheSealToTheNextLord),
             custom: [tkGovernorDeathEffect("HanSui")],
          },
       ],

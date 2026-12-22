@@ -184,8 +184,8 @@ export const SunCeEvents = {
       ],
    },
    SunCeEvent8: {
-      name: () => $t(L.CounselForTheYoungGovernor),
-      desc: () => $t(L.CounselForTheYoungGovernorDesc),
+      name: () => $t(L.CounselForTheYoungLord),
+      desc: () => $t(L.CounselForTheYoungLordDesc),
       image: EventImage.TKCouncilDeliberation,
       condition: {
          province: new Set(["SunCe"]),

@@ -4,7 +4,12 @@ import { Province } from "../../definitions/Province";
 import { GallicEmpireProvinces } from "../../definitions/TileConstants";
 import type { ConditionChecks } from "../../logic/Calculation";
 import { availableDiplomatChecks } from "../../logic/DiplomacyLogic";
-import { forcePatronageEffect, maxCoreTileChecks, setProvinceNameOverrideEffect } from "../../logic/MissionLogic";
+import {
+   changeGovernmentTierEffect,
+   forcePatronageEffect,
+   maxCoreTileChecks,
+   setProvinceNameOverrideEffect,
+} from "../../logic/MissionLogic";
 import { requireNoTreatyBetweenChecks, requirePeaceBetweenChecks } from "../../logic/TreatyLogic";
 import { EventImage } from "../EventImages";
 import type { IGameEventConfig } from "../GameEventTypes";
@@ -26,7 +31,7 @@ export const GallicEmpireEvents = {
                GoverningCapacity: { type: "add", value: 100 },
                Prestige: { type: "multiply", value: 0.2 },
             },
-            custom: [setProvinceNameOverrideEffect("GallicEmpire")],
+            custom: [setProvinceNameOverrideEffect("GallicEmpire"), changeGovernmentTierEffect("Tier4")],
          },
       ],
    },

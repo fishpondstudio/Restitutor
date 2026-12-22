@@ -187,8 +187,8 @@ export function isTKCharacterRuler(character: TKCharacter, province: Province, s
 export function* isTKCharacterRulerChecks(character: TKCharacter, province: Province, save: SaveGame): ConditionChecks {
    (yield isTKCharacterRuler(character, province, save))?.describe(
       province === save.state.playerProvince
-         ? $t(L.$1IsOurGovernor, getTKCharacterName(character).fullName)
-         : $t(L.$1IsTheGovernorOf$2, getTKCharacterName(character).fullName, getProvinceName(province, save)),
+         ? $t(L.$1IsOurLeader, getTKCharacterName(character).fullName)
+         : $t(L.$1IsTheLeaderOf$2, getTKCharacterName(character).fullName, getProvinceName(province, save)),
    );
 }
 

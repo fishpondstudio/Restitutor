@@ -431,6 +431,12 @@ Game narration uses **first-person** ("we", "our"), not second-person ("you", "y
 
 If a string has no person perspective, leave it as is.
 
+## Naming the Ruler
+
+The ruler's rank depends on the scenario and government tier, so strings shared between scenarios must say "leader", never a specific office such as "governor" or "emperor". To show the actual rank, use `getGovernmentTierName(tier, scenario)` as a standalone label or in a sentence that states the rank itself (e.g. "Our rank is $1"). Do not use it in place of "leader" in other sentences, because articles and grammatical cases vary by language.
+
+Scenario-specific text may name an office when it fits every tier at which the text can appear.
+
 ## Grammar and Spelling
 
 Fix misspellings and grammar errors in localization content **directly** (do not just list them as suggestions).

@@ -218,7 +218,7 @@ export const ShiXieEvents = {
       },
       buttons: [
          {
-            label: () => $t(L.BurnIncenseForTheOldGovernor),
+            label: () => $t(L.BurnIncenseForTheOldLord),
             custom: [tkGovernorDeathEffect("ShiXie")],
          },
       ],

@@ -19,7 +19,7 @@ export function DeclareWarOnUsModal({ war }: { war: IWar }): React.ReactNode {
          title={$t(L.$1DeclaredWar, getProvinceName(war.attacker, G.save))}
          content={html(
             $t(
-               L.GovernorDeclaredWarOnUsDesc$1$2$3,
+               L.DeclaredWarOnUsDesc$1$2$3,
                getProvinceName(war.attacker, G.save),
                CasusBelli[war.casusBelli].name(),
                warGoal,

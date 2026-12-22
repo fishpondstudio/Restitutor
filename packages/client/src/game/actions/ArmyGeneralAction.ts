@@ -23,7 +23,7 @@ export function MakeGovernorGeneralAction(province: Province, save: SaveGame): I
          },
          ...timedActionConditions({ action: "GeneralAppointment" }, province, save),
          {
-            name: $t(L.OurGovernorIsAtLeast$1YearsOld, "16"),
+            name: $t(L.OurLeaderIsAtLeast$1YearsOld, "16"),
             value: state.governor.male.age >= 16,
          },
       ]),

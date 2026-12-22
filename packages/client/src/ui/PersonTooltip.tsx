@@ -56,7 +56,7 @@ export function PersonTooltip({ person, family }: { person: IPerson; family: IFa
          {person === state.governor.male ? (
             <div className="mx10 my5 text-yellow text-italic">{$t(L.ANewTraitIsAcquiredEvery$1Years, "10")}</div>
          ) : (
-            <div className="mx10 my5 text-red text-italic">{$t(L.OnlyGovernorsTraitsHaveActiveEffects)}</div>
+            <div className="mx10 my5 text-red text-italic">{$t(L.OnlyTheLeadersTraitsHaveActiveEffects)}</div>
          )}
          <div className="h2">{$t(L.DeathChance)}</div>
          <BreakdownComp breakdown={getDeathChance(person, G.save.state.playerProvince, G.save)} />

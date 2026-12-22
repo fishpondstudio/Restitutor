@@ -219,7 +219,7 @@ export const MaTengEvents = {
             casusBelli: { CaoCao: { casusBelli: "PublicEnemy", duration: 60 } },
          },
          {
-            label: () => $t(L.RefuseToSendOurGovernorToXu),
+            label: () => $t(L.RefuseToSendOurLordToXu),
             modifiers: {
                Prestige: { type: "multiply", value: -0.1, duration: 36 },
                Stability: { type: "add", value: -10, duration: 36 },

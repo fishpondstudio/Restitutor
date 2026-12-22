@@ -1,7 +1,7 @@
 import { fromEntries } from "@project/shared/src/utils/Helper";
 import { $t, L } from "../../../utils/i18n";
 import { BalkanProvinces, GraeciaProvinces } from "../../definitions/TileConstants";
-import { setProvinceNameOverrideEffect } from "../../logic/MissionLogic";
+import { changeGovernmentTierEffect, setProvinceNameOverrideEffect } from "../../logic/MissionLogic";
 import { EventImage } from "../EventImages";
 import type { IGameEventConfig } from "../GameEventTypes";
 
@@ -24,7 +24,7 @@ export const BalkanEvents = {
             resources: {
                mandate: 1,
             },
-            custom: [setProvinceNameOverrideEffect("GraeciaEmpire")],
+            custom: [setProvinceNameOverrideEffect("GraeciaEmpire"), changeGovernmentTierEffect("Tier4")],
          },
          {
             label: () => $t(L.PoolExpertiseInAHellenicLeague),
@@ -52,7 +52,7 @@ export const BalkanEvents = {
             modifiers: {
                GoverningCapacity: { type: "add", value: 100 },
             },
-            custom: [setProvinceNameOverrideEffect("BalkanEmpire")],
+            custom: [setProvinceNameOverrideEffect("BalkanEmpire"), changeGovernmentTierEffect("Tier4")],
          },
          {
             label: () => $t(L.DevelopOurEstatesAndSettlements),
@@ -61,7 +61,7 @@ export const BalkanEvents = {
                TileOutput: { type: "multiply", value: 0.1 },
                Manpower: { type: "multiply", value: 0.1 },
             },
-            custom: [setProvinceNameOverrideEffect("BalkanEmpire")],
+            custom: [setProvinceNameOverrideEffect("BalkanEmpire"), changeGovernmentTierEffect("Tier4")],
          },
       ],
    },

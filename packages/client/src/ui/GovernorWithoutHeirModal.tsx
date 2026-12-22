@@ -20,9 +20,9 @@ export function GovernorWithoutHeirModal({
 }): React.ReactNode {
    return (
       <GenericEventModal
-         title={$t(L.ANewGovernor)}
+         title={$t(L.ANewLeader)}
          content={$t(
-            L.TheGovernorDiesWithoutAnHeirAndForAMomentNoOneRulesDesc$1$2$3$4$5$6,
+            L.TheLeaderDiesWithoutAnHeirDesc$1$2$3$4$5$6,
             formatPersonName(governor.male.name),
             formatNumber(governor.male.administrative),
             formatNumber(governor.male.diplomatic),

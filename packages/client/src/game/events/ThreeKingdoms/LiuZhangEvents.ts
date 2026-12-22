@@ -222,7 +222,7 @@ export const LiuZhangEvents = {
       },
       buttons: [
          {
-            label: () => $t(L.PassTheSealToTheNextGovernor),
+            label: () => $t(L.PassTheSealToTheNextLord),
             custom: [tkGovernorDeathEffect("LiuZhang")],
          },
       ],

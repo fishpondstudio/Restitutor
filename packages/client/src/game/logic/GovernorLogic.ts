@@ -144,7 +144,7 @@ export function getOffspringChance(
    }
    // Only apply Fertile trait of the governor!
    if (family.male === save.state.provinces[province]?.governor.male && family.male.traits.has("Fertile")) {
-      breakdown.add.push({ name: $t(L.GovernorsTrait$1, PersonTrait.Fertile.name()), value: 2 });
+      breakdown.add.push({ name: $t(L.LeadersTrait$1, PersonTrait.Fertile.name()), value: 2 });
    }
    const age = female.age;
    if (age >= 15 && age <= 35) {
@@ -225,7 +225,7 @@ export function tkCharacterSuccessionEffect(successor: TKCharacter): ICustomEffe
    return {
       desc: (province, save) => {
          const incumbent = formatPersonName(save.state.provinces[province]?.governor.male.name);
-         return $t(L.$1Succeeds$2AsGovernor, getTKCharacterName(successor).fullName, incumbent);
+         return $t(L.$1Succeeds$2AsLeader, getTKCharacterName(successor).fullName, incumbent);
       },
       execute: (province, save) => {
          const state = save.state.provinces[province];
@@ -302,7 +302,7 @@ export function doGovernorSuccession(province: Province, save: SaveGame): void {
    if (successor?.male) {
       successor.male.flag = clearFlag(successor.male.flag, PersonFlags.IsHeir);
       state.governor = successor as IGovernorFamily;
-      applyGameEffect(NewGovernorEffect, $t(L.$1Event, $t(L.ANewGovernor)), province, save);
+      applyGameEffect(NewGovernorEffect, $t(L.$1Event, $t(L.ANewLeader)), province, save);
       if (isPlayer) {
          showGameEventModal(NewGovernorModal, { province, governor: state.governor });
       }
@@ -312,7 +312,7 @@ export function doGovernorSuccession(province: Province, save: SaveGame): void {
          getNameGenerator(save.state.scenario, save.options.language),
          save.state.month,
       );
-      applyGameEffect(GovernorWithoutHeirEffect, $t(L.$1Event, $t(L.ANewGovernor)), province, save);
+      applyGameEffect(GovernorWithoutHeirEffect, $t(L.$1Event, $t(L.ANewLeader)), province, save);
       if (isPlayer) {
          showGameEventModal(GovernorWithoutHeirModal, { province, governor: state.governor });
       }

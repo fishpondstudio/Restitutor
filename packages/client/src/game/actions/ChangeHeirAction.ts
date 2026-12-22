@@ -21,7 +21,7 @@ export function ChangeHeirAction(family: IFamily, province: Province, save: Save
       condition: finalizeCondition([
          ...timedActionConditions({ action: "ChangeHeir" }, province, save),
          {
-            name: $t(L.CurrentGovernorsSon),
+            name: $t(L.CurrentLeadersSon),
             value: isGovernorSon(family, province, save),
          },
          {

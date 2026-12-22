@@ -563,8 +563,8 @@ class TimedActionDefinitions {
       cooldown: 12 * 5,
    };
    SummonGovernor: ITimedAction = {
-      name: () => $t(L.SummonGovernor),
-      desc: () => $t(L.TimedActionSummonGovernorDesc$1$2, "10%", "10%"),
+      name: () => $t(L.SummonLeader),
+      desc: () => $t(L.TimedActionSummonLeaderDesc$1$2, "10%", "10%"),
       duration: 12,
       cooldown: 12 * 3,
    };

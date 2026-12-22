@@ -43,7 +43,7 @@ export function IllegitimateChildModal({
                tooltip={
                   <div className="m10 col-gap-5">
                      {getGameEffectDesc(effect, province, G.save)}
-                     <div>{$t(L.$1$2JoinsTheGovernorsFamily, formatPersonName(person.name), gender)}</div>
+                     <div>{$t(L.$1$2JoinsTheLeadersFamily, formatPersonName(person.name), gender)}</div>
                   </div>
                }
                label={$t(L.WelcomeTheChildIntoOurFamily)}
@@ -57,7 +57,7 @@ export function IllegitimateChildModal({
                key="refuse"
                tooltip={
                   <div className="m10">
-                     {$t(L.$1$2DoesNotJoinTheGovernorsFamily, formatPersonName(person.name), gender)}
+                     {$t(L.$1$2DoesNotJoinTheLeadersFamily, formatPersonName(person.name), gender)}
                   </div>
                }
                label={$t(L.RefuseTheChildAndDenyAllClaims)}

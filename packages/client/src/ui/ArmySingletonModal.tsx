@@ -15,7 +15,7 @@ import {
    UpgradeGeneralSkillAction,
 } from "../game/actions/ArmyGeneralAction";
 import { finalizeCondition } from "../game/actions/GameAction";
-import { getStrategistSlots } from "../game/definitions/GovernmentTier";
+import { getGovernmentTierName, getStrategistSlots } from "../game/definitions/GovernmentTier";
 import { durationToString, Modifiers } from "../game/definitions/Modifier";
 import { getResourceName } from "../game/definitions/ProvinceResources";
 import { ProvinceStatNames } from "../game/definitions/ProvinceStats";
@@ -346,14 +346,14 @@ export function ArmySingletonModal(): React.ReactNode {
                tooltip={(element) => (
                   <>
                      <div className="m10">
-                        {html($t(L.MakingGovernorGeneralDoesNotCostGold$1$2$3$4, "10%", "1", "1", "1"))}
+                        {html($t(L.AppointingLeaderAsGeneralDoesNotCostGold$1$2$3$4, "10%", "1", "1", "1"))}
                      </div>
                      {element}
                      <StartingGeneralSkillPointsComp />
                   </>
                )}
             >
-               {$t(L.MakeGovernorGeneral)}
+               {$t(L.AppointLeaderAsGeneral)}
             </ActionButton>
             <ActionButton
                action={() => ({
@@ -734,6 +734,7 @@ function GeneralSkillPointTooltip(): React.ReactNode {
 }
 
 function GeneralStatusComp(): React.ReactNode {
+   const state = G.save.state.provinces[G.save.state.playerProvince];
    const currentGeneral = getCurrentGeneral(G.save.state.playerProvince, G.save);
    const timeLeft = getTimedActionTimeLeft("RecruitAGeneral", G.save.state.playerProvince, G.save);
    const cooldownLeft = getTimedActionCooldownLeft("GeneralAppointment", G.save.state.playerProvince, G.save);
@@ -756,9 +757,9 @@ function GeneralStatusComp(): React.ReactNode {
                </div>
             </FloatingTip>
          )}
-         {currentGeneral === "Governor" && (
-            <FloatingTip label={() => $t(L.OurGovernorIsCurrentlyInCommand)}>
-               <div className="ml5 text-dimmed">({$t(L.Governor)})</div>
+         {state && currentGeneral === "Governor" && (
+            <FloatingTip label={() => $t(L.OurLeaderIsCurrentlyInCommand)}>
+               <div className="ml5 text-dimmed">({getGovernmentTierName(state.tier, G.save.state.scenario)})</div>
             </FloatingTip>
          )}
          {currentGeneral === "Recruit" && (

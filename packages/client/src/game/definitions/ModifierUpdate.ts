@@ -30,7 +30,7 @@ function updateModifier(): void {
                safePush(state.dynamicModifiers, modifier, {
                   ...data,
                   name: governor
-                     ? $t(L.GovernorsTrait$1, `${def.name()}, ${personName}`)
+                     ? $t(L.LeadersTrait$1, `${def.name()}, ${personName}`)
                      : $t(L.AdvisorsTrait$1, `${def.name()}, ${personName}`),
                });
             });

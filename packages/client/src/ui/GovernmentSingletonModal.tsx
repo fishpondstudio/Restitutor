@@ -4,7 +4,12 @@ import { Fragment } from "react/jsx-runtime";
 import { finalizeCondition } from "../game/actions/GameAction";
 import { SetGovernmentFocusAction } from "../game/actions/SetGovernmentFocusAction";
 import { getAdvisorInitialCost, getAdvisorMonthlyCost } from "../game/definitions/Advisor";
-import { CharacterSlots, getAdvisorSlots, getCharacterUnassignmentLabel } from "../game/definitions/GovernmentTier";
+import {
+   CharacterSlots,
+   getAdvisorSlots,
+   getCharacterUnassignmentLabel,
+   getGovernmentTierName,
+} from "../game/definitions/GovernmentTier";
 import { Modifiers } from "../game/definitions/Modifier";
 import { getPersonTraitDescription, PersonTrait } from "../game/definitions/PersonTrait";
 import type { GovernorPower } from "../game/definitions/ProvinceResources";
@@ -65,7 +70,7 @@ export function GovernmentSingletonModal(): React.ReactNode {
             <GovernmentComp type="military" />
          </div>
          <div className="h1 row">
-            <div className="f1">{$t(L.Governor)}</div>
+            <div className="f1">{getGovernmentTierName(state.tier, G.save.state.scenario)}</div>
             <FloatingTip label={() => $t(L.ViewFamilyTree)}>
                <div className="row g5 pointer" onClick={() => showPanel(FamilyTreeSingletonModal, {})}>
                   {formatPersonName(state.governor.male.name)}

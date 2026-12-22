@@ -1,5 +1,6 @@
 import { keysOf } from "@project/shared/src/utils/Helper";
 import { $t, L } from "../../utils/i18n";
+import { type Scenario, Scenarios } from "../scenarios/Scenarios";
 import type { GovernorPower } from "./ProvinceResources";
 
 export interface IGovernmentTier {
@@ -73,3 +74,7 @@ export function getStrategistSlots(): CharacterSlot[] {
 }
 
 export type GovernmentTier = keyof typeof GovernmentTier;
+
+export function getGovernmentTierName(tier: GovernmentTier, scenario: Scenario): string {
+   return Scenarios[scenario].governmentTierNames?.[tier]?.() ?? GovernmentTier[tier].name();
+}

@@ -13,6 +13,7 @@ import {
 import type { ConditionChecks } from "../../logic/Calculation";
 import {
    allyCountChecks,
+   changeGovernmentTierEffect,
    eliminatedBarbariansChecks,
    isCoreTileChecks,
    minCoreTileChecks,
@@ -332,7 +333,7 @@ export const MissionEvents = {
                DiplomaticPoint: { type: "add", value: 1 },
                MilitaryPoint: { type: "add", value: 1 },
             },
-            custom: [setProvinceNameOverrideEffect("WesternRomanEmpire")],
+            custom: [setProvinceNameOverrideEffect("WesternRomanEmpire"), changeGovernmentTierEffect("Tier4")],
          },
       ],
    },
@@ -355,7 +356,7 @@ export const MissionEvents = {
                DiplomaticPoint: { type: "add", value: 1 },
                MilitaryPoint: { type: "add", value: 1 },
             },
-            custom: [setProvinceNameOverrideEffect("EasternRomanEmpire")],
+            custom: [setProvinceNameOverrideEffect("EasternRomanEmpire"), changeGovernmentTierEffect("Tier4")],
          },
       ],
    },
@@ -372,7 +373,7 @@ export const MissionEvents = {
          {
             label: () => $t(L.ProclaimOurUndividedRomanEmpire),
             resources: { mandate: 10 },
-            custom: [setProvinceNameOverrideEffect("RomanEmpire")],
+            custom: [setProvinceNameOverrideEffect("RomanEmpire"), changeGovernmentTierEffect("Tier4")],
          },
       ],
    },
