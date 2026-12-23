@@ -82,12 +82,12 @@ export function isDev(): boolean {
 }
 
 export function setPixiCursor(cursor: "default" | "pointer"): void {
-   if (!G.pixi.view.style) {
+   if (!G.pixi.canvas.style) {
       return;
    }
    if (cursor === "pointer") {
-      G.pixi.view.style.cursor = "var(--hand-cursor)";
+      G.pixi.canvas.style.cursor = "var(--hand-cursor)";
    } else {
-      G.pixi.view.style.cursor = "var(--default-cursor)";
+      G.pixi.canvas.style.cursor = "var(--default-cursor)";
    }
 }

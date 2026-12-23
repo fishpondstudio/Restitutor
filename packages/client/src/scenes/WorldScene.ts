@@ -1,4 +1,3 @@
-import { LINE_SCALE_MODE, SmoothGraphics } from "@pixi/graphics-smooth";
 import { hslToRgb } from "@project/shared/src/thirdparty/RandomColor";
 import { AABB, type IAABB } from "@project/shared/src/utils/AABB";
 import {
@@ -15,12 +14,11 @@ import type { IHaveXY } from "@project/shared/src/utils/Vector2";
 import {
    type ColorSource,
    Container,
-   type DisplayObject,
    type FederatedPointerEvent,
    Graphics,
-   LINE_CAP,
-   LINE_JOIN,
+   SmoothGraphics,
    Sprite,
+   type StrokeStyle,
    type Texture,
    TilingSprite,
 } from "pixi.js";
@@ -40,7 +38,7 @@ import {
    RefreshTiles,
 } from "../game/Events";
 import { GameOptionFlag } from "../game/GameOption";
-import { isLand, LandSize } from "../game/Land";
+import { isLand } from "../game/Land";
 import { getGreatWorkTiles, isGreatWorkCompleted } from "../game/logic/GreatWorkLogic";
 import { getMapBackgroundColor, getMapColorH, getMapForegroundColor, getMapTextColor } from "../game/logic/MapColor";
 import { findProvinceLabelPosition } from "../game/logic/MapLogic";
@@ -62,7 +60,7 @@ import { CustomAction } from "../utils/actions/CustomAction";
 import { Easing } from "../utils/actions/Easing";
 import type { IEdgePanOptions } from "../utils/EdgePanMovement";
 import { G, GameFlags, isDev } from "../utils/Global";
-import { MapContainer, MapParticleContainer } from "../utils/MapContainer";
+import { MapContainer } from "../utils/MapContainer";
 import { destroyAllChildren, type ISceneContext, Scene } from "../utils/SceneManager";
 import { UnicodeText } from "../utils/UnicodeText";
 import type { WASDBindings } from "../utils/WASDMovement";
@@ -79,9 +77,9 @@ export class WorldScene extends Scene {
    private _ocean: TilingSprite;
    private _coastline: Graphics;
    private _indicatorContainer: MapContainer<Tile, Sprite>;
-   private _tileContainer: MapParticleContainer<Tile, Sprite>;
+   private _tileContainer: MapContainer<Tile, Sprite>;
    private _capitalContainer: MapContainer<Tile, Sprite>;
-   private _overlayContainer: MapContainer<Tile, DisplayObject>;
+   private _overlayContainer: MapContainer<Tile, Container>;
    private _labelContainer: MapContainer<Province, UnicodeText>;
    private _warProgressContainer: MapContainer<Tile, UnicodeText>;
    private _floaterContainer: Container<UnicodeText>;
@@ -137,14 +135,16 @@ export class WorldScene extends Scene {
       this._coastline.position.set(MarginX, 0);
       this._coastline.eventMode = "none";
 
-      this._tileContainer = this.viewport.addChild(new MapParticleContainer<Tile, Sprite>(LandSize, {}));
+      this._tileContainer = this.viewport.addChild(new MapContainer<Tile, Sprite>());
       this._tileContainer.position.set(MarginX, 0);
 
       this._capitalContainer = this.viewport.addChild(new MapContainer<Tile, Sprite>());
       this._capitalContainer.position.set(MarginX, 0);
 
-      this._overlayContainer = this.viewport.addChild(new MapContainer<Tile, DisplayObject>());
+      this._overlayContainer = this.viewport.addChild(new MapContainer<Tile, Container>());
       this._overlayContainer.position.set(MarginX, 0);
+      // Culling toggles visibility while the camera moves, which would otherwise rebuild the whole viewport's draw list
+      this._overlayContainer.isRenderGroup = true;
 
       this._staticOutline = this.viewport.addChild(new SmoothGraphics());
       this._staticOutline.position.set(MarginX, 0);
@@ -831,15 +831,15 @@ export class WorldScene extends Scene {
          return Promise.resolve(this);
       }
       this._dynamicOutline.clear();
-      this._dynamicOutline.lineStyle({
+      const style: StrokeStyle = {
          width: 3,
          color: 0xffffff,
          alpha: 1,
          alignment: 0.5,
-         scaleMode: LINE_SCALE_MODE.NONE,
-         cap: LINE_CAP.ROUND,
-         join: LINE_JOIN.ROUND,
-      });
+         pixelLine: true,
+         cap: "round",
+         join: "round",
+      };
       for (const [tile, tileData] of G.save.state.tiles) {
          if (tileData.province !== province) {
             continue;
@@ -860,6 +860,7 @@ export class WorldScene extends Scene {
             }
          }
       }
+      this._dynamicOutline.stroke(style);
       this._dynamicOutline.alpha = 0;
       return new Promise((resolve) => {
          sequence(
@@ -875,7 +876,6 @@ export class WorldScene extends Scene {
       if (wars.length === 0) {
          return;
       }
-      this._warOutline.lineStyle(WarBorder);
       for (const [tile, { province }] of tiles) {
          const provinceWars = wars.filter((war) => war.attacker === province || war.defender === province);
          if (provinceWars.length === 0) {
@@ -917,6 +917,7 @@ export class WorldScene extends Scene {
             }
          }
       }
+      this._warOutline.stroke(WarBorder);
    }
 
    private _drawStaticOutlineAndLabel(): void {
@@ -948,19 +949,19 @@ export class WorldScene extends Scene {
                   } else if (!G.save.state.tiles.has(neighborTile)) {
                      border = ExternalBorder;
                   }
-                  this._staticOutline.lineStyle(border);
                   this._staticOutline.moveTo(c1.x, c1.y);
                   this._staticOutline.lineTo(c2.x, c2.y);
+                  this._staticOutline.stroke(border);
                }
             }
          }
       }
       for (const shade of Coastlines) {
-         this._coastline.lineStyle(shade);
          for (const [start, end] of coastSegments) {
             this._coastline.moveTo(start.x, start.y);
             this._coastline.lineTo(end.x, end.y);
          }
+         this._coastline.stroke(shade);
       }
       const provinceToTiles = new Map<Province, Set<Tile>>();
       G.save.state.tiles.forEach((data, tile) => {

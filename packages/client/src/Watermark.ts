@@ -15,7 +15,7 @@ export class Watermark {
       this._fps = new RingBuffer<number>(120);
       this._version = getVersion();
       this._watermark = G.scene.overlay.addChild(
-         new BitmapText("", { fontName: Fonts.MonospaceFont, fontSize: 12, tint: 0x666666 }),
+         new BitmapText({ text: "", style: { fontFamily: Fonts.MonospaceFont, fontSize: 12 }, tint: 0x666666 }),
       );
       this._watermark.anchor.set(0, 1);
       this._updatePosition();

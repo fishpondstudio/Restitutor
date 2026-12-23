@@ -111,7 +111,12 @@ if (isSteam() && G.params.has("mod")) {
       </MantineProvider>,
    );
 
-   const app = new Application({
+   startGame();
+}
+
+async function startGame(): Promise<void> {
+   const app = new Application();
+   await app.init({
       resizeTo: document.body,
       autoDensity: true,
       resolution: window.devicePixelRatio,
@@ -127,7 +132,7 @@ if (isSteam() && G.params.has("mod")) {
    }
 
    G.pixi = app;
-   document.body.appendChild(app.view as HTMLCanvasElement);
+   document.body.appendChild(app.canvas);
    const renderer = getWebglRenderInfo(app);
    document.title = `Restitutor ${getVersion()} ${renderer}`;
    bootstrap();

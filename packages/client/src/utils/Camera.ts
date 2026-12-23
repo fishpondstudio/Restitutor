@@ -1,6 +1,6 @@
 import { clamp, lerp, sizeOf, type ValueOf } from "@project/shared/src/utils/Helper";
 import { type IHaveXY, lerpVector2, v2 } from "@project/shared/src/utils/Vector2";
-import type { Application, FederatedPointerEvent, IDestroyOptions } from "pixi.js";
+import type { Application, DestroyOptions, FederatedPointerEvent } from "pixi.js";
 import { Container, Rectangle } from "pixi.js";
 import { EdgePanMovement, type IEdgePanOptions } from "./EdgePanMovement";
 import type { SceneLifecycle } from "./SceneLifecycle";
@@ -27,7 +27,7 @@ export class Camera extends Container implements SceneLifecycle {
       private app: Application,
       private options: ICameraOptions,
    ) {
-      super();
+      super({ isRenderGroup: true });
       this.eventMode = "static";
       this.interactiveChildren = false;
 
@@ -343,7 +343,7 @@ export class Camera extends Container implements SceneLifecycle {
       this.app.ticker.remove(this.update);
    }
 
-   override destroy(options?: boolean | IDestroyOptions | undefined): void {
+   override destroy(options?: DestroyOptions): void {
       super.destroy(options);
       this.onDisable();
    }

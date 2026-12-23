@@ -1,6 +1,6 @@
 import { forEach, setFlag } from "@project/shared/src/utils/Helper";
 import * as Sentry from "@sentry/browser";
-import { Assets, BitmapFont, type Spritesheet, type TextStyleFontWeight, type Texture } from "pixi.js";
+import { Assets, BitmapFontManager, type Spritesheet, type TextStyleFontWeight, type Texture } from "pixi.js";
 import { ChineseFontOverride, FontFaces, Fonts } from "./Fonts";
 import { startGameLoop } from "./GameLoop";
 import { addDebugFunctions } from "./game/AddDebugFunctions";
@@ -39,34 +39,33 @@ export async function bootstrap(): Promise<void> {
       if (f.family === Fonts.RomanFont || f.family === Fonts.MainFont) {
          weight = "bold";
       }
-      BitmapFont.from(
-         f.family,
-         {
+      BitmapFontManager.install({
+         name: f.family,
+         style: {
             fill: "#ffffff",
             fontSize: 64,
             fontFamily: f.family,
             fontWeight: weight,
          },
-         { chars: BitmapFont.ASCII, resolution: 2, padding: 8 },
-      );
+         chars: BitmapFontManager.ASCII,
+         resolution: 2,
+         padding: 8,
+      });
       if (f.family === Fonts.MainFont) {
-         BitmapFont.from(
-            `${f.family}Outline`,
-            {
+         BitmapFontManager.install({
+            name: `${f.family}Outline`,
+            style: {
                fill: "#ffffff",
                fontSize: 64,
                fontFamily: f.family,
                fontWeight: weight,
-               stroke: "rgba(0, 0, 0, 0.25)",
-               strokeThickness: 8,
-               dropShadow: true,
-               dropShadowAlpha: 0.5,
-               dropShadowBlur: 16,
-               dropShadowColor: "#000000",
-               dropShadowDistance: 0,
+               stroke: { color: "rgba(0, 0, 0, 0.25)", width: 8 },
+               dropShadow: { alpha: 0.5, blur: 16, color: "#000000", distance: 0, angle: 0 },
             },
-            { chars: BitmapFont.ASCII, resolution: 2, padding: 8 },
-         );
+            chars: BitmapFontManager.ASCII,
+            resolution: 2,
+            padding: 8,
+         });
       }
    });
    console.timeEnd("Load Font");

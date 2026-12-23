@@ -1,4 +1,3 @@
-import { LINE_SCALE_MODE, SmoothGraphics } from "@pixi/graphics-smooth";
 import { AABB, type IAABB } from "@project/shared/src/utils/AABB";
 import { equal, forEach, layoutSpaceBetween } from "@project/shared/src/utils/Helper";
 import type { IHaveXY } from "@project/shared/src/utils/Vector2";
@@ -6,9 +5,9 @@ import {
    type ColorSource,
    Container,
    type FederatedPointerEvent,
-   LINE_CAP,
-   LINE_JOIN,
+   SmoothGraphics,
    Sprite,
+   type StrokeStyle,
    TilingSprite,
 } from "pixi.js";
 import { Fonts } from "../Fonts";
@@ -27,6 +26,8 @@ import { UnicodeText } from "../utils/UnicodeText";
 
 const BoxWidth = 300;
 const BoxHeight = 104;
+// The scroll curls at the top of TechFrame push the panel's visual center below the box center
+const PanelCenterY = 56;
 const ColumnWidth = 500;
 const PageHeight = 1000;
 const HeaderHeight = 0;
@@ -123,7 +124,7 @@ export class TechTreeScene extends Scene {
                }),
             );
             id.anchor.set(0, 1);
-            id.position.set(14, BoxHeight - 8);
+            id.position.set(14, BoxHeight - 5);
          }
 
          const text = container.addChild(
@@ -137,7 +138,7 @@ export class TechTreeScene extends Scene {
             text.size--;
          }
          text.anchor.set(0.5);
-         text.position.set(BoxWidth / 2, BoxHeight / 2);
+         text.position.set(BoxWidth / 2, PanelCenterY);
 
          // const desc = container.addChild(
          //    new UnicodeText(getTechDesc(tech), {
@@ -171,15 +172,15 @@ export class TechTreeScene extends Scene {
          if (!from) {
             return;
          }
-         this._graphics.lineStyle({
+         const style: StrokeStyle = {
             width: 2,
             color: 0x000000,
             alignment: 0.5,
-            join: LINE_JOIN.ROUND,
-            cap: LINE_CAP.ROUND,
+            join: "round",
+            cap: "round",
             alpha: 0.25,
-            scaleMode: LINE_SCALE_MODE.NONE,
-         });
+            pixelLine: true,
+         };
          def.requires.forEach((t) => {
             const dep = this._techs.get(t);
             if (!dep) {
@@ -187,6 +188,7 @@ export class TechTreeScene extends Scene {
             }
             this.drawConnection(this._graphics, from, dep);
          });
+         this._graphics.stroke(style);
       });
 
       RefreshTechTree.on(this._refresh.bind(this));
@@ -248,15 +250,15 @@ export class TechTreeScene extends Scene {
       frame.position.set(box.center.x, box.center.y);
       frame.alpha = 1;
       const to = this._techs.get(tech);
-      this._selectedGraphics.lineStyle({
+      const style: StrokeStyle = {
          width: 3,
          color: frame.tint,
          alignment: 0.5,
-         join: LINE_JOIN.ROUND,
-         cap: LINE_CAP.ROUND,
+         join: "round",
+         cap: "round",
          alpha: 1,
-         scaleMode: LINE_SCALE_MODE.NONE,
-      });
+         pixelLine: true,
+      };
       if (drawConnection) {
          Tech[tech].requires.forEach((r) => {
             const from = this._techs.get(r);
@@ -264,6 +266,7 @@ export class TechTreeScene extends Scene {
                this.drawConnection(this._selectedGraphics, from, to);
             }
          });
+         this._selectedGraphics.stroke(style);
       }
    }
 

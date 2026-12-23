@@ -1,36 +1,37 @@
 import { containsNonASCII } from "@project/shared/src/utils/Helper";
-import {
-   BitmapText,
-   Container,
-   type IBitmapTextStyle,
-   type ITextStyle,
-   type ObservablePoint,
-   Text,
-   type TextStyle,
-} from "pixi.js";
+import { BitmapText, Container, type ObservablePoint, Text, type TextStyleOptions } from "pixi.js";
+
+export interface IUnicodeTextStyle {
+   fontName?: string;
+   fontSize?: number;
+   tint?: number;
+}
 
 export class UnicodeText extends Container {
    private _text?: Text;
    private _bitmapText?: BitmapText;
 
-   constructor(text: string, style: Partial<IBitmapTextStyle> = {}, fallbackStyle: Partial<TextStyle> = {}) {
+   constructor(text: string, style: IUnicodeTextStyle = {}, fallbackStyle: TextStyleOptions = {}) {
       super();
       if (containsNonASCII(text)) {
-         const textStyle: Partial<ITextStyle> = { ...fallbackStyle, ...style };
+         const textStyle: TextStyleOptions = { ...fallbackStyle };
+         if (style.fontSize) {
+            textStyle.fontSize = style.fontSize;
+         }
          if (style.fontName) {
             textStyle.fontFamily = style.fontName;
          }
          if (style.tint) {
-            if (typeof style.tint === "number") {
-               textStyle.fill = style.tint;
-            } else {
-               console.warn("UnicodeText: `style.tint` should be a number, but got", style.tint);
-            }
+            textStyle.fill = style.tint;
          }
-         this._text = new Text(text, textStyle);
+         this._text = new Text({ text, style: textStyle });
          this.addChild(this._text);
       } else {
-         this._bitmapText = new BitmapText(text, style);
+         this._bitmapText = new BitmapText({
+            text,
+            style: { fontFamily: style.fontName, fontSize: style.fontSize },
+            tint: style.tint ?? 0xffffff,
+         });
          this.addChild(this._bitmapText);
       }
    }
@@ -40,7 +41,7 @@ export class UnicodeText extends Container {
          return this._text.style.fontSize as number;
       }
       if (this._bitmapText) {
-         return this._bitmapText.fontSize;
+         return this._bitmapText.style.fontSize;
       }
       throw new Error("UnicodeText: No Text or BitmapText!");
    }
@@ -50,7 +51,7 @@ export class UnicodeText extends Container {
          this._text.style.fontSize = size;
       }
       if (this._bitmapText) {
-         this._bitmapText.fontSize = size;
+         this._bitmapText.style.fontSize = size;
       }
    }
 
@@ -83,7 +84,7 @@ export class UnicodeText extends Container {
       }
    }
 
-   public set tint(tint: number) {
+   public override set tint(tint: number) {
       if (this._text) {
          this._text.style.fill = tint;
       }
@@ -92,7 +93,7 @@ export class UnicodeText extends Container {
       }
    }
 
-   public get width(): number {
+   public override get width(): number {
       if (this._text) {
          return this._text.width;
       }

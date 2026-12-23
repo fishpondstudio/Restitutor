@@ -34,7 +34,7 @@ export function WorldWarTooltip(): React.ReactNode {
       setPositionReference({
          getBoundingClientRect: () =>
             new DOMRect(cursorRef.current?.clientX ?? 0, cursorRef.current?.clientY ?? 0, 0, 0),
-         contextElement: G.pixi.view as HTMLCanvasElement,
+         contextElement: G.pixi.canvas,
       });
       return () => setPositionReference(null);
    }, [scene, setPositionReference]);
@@ -45,7 +45,7 @@ export function WorldWarTooltip(): React.ReactNode {
       if (!scene) {
          return;
       }
-      const canvas = G.pixi.view as HTMLCanvasElement;
+      const canvas = G.pixi.canvas;
       let animationFrame: number | null = null;
       const cancelUpdate = () => {
          if (animationFrame !== null) {

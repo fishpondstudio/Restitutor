@@ -1,7 +1,7 @@
 import type { Application } from "pixi.js";
 
 export function getWebglRenderInfo(app: Application): string {
-   const gl = app.view.getContext("webgl2") ?? app.view.getContext("webgl");
+   const gl = app.canvas.getContext("webgl2") ?? app.canvas.getContext("webgl");
    if (!gl) {
       return "";
    }

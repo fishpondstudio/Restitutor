@@ -1,4 +1,3 @@
-import { SCALE_MODES } from "pixi.js";
 import { G } from "../../utils/Global";
 
 export function TextureComp({
@@ -26,7 +25,7 @@ export function getTextureSpriteStyle(
       return null;
    }
    const scale = width ? width / texture.width : height ? height / texture.height : 1;
-   const isPixel = texture.baseTexture.scaleMode === SCALE_MODES.NEAREST;
+   const isPixel = texture.source.scaleMode === "nearest";
    if (isPixel && !Number.isInteger(scale)) {
       console.error(`TextureComp: Pixel texture (${name}) should have integer scale!`);
    }
@@ -36,7 +35,7 @@ export function getTextureSpriteStyle(
       width: `${(texture.width * scale) / 10}rem`,
       height: `${(texture.height * scale) / 10}rem`,
       backgroundPosition: `-${(texture.frame.x * scale) / 10}rem -${(texture.frame.y * scale) / 10}rem`,
-      backgroundSize: `${(texture.baseTexture.width * scale) / 10}rem ${(texture.baseTexture.height * scale) / 10}rem`,
+      backgroundSize: `${(texture.source.width * scale) / 10}rem ${(texture.source.height * scale) / 10}rem`,
       imageRendering: isPixel ? "pixelated" : "auto",
    };
    return spriteStyle;
