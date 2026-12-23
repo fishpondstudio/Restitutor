@@ -394,6 +394,7 @@ export const SunCeEvents = {
       name: () => $t(L.TheKingOfWu),
       desc: () => $t(L.TheKingOfWuDesc),
       image: EventImage.TKRegionalAssembly,
+      achievement: "ThreeKingdomsWu",
       condition: {
          province: new Set(["SunCe"]),
          year: [221, Number.POSITIVE_INFINITY],

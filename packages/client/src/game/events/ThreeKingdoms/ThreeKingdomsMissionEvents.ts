@@ -93,6 +93,7 @@ export const ThreeKingdomsMissionEvents = {
    TKMissionEvent4: {
       name: () => $t(L.TheSealOfADuke),
       desc: () => $t(L.TheSealOfADukeDesc),
+      achievement: "ThreeKingdomsDuke",
       image: EventImage.TKDistrictIntegration,
       condition: {
          conditions: function* (province, save): ConditionChecks {
@@ -123,6 +124,7 @@ export const ThreeKingdomsMissionEvents = {
    TKMissionEvent5: {
       name: () => $t(L.TheBannerOfAKing),
       desc: () => $t(L.TheBannerOfAKingDesc),
+      achievement: "ThreeKingdomsKing",
       image: EventImage.TKRegionalAdministration,
       condition: {
          conditions: function* (province, save): ConditionChecks {
@@ -153,6 +155,7 @@ export const ThreeKingdomsMissionEvents = {
    TKMissionEvent6: {
       name: () => $t(L.TheThroneOfAnEmperor),
       desc: () => $t(L.TheThroneOfAnEmperorDesc),
+      achievement: "ThreeKingdomsEmperor",
       image: EventImage.TKRegionalAdministration,
       condition: {
          conditions: function* (province, save): ConditionChecks {
@@ -466,6 +469,7 @@ export const ThreeKingdomsMissionEvents = {
       name: () => $t(L.UnifyTheNorth),
       desc: () => $t(L.UnifyTheNorthDesc),
       image: EventImage.TKNorthernConsolidation,
+      achievement: "ThreeKingdomsUnifyNorth",
       condition: {
          annexAndCore: {
             YuanShao: Number.POSITIVE_INFINITY,
@@ -512,6 +516,7 @@ export const ThreeKingdomsMissionEvents = {
       name: () => $t(L.UnifyTheSouth),
       desc: () => $t(L.UnifyTheSouthDesc),
       image: EventImage.TKSouthernConsolidation,
+      achievement: "ThreeKingdomsUnifySouth",
       condition: {
          annexAndCore: {
             LiuBiao: Number.POSITIVE_INFINITY,
@@ -552,6 +557,7 @@ export const ThreeKingdomsMissionEvents = {
       name: () => $t(L.AllUnderHeaven),
       desc: () => $t(L.AllUnderHeavenDesc),
       image: EventImage.TKRealmUnification,
+      achievement: "ThreeKingdomsUnifyChina",
       condition: {
          annexAndCore: fromEntries(Array.from(TKWarlords, (warlord) => [warlord, Number.POSITIVE_INFINITY])),
       },

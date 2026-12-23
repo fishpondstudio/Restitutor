@@ -756,6 +756,7 @@ export const CaoCaoEvents = {
       name: () => $t(L.TheAbdicationOfEmperorXian),
       desc: () => $t(L.TheAbdicationOfEmperorXianDesc),
       image: EventImage.TKAbdicationAltar,
+      achievement: "ThreeKingdomsWei",
       condition: {
          province: new Set(["CaoCao"]),
          year: [220, Number.POSITIVE_INFINITY],

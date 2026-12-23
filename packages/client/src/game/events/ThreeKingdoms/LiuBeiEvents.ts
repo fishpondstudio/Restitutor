@@ -430,6 +430,7 @@ export const LiuBeiEvents = {
       name: () => $t(L.TheContinuationOfHan),
       desc: () => $t(L.TheContinuationOfHanDesc),
       image: EventImage.TKRegionalAssembly,
+      achievement: "ThreeKingdomsHan",
       condition: {
          province: new Set(["LiuBei"]),
          year: [221, Number.POSITIVE_INFINITY],
