@@ -512,9 +512,9 @@ export const ES = {
    MakeCoreCost: "Coste de convertir en núcleo",
    MakeDurocortorumOurCoreDesc:
       "Un territorio recién anexionado aún no es nuestro núcleo: los territorios que no son núcleos pagan menos impuestos y requieren un coste de gobierno mayor. Cuando nuestro coste de gobierno supera la capacidad, se produce sobreextensión, lo que perjudica a nuestra provincia. Debemos gastar puntos <icon>Administrative</icon>administrativos para integrar el territorio y convertirlo en nuestro núcleo; sigamos las instrucciones en pantalla.",
-   AppointLeaderAsGeneral: "Convertir al gobernador en general",
+   TakePersonalCommand: "Convertir al gobernador en general",
    MakeWarSpeech: "Pronunciar un discurso de guerra",
-   AppointingLeaderAsGeneralDoesNotCostGold$1$2$3$4: "Convertir a nuestro gobernador en general no cuesta oro, pero añadirá <i>$1 de probabilidad de muerte</i>. Nuestro gobernador general tiene habilidades base de $2/$3/$4.",
+   TakingPersonalCommandDoesNotCostGold$1$2$3$4: "Convertir a nuestro gobernador en general no cuesta oro, pero añadirá <i>$1 de probabilidad de muerte</i>. Nuestro gobernador general tiene habilidades base de $2/$3/$4.",
    Manpower: "Mano de obra",
    ManpowerFormsTheBasePoolFromWhichOurStandingArmyIsConscripted: "La mano de obra constituye la reserva básica de la que se recluta nuestro ejército permanente.",
    MarriageAlliance: "Alianza matrimonial",

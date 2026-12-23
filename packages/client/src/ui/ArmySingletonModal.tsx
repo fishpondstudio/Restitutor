@@ -346,14 +346,14 @@ export function ArmySingletonModal(): React.ReactNode {
                tooltip={(element) => (
                   <>
                      <div className="m10">
-                        {html($t(L.AppointingLeaderAsGeneralDoesNotCostGold$1$2$3$4, "10%", "1", "1", "1"))}
+                        {html($t(L.TakingPersonalCommandDoesNotCostGold$1$2$3$4, "10%", "1", "1", "1"))}
                      </div>
                      {element}
                      <StartingGeneralSkillPointsComp />
                   </>
                )}
             >
-               {$t(L.AppointLeaderAsGeneral)}
+               {$t(L.TakePersonalCommand)}
             </ActionButton>
             <ActionButton
                action={() => ({

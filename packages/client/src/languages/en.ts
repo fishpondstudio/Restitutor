@@ -511,9 +511,9 @@ export const EN = {
    MakeCoreCost: "Make Core Cost",
    MakeDurocortorumOurCoreDesc:
       "A newly annexed tile is not our core yet - non-core tiles pay less taxes and require higher governing cost. When our governing cost exceeds capacity, overextension occurs, which negatively affects our province. We need to spend <icon>Administrative</icon>administrative points to integrate the tile and make it our core - follow the on-screen instructions.",
-   AppointLeaderAsGeneral: "Appoint Leader as General",
+   TakePersonalCommand: "Take Personal Command",
    MakeWarSpeech: "Make War Speech",
-   AppointingLeaderAsGeneralDoesNotCostGold$1$2$3$4: "Appointing our leader as general does not cost gold, but will add <i>$1 death chance</i>. As general, our leader has base skills of $2/$3/$4.",
+   TakingPersonalCommandDoesNotCostGold$1$2$3$4: "Taking personal command does not cost gold, but will add <i>$1 death chance</i>. As general, our leader has base skills of $2/$3/$4.",
    Manpower: "Manpower",
    ManpowerFormsTheBasePoolFromWhichOurStandingArmyIsConscripted: "Manpower forms the base pool from which our standing army is conscripted.",
    MarriageAlliance: "Marriage alliance",

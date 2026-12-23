@@ -511,9 +511,9 @@ export const TR = {
    MakeCoreCost: "Birleşik Yapma Maliyeti",
    MakeDurocortorumOurCoreDesc:
       "Yeni ilhak edilen bir toprak henüz bütünleşmiş değildir - bütünleşmiş olmayan topraklar daha az vergi öder ve daha yüksek yönetim maliyeti gerektirir. Yönetim maliyetimiz kapasiteyi aştığında aşırı yayılma meydana gelir ve bu da eyaletimizi menfi yönde etkiler. Toprağı entegre edip bütünleşmiş hale getirmek için <icon>Administrative</icon>idari puan harcamamız gerekiyor - ekrandaki talimatları izleyin.",
-   AppointLeaderAsGeneral: "Valiyi General Yap",
+   TakePersonalCommand: "Valiyi General Yap",
    MakeWarSpeech: "Savaş Nutku Çek",
-   AppointingLeaderAsGeneralDoesNotCostGold$1$2$3$4: "Valimizi general yapmak altın harcattırmaz, fakat <i>$1 ölüm ihtimali</i> ekler. Valimiz $2/$3/$4 temel yeteneklerine sahiptir.",
+   TakingPersonalCommandDoesNotCostGold$1$2$3$4: "Valimizi general yapmak altın harcattırmaz, fakat <i>$1 ölüm ihtimali</i> ekler. Valimiz $2/$3/$4 temel yeteneklerine sahiptir.",
    Manpower: "İnsan Gücü",
    ManpowerFormsTheBasePoolFromWhichOurStandingArmyIsConscripted: "İnsan gücü, daimi ordumuzun celp edildiği temel havuzu oluşturur.",
    MarriageAlliance: "Evlilik ittifakı",

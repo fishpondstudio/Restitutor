@@ -511,9 +511,9 @@ export const DE = {
    MakeCoreCost: "Kosten für Kerngebiete",
    MakeDurocortorumOurCoreDesc:
       "Ein neu annektiertes Gebiet ist noch kein Kerngebiet. Nicht-Kerngebiete zahlen weniger Steuern und verursachen höhere Verwaltungskosten. Übersteigen unsere Verwaltungskosten die Kapazität, kommt es zur Überdehnung, die unserer Provinz schadet. Wir müssen <icon>Administrative</icon>Verwaltungspunkte ausgeben, um das Gebiet einzugliedern und zu einem Kerngebiet zu machen. Folgen wir den Anweisungen auf dem Bildschirm.",
-   AppointLeaderAsGeneral: "Oberhaupt zum General ernennen",
+   TakePersonalCommand: "Persönlich das Kommando übernehmen",
    MakeWarSpeech: "Kriegsrede halten",
-   AppointingLeaderAsGeneralDoesNotCostGold$1$2$3$4: "Unser Oberhaupt zum General zu ernennen kostet kein Gold, erhöht aber die <i>Sterbewahrscheinlichkeit um $1</i>. Als General hat unser Oberhaupt Grundfähigkeiten von $2/$3/$4.",
+   TakingPersonalCommandDoesNotCostGold$1$2$3$4: "Persönlich das Kommando zu übernehmen kostet kein Gold, erhöht aber die <i>Sterbewahrscheinlichkeit um $1</i>. Als General hat unser Oberhaupt Grundfähigkeiten von $2/$3/$4.",
    Manpower: "Mannstärke",
    ManpowerFormsTheBasePoolFromWhichOurStandingArmyIsConscripted: "Die Mannstärke bildet den Grundbestand, aus dem unser stehendes Heer einberufen wird.",
    MarriageAlliance: "Heiratsbündnis",

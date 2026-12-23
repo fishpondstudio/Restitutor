@@ -511,9 +511,9 @@ export const FR = {
    MakeCoreCost: "Coût de création d’un cœur",
    MakeDurocortorumOurCoreDesc:
       "Une tuile nouvellement annexée n’est pas encore un cœur de notre province - les tuiles qui ne sont pas des cœurs rapportent moins de taxes et nécessitent davantage de capacité de gouvernance. Lorsque notre coût de gouvernance dépasse notre capacité, une surextension se produit, ce qui affecte négativement notre province. Nous devons dépenser des points <icon>Administrative</icon>administratifs pour intégrer la tuile et en faire un cœur - suivez les instructions à l’écran.",
-   AppointLeaderAsGeneral: "Faire du gouverneur un général",
+   TakePersonalCommand: "Faire du gouverneur un général",
    MakeWarSpeech: "Prononcer un discours de guerre",
-   AppointingLeaderAsGeneralDoesNotCostGold$1$2$3$4: "Faire de notre gouverneur un général ne coûte pas d’or, mais ajoute <i>$1 de risque de décès</i>. Notre gouverneur général possède des compétences de base de $2/$3/$4.",
+   TakingPersonalCommandDoesNotCostGold$1$2$3$4: "Faire de notre gouverneur un général ne coûte pas d’or, mais ajoute <i>$1 de risque de décès</i>. Notre gouverneur général possède des compétences de base de $2/$3/$4.",
    Manpower: "Effectifs militaires",
    ManpowerFormsTheBasePoolFromWhichOurStandingArmyIsConscripted: "Les effectifs militaires constituent le réservoir de base à partir duquel notre armée permanente est recrutée.",
    MarriageAlliance: "Alliance matrimoniale",
