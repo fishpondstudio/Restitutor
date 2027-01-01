@@ -1,4 +1,12 @@
-import { autoPlacement, getOverflowAncestors, offset, type Placement, shift, useFloating } from "@floating-ui/react";
+import {
+   autoPlacement,
+   flip,
+   getOverflowAncestors,
+   offset,
+   type Placement,
+   shift,
+   useFloating,
+} from "@floating-ui/react";
 import { type Factory, factory, getRefProp, isElement, Portal } from "@mantine/core";
 import { useMergedRef } from "@mantine/hooks";
 import { cls } from "@project/shared/src/utils/Helper";
@@ -21,7 +29,6 @@ function FloatingTipOverlay({
    style?: React.CSSProperties;
    className?: string;
 }) {
-   const placementRef = useRef(position);
    const animationFrameRef = useRef<number | null>(null);
    const [positionReference] = useState(() => ({
       getBoundingClientRect() {
@@ -32,18 +39,25 @@ function FloatingTipOverlay({
             x,
             y,
             left: x,
-            // if placement is bottom, add 20px to offset cursor size!
-            top: y + (placementRef.current.includes("bottom") ? 20 : 0),
+            top: y,
             right: x,
             bottom: y,
          };
       },
    }));
 
+   const [lockedPlacement, setLockedPlacement] = useState<Placement | null>(null);
+
    const { x, y, elements, refs, update, placement, isPositioned } = useFloating({
       open: true,
-      placement: position,
-      middleware: [offset(40), shift({ padding: 20 }), autoPlacement()],
+      placement: lockedPlacement ?? position,
+      middleware: [
+         // Bottom needs an extra 20px to clear the cursor
+         offset(({ placement }) => (placement.startsWith("bottom") ? 60 : 40)),
+         shift({ padding: 20 }),
+         // Re-running autoPlacement on every move flickers where two sides have similar space
+         lockedPlacement ? flip({ fallbackPlacements: ["top", "right", "bottom", "left"] }) : autoPlacement(),
+      ],
    });
 
    const { setPositionReference } = refs;
@@ -53,8 +67,10 @@ function FloatingTipOverlay({
    }, [setPositionReference, positionReference]);
 
    useEffect(() => {
-      placementRef.current = placement;
-   }, [placement]);
+      if (isPositioned) {
+         setLockedPlacement(placement);
+      }
+   }, [isPositioned, placement]);
 
    const scheduleUpdate = useCallback(() => {
       if (!refs.floating.current || animationFrameRef.current !== null) {
