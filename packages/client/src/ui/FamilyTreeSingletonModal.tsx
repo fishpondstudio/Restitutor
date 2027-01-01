@@ -9,7 +9,7 @@ import "@xyflow/react/dist/style.css";
 import "./FamilyTreeSingletonModal.css";
 import { Popover } from "@mantine/core";
 import type React from "react";
-import { DivorceAction, DivorceChristianityCost } from "../game/actions/SpouseActions";
+import { AdoptSonAction, DivorceAction, DivorceChristianityCost } from "../game/actions/SpouseActions";
 import { getResourceName } from "../game/definitions/ProvinceResources";
 import { hasScenarioFlag } from "../game/logic/ScenarioLogic";
 import { $t, L } from "../utils/i18n";
@@ -78,6 +78,12 @@ export function FamilyTreeSingletonModal(): React.ReactNode {
                      <div className="row g5">
                         <div className="mi sm">heart_broken</div>
                         {$t(L.Divorce)}
+                     </div>
+                  </ActionButton>
+                  <ActionButton action={() => AdoptSonAction(G.save.state.playerProvince, G.save)}>
+                     <div className="row g5">
+                        <div className="mi sm">person_add</div>
+                        {$t(L.AdoptASon)}
                      </div>
                   </ActionButton>
                   <Popover position="bottom-start" withOverlay>

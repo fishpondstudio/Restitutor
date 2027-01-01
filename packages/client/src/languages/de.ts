@@ -7676,4 +7676,6 @@ export const DE = {
    DefensiveLogistics: "Verteidigungslogistik",
    DefensiveLogisticsDesc$1: "$1 Armeeunterhalt während eines Krieges als Hauptverteidiger (mehrere Kriege sind nicht kumulativ)",
    TKGovernor: "Statthalter",
+   AdoptASon: "Einen Sohn adoptieren",
+   OurLeaderIsMarried: "Unser Oberhaupt ist verheiratet",
 };

@@ -7486,4 +7486,6 @@ export const RU = {
    DefensiveLogistics: "Оборонительная логистика",
    DefensiveLogisticsDesc$1: "$1 к содержанию армии во время войны в качестве главного защитника (несколько войн не суммируют эффект)",
    TKGovernor: "Наместник",
+   AdoptASon: "Усыновить сына",
+   OurLeaderIsMarried: "Наш правитель состоит в браке",
 };

@@ -1,4 +1,4 @@
-import { clamp, formatNumber, randInt } from "@project/shared/src/utils/Helper";
+import { clamp, formatNumber, randInt, uuid4 } from "@project/shared/src/utils/Helper";
 import { startTrack } from "../../ui/Music";
 import { G } from "../../utils/Global";
 import { $t, L } from "../../utils/i18n";
@@ -15,6 +15,7 @@ import type { SaveGame } from "../GameState";
 import { showSuccess } from "../logic/AlertLogic";
 import {
    canGetMarried,
+   ensureHeir,
    ensureTraits,
    GovernorMaxExcl,
    GovernorMinIncl,
@@ -203,6 +204,61 @@ export function TakeLoverAction(province: Province, save: SaveGame): IGameAction
                joinMonth: save.state.month,
             }),
          );
+      },
+   };
+}
+
+export const AdoptSonMinimumLeaderAge = 20;
+
+export function AdoptSonAction(province: Province, save: SaveGame): IGameAction {
+   const state = save.state.provinces[province];
+   if (!state) {
+      return EmptyGameAction;
+   }
+   const governor = state.governor;
+   return {
+      cost: { mandate: 1 },
+      condition: finalizeCondition([
+         ...timedActionConditions({ action: "AdoptSon" }, province, save),
+         {
+            name: $t(L.OurLeaderIsAtLeast$1YearsOld, formatNumber(AdoptSonMinimumLeaderAge)),
+            value: governor.male.age >= AdoptSonMinimumLeaderAge,
+         },
+         {
+            name: $t(L.OurLeaderIsMarried),
+            value: governor.female !== null,
+         },
+      ]),
+      effect: {
+         name: $t(L.AdoptASon),
+         modifiers: {
+            Prestige: { type: "multiply", value: -0.05, duration: TimedActions.AdoptSon.duration },
+         },
+      },
+      execute: () => {
+         startTimedAction("AdoptSon", province, save);
+         const nameGenerator = getNameGenerator(save.state.scenario, save.options.language);
+         governor.children.push({
+            id: uuid4(),
+            male: ensureTraits({
+               traits: new Set(),
+               name: nameGenerator.randomName({
+                  gender: "male",
+                  familyName: nameGenerator.getFamilyName(governor.male.name),
+               }),
+               age: randInt(5, 15 + 1),
+               administrative: randInt(GovernorMinIncl, GovernorMaxExcl),
+               diplomatic: randInt(GovernorMinIncl, GovernorMaxExcl),
+               military: randInt(GovernorMinIncl, GovernorMaxExcl),
+               province: province,
+               flag: PersonFlags.None,
+               joinMonth: save.state.month,
+            }),
+            female: null,
+            concubines: [],
+            children: [],
+         });
+         ensureHeir(province, save);
       },
    };
 }

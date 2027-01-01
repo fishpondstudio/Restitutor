@@ -7517,4 +7517,6 @@ export const UA = {
    DefensiveLogistics: "Оборонне постачання",
    DefensiveLogisticsDesc$1: "$1 до утримання армії під час війни, у якій ми головний оборонець (кілька воєн не сумуються)",
    TKGovernor: "Намісник",
+   AdoptASon: "Adopt a Son",
+   OurLeaderIsMarried: "Our leader is married",
 };

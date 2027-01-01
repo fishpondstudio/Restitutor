@@ -2499,7 +2499,8 @@ export const FR = {
    TheSpiritIsCalledIntoQuestionDesc: "Les disciples de Macédonius de Constantinople acceptent la divinité du Fils, mais nient que le Saint-Esprit soit égal au Père et au Fils. Leur doctrine gagne des évêques et des communautés en Thrace et en Asie, ravivant des disputes que beaucoup espéraient réglées.",
    TheCreedIsContestedOnceMore: "Le credo est à nouveau contesté",
    TheTeachingsOfPelagius: "Les enseignements de Pelagius",
-   TheTeachingsOfPelagiusDesc: "Pelagius, un ascète originaire de Britannia, enseigne que chaque personne naît innocente et peut choisir la vertu par son libre arbitre. Ses idées trouvent des admirateurs de l'Italie à l'Afrique, tandis qu'Augustine d'Hippone avertit qu'elles laissent trop peu de place à la grâce divine.",
+   TheTeachingsOfPelagiusDesc:
+      "Pelagius, un ascète originaire de Britannia, enseigne que chaque personne naît innocente et peut choisir la vertu par son libre arbitre. Ses idées trouvent des admirateurs de l'Italie à l'Afrique, tandis qu'Augustine d'Hippone avertit qu'elles laissent trop peu de place à la grâce divine.",
    TheDebateOverGraceBegins: "Le débat sur la grâce commence",
    NestoriusRejectsTheotokos: "Nestorius rejette la Theotokos",
    NestoriusRejectsTheotokosDesc: "Nestorius, récemment installé comme évêque de Constantinople, s'oppose à ce que Marie soit appelée Theotokos, la Mère de Dieu. Ses sermons déclenchent une querelle plus vaste sur l'union des natures humaine et divine du Christ, et la dispute se répand dans l'Église orientale.",
@@ -3052,7 +3053,8 @@ export const FR = {
    PreserveACommonMilitaryCommand: "Conserver un commandement militaire commun",
    DelegateCollectionToTheCities: "Déléguer la collecte aux villes",
    CarausiusAndTheChannelFleet: "Carausius et la flotte de la Manche",
-   CarausiusAndTheChannelFleetDesc: "Accusé d'avoir gardé pour lui des trésors repris aux pirates et promis à l'exécution, Carausius prend le contrôle de la flotte de la Manche et de nombreux soldats de Britannia. Revendiquant le titre impérial depuis son bastion insulaire, il exige une reconnaissance officielle et un soutien contre Maximian.",
+   CarausiusAndTheChannelFleetDesc:
+      "Accusé d'avoir gardé pour lui des trésors repris aux pirates et promis à l'exécution, Carausius prend le contrôle de la flotte de la Manche et de nombreux soldats de Britannia. Revendiquant le titre impérial depuis son bastion insulaire, il exige une reconnaissance officielle et un soutien contre Maximian.",
    RecognizeCarausiusAsAugustus: "Reconnaître Carausius comme Auguste",
    SubsidizeTheChannelFleet: "Subventionner la flotte de la Manche",
    ReaffirmLoyaltyToMaximian: "Réaffirmer notre loyauté envers Maximian",
@@ -3087,12 +3089,14 @@ export const FR = {
    RaiseReplacementGarrisons: "Lever des garnisons de remplacement",
    WarnGratianOfTheUsurpation: "Avertir Gratian de l'usurpation",
    ConstantinePreparesToLeave: "Constantine se prépare à partir",
-   ConstantinePreparesToLeaveDesc: "Les troupes de Britannia proclament Constantine III et se préparent à le suivre en Gaule, de l'autre côté de la Manche. Il demande au gouvernement provincial d'équiper la traversée, mais chaque soldat envoyé au loin laissera les villes, les domaines et les dernières garnisons plus exposés.",
+   ConstantinePreparesToLeaveDesc:
+      "Les troupes de Britannia proclament Constantine III et se préparent à le suivre en Gaule, de l'autre côté de la Manche. Il demande au gouvernement provincial d'équiper la traversée, mais chaque soldat envoyé au loin laissera les villes, les domaines et les dernières garnisons plus exposés.",
    EquipConstantineSExpedition: "Équiper l'expédition de Constantine",
    RetainTheProvincialGarrisons: "Conserver les garnisons provinciales",
    ArmTheTownsAndEstates: "Armer les villes et les domaines",
    BritanniaLooksToTheContinent: "Britannia regarde vers le continent",
-   BritanniaLooksToTheContinentDesc: "Britannia dispose désormais des hommes et des revenus nécessaires pour porter la guerre au-delà de ses rivages. De l'autre côté de la Manche, Germania, Belgica et Lugdunensis offrent trois voies de retour vers les affaires du continent ; le conseil doit décider où nos étendards marcheront en premier.",
+   BritanniaLooksToTheContinentDesc:
+      "Britannia dispose désormais des hommes et des revenus nécessaires pour porter la guerre au-delà de ses rivages. De l'autre côté de la Manche, Germania, Belgica et Lugdunensis offrent trois voies de retour vers les affaires du continent ; le conseil doit décider où nos étendards marcheront en premier.",
    PrepareTheRhineExpedition: "Préparer l'expédition du Rhin",
    SeizeTheBelgicCoast: "S'emparer de la côte de Belgica",
    StrikeIntoNorthernGaul: "Frapper le nord de la Gaule",
@@ -3102,7 +3106,8 @@ export const FR = {
    OpenTheChannelMarkets: "Ouvrir les marchés de la Manche",
    FortifyTheGallicBridgehead: "Fortifier la tête de pont gauloise",
    BelgicaSeeksOurProtection: "Belgica demande notre protection",
-   BritanniaBelgicaSeeksOurProtectionDesc: "Réduite à une poignée de territoires, Belgica ne peut plus tenir seule. Ses dirigeants, déjà liés à nous par traité, se tournent vers Britannia pour obtenir une protection durable ; les accueillir comme clients sécuriserait le flanc oriental de nos possessions continentales.",
+   BritanniaBelgicaSeeksOurProtectionDesc:
+      "Réduite à une poignée de territoires, Belgica ne peut plus tenir seule. Ses dirigeants, déjà liés à nous par traité, se tournent vers Britannia pour obtenir une protection durable ; les accueillir comme clients sécuriserait le flanc oriental de nos possessions continentales.",
    ReceiveBelgicaAsOurClient: "Accueillir Belgica comme cliente",
    LutetiaOpensTheHeartOfGaul: "Lutetia ouvre le cœur de la Gaule",
    LutetiaOpensTheHeartOfGaulDesc: "Lutetia entre nos mains, les agents et les soldats de Britannia peuvent pénétrer loin en Lugdunensis. Sa puissance reste redoutable, mais les routes de la ville, le trafic fluvial et les factions rivales nous donnent les moyens d'affaiblir la province avant la prochaine campagne.",
@@ -3115,12 +3120,14 @@ export const FR = {
    ReconcileTheGallicCities: "Réconcilier les villes gauloises",
    HonorTheConqueringArmies: "Honorer les armées conquérantes",
    BritanniaReachesTheMediterranean: "Britannia atteint la Méditerranée",
-   BritanniaReachesTheMediterraneanDesc: "Après des générations tournées vers l'océan du nord, Britannia possède désormais un accès durable à la Méditerranée. Les droits de douane des ports du sud, l'expertise de leurs magistrats et la gloire d'un royaume s'étendant d'une mer à l'autre offrent chacun une récompense différente.",
+   BritanniaReachesTheMediterraneanDesc:
+      "Après des générations tournées vers l'océan du nord, Britannia possède désormais un accès durable à la Méditerranée. Les droits de douane des ports du sud, l'expertise de leurs magistrats et la gloire d'un royaume s'étendant d'une mer à l'autre offrent chacun une récompense différente.",
    CollectTheNewHarborDues: "Percevoir les nouveaux droits portuaires",
    StudyTheSouthernAdministrations: "Étudier les administrations du sud",
    ClaimCreditBeforeTheSenate: "S'en attribuer le mérite devant le Sénat",
    ABritannianFootholdInHispania: "Britannia prend pied en Hispania",
-   ABritannianFootholdInHispaniaDesc: "Nos étendards ont franchi les Pyrénées, et une chaîne de places fortes en Tarraconensis assure désormais l'entrée de Britannia en Hispania. Ses domaines, ses magistrats expérimentés et son prestige politique offrent des récompenses immédiates, tandis que les routes de la péninsule nous invitent à poursuivre.",
+   ABritannianFootholdInHispaniaDesc:
+      "Nos étendards ont franchi les Pyrénées, et une chaîne de places fortes en Tarraconensis assure désormais l'entrée de Britannia en Hispania. Ses domaines, ses magistrats expérimentés et son prestige politique offrent des récompenses immédiates, tandis que les routes de la péninsule nous invitent à poursuivre.",
    LevyTributeFromTheNewEstates: "Lever un tribut sur les nouveaux domaines",
    ConsultTheHispanicMagistrates: "Consulter les magistrats d'Hispania",
    ProclaimTheHispanicConquest: "Proclamer la conquête d'Hispania",
@@ -3343,7 +3350,8 @@ export const FR = {
    HoldTheFortifiedTowns: "Tenir les villes fortifiées",
    NegotiateTermsWithOdoacer: "Négocier des conditions avec Odoacer",
    ThreeRoadsToWar: "Trois routes vers la guerre",
-   ThreeRoadsToWarDesc: "Nos levées emplissent les terrains de rassemblement et nos revenus peuvent soutenir une politique plus ambitieuse. Trois routes s'ouvrent à nous : les cols alpins à l'ouest, le cœur de l'Empire au sud et la route du Danube à l'est. Notre conseil demande où nous devrions porter notre prochaine guerre.",
+   ThreeRoadsToWarDesc:
+      "Nos levées emplissent les terrains de rassemblement et nos revenus peuvent soutenir une politique plus ambitieuse. Trois routes s'ouvrent à nous : les cols alpins à l'ouest, le cœur de l'Empire au sud et la route du Danube à l'est. Notre conseil demande où nous devrions porter notre prochaine guerre.",
    PetitionForARaetianCampaign: "Demander une campagne en Raetia",
    PetitionForAnItalianCampaign: "Demander une campagne en Italia",
    PetitionForAPannonianCampaign: "Demander une campagne en Pannonia",
@@ -3352,7 +3360,8 @@ export const FR = {
    OpenTheCoastalMarkets: "Ouvrir les marchés côtiers",
    ExtendTheTaxOffices: "Étendre les bureaux fiscaux",
    TheAlpineBalance: "L'équilibre alpin",
-   TheAlpineBalanceDesc: "Notre territoire central s'est renforcé, tandis que l'emprise de Raetia sur la frontière alpine s'est réduite. Ses diplomates cherchent encore la paix, mais les cols et les villes frontalières sont à notre portée. Nous devons décider de lui offrir une protection à nos conditions ou de risquer une guerre pour la frontière occidentale.",
+   TheAlpineBalanceDesc:
+      "Notre territoire central s'est renforcé, tandis que l'emprise de Raetia sur la frontière alpine s'est réduite. Ses diplomates cherchent encore la paix, mais les cols et les villes frontalières sont à notre portée. Nous devons décider de lui offrir une protection à nos conditions ou de risquer une guerre pour la frontière occidentale.",
    OfferRaetiaOurProtection: "Offrir notre protection à Raetia",
    PetitionForWarOverThePasses: "Demander une guerre pour les cols",
    OurRealmOfManyPeoplesDesc: "Nos lois unissent désormais les routes d'Italia à Pannonia et Raetia. De nombreux peuples et croyances partagent un royaume plus vaste que l'ancienne province. Notre conseil demande quel principe doit maintenir cette nouvelle communauté.",
@@ -3360,7 +3369,8 @@ export const FR = {
    TolerateTheGatheredFaiths: "Tolérer les croyances réunies",
    TolerateTheGatheredCultures: "Tolérer les cultures réunies",
    TheDalmatianFrontier: "La frontière de Dalmatia",
-   TheDalmatianFrontierDesc: "Nos étendards tiennent désormais trois territoires centraux en Dalmatia, ce qui nous donne une frontière méridionale et une nouvelle route le long de l'Adriatique. Nous devons décider si cette victoire doit d'abord apaiser le royaume, proclamer notre prestige ou aguerrir l'armée pour la prochaine campagne.",
+   TheDalmatianFrontierDesc:
+      "Nos étendards tiennent désormais trois territoires centraux en Dalmatia, ce qui nous donne une frontière méridionale et une nouvelle route le long de l'Adriatique. Nous devons décider si cette victoire doit d'abord apaiser le royaume, proclamer notre prestige ou aguerrir l'armée pour la prochaine campagne.",
    SecureTheSouthernFrontier: "Sécuriser la frontière méridionale",
    CelebrateOurAdriaticVictory: "Célébrer notre victoire sur l'Adriatique",
    PrepareTheNextCampaign: "Préparer la prochaine campagne",
@@ -3381,7 +3391,8 @@ export const FR = {
    RecountTheFrontierHouseholds: "Recenser à nouveau les foyers de la frontière",
    PetitionForVeteranSettlers: "Demander l'installation de vétérans",
    IngenuusAtSirmium: "Ingenuus à Sirmium",
-   IngenuusAtSirmiumDesc: "Les récits confus de cette crise situent vers cette année l'acclamation d'Ingenuus à Sirmium, alors que Gallienus est loin de Pannonia. Ses officiers exigent des vivres, les commandants loyalistes se rassemblent hors de la province et nos villes craignent l'arrivée prochaine d'une autre armée romaine.",
+   IngenuusAtSirmiumDesc:
+      "Les récits confus de cette crise situent vers cette année l'acclamation d'Ingenuus à Sirmium, alors que Gallienus est loin de Pannonia. Ses officiers exigent des vivres, les commandants loyalistes se rassemblent hors de la province et nos villes craignent l'arrivée prochaine d'une autre armée romaine.",
    ProvisionTheSirmiumGarrison: "Ravitailler la garnison de Sirmium",
    SecureTheTownsForGallienus: "S'assurer des villes pour Gallienus",
    SealTheProvincialTreasury: "Mettre le trésor provincial sous scellés",
@@ -3420,22 +3431,26 @@ export const FR = {
    HouseSurvivorsOnNearbyEstates: "Loger les survivants dans les domaines voisins",
    SalvageStoneForTheFrontier: "Récupérer la pierre pour la frontière",
    ClaimsOnTheUpperDanube: "Revendications sur le haut Danube",
-   ClaimsOnTheUpperDanubeDesc: "Nos villes renforcées et notre trésor bien rempli nous permettent de regarder au-delà de la frontière occidentale de Pannonia. Marchands et officiers soutiennent que Vindobona et Flavia Solva garantiraient les routes du haut Danube, si nous acceptons de financer des revendications officielles et de préparer la guerre contre Noricum.",
+   ClaimsOnTheUpperDanubeDesc:
+      "Nos villes renforcées et notre trésor bien rempli nous permettent de regarder au-delà de la frontière occidentale de Pannonia. Marchands et officiers soutiennent que Vindobona et Flavia Solva garantiraient les routes du haut Danube, si nous acceptons de financer des revendications officielles et de préparer la guerre contre Noricum.",
    PressOurNoricanClaims: "Faire valoir nos revendications sur Noricum",
    APannonianCoast: "Une côte pour Pannonia",
-   APannonianCoastDesc: "Trois territoires côtiers de la Méditerranée répondent désormais à notre administration. Les routes fluviales portaient autrefois les marchandises de Pannonia vers le sud ; aujourd'hui, nos fonctionnaires, nos envoyés et nos soldats se tiennent dans nos propres ports. Nous devons décider quelle branche du gouvernement façonnera cette nouvelle frontière maritime.",
+   APannonianCoastDesc:
+      "Trois territoires côtiers de la Méditerranée répondent désormais à notre administration. Les routes fluviales portaient autrefois les marchandises de Pannonia vers le sud ; aujourd'hui, nos fonctionnaires, nos envoyés et nos soldats se tiennent dans nos propres ports. Nous devons décider quelle branche du gouvernement façonnera cette nouvelle frontière maritime.",
    AdministerTheCoastalCities: "Administrer les villes côtières",
    OpenTheHarborsToEnvoys: "Ouvrir les ports aux envoyés",
    MusterTheCoastalGarrisons: "Rassembler les garnisons côtières",
    TheNoricanPetition: "La requête de Noricum",
    TheNoricanPetitionDesc: "Notre royaume a grandi, tandis que Noricum s'est réduite à une poignée de territoires. Un mariage dynastique et un pacte défensif lient déjà nos cours, et les envoyés de Noricum demandent maintenant si ces liens peuvent devenir une protection durable sous l'égide de Pannonia.",
    PannoniaAscendant: "L'ascension de Pannonia",
-   PannoniaAscendantDesc: "Cinq victoires et dix territoires centraux nouvellement acquis ont transformé la position de notre administration. Soldats, sénateurs et communautés provinciales s'attribuent chacun l'ascension de Pannonia, et notre conseil doit décider quel règlement changera la conquête en autorité durable.",
+   PannoniaAscendantDesc:
+      "Cinq victoires et dix territoires centraux nouvellement acquis ont transformé la position de notre administration. Soldats, sénateurs et communautés provinciales s'attribuent chacun l'ascension de Pannonia, et notre conseil doit décider quel règlement changera la conquête en autorité durable.",
    ClaimAMandateToGovern: "Revendiquer un mandat de gouvernement",
    HonorOurSenatorsAndGenerals: "Honorer nos sénateurs et nos généraux",
    WelcomeThePeoplesWeNowGovern: "Accueillir les peuples que nous gouvernons désormais",
    PannoniaBetweenEastAndWest: "Pannonia entre l'Orient et l'Occident",
-   PannoniaBetweenEastAndWestDesc: "Noricum et Dalmatia sont pleinement rattachées à notre royaume, donnant à Pannonia le contrôle des accès alpins et de l'arrière-pays adriatique. Notre conseil voit désormais deux voies vers une plus grande puissance : à l'ouest vers Raetia et Italia, ou à l'est le long du Danube vers Moesia et Dacia.",
+   PannoniaBetweenEastAndWestDesc:
+      "Noricum et Dalmatia sont pleinement rattachées à notre royaume, donnant à Pannonia le contrôle des accès alpins et de l'arrière-pays adriatique. Notre conseil voit désormais deux voies vers une plus grande puissance : à l'ouest vers Raetia et Italia, ou à l'est le long du Danube vers Moesia et Dacia.",
    PrepareAWesternCampaign: "Préparer une campagne à l'ouest",
    PrepareAnEasternCampaign: "Préparer une campagne à l'est",
    $1BecomeOurCoreTiles: "$1 deviennent nos cases centrales",
@@ -3475,7 +3490,8 @@ export const FR = {
       "On nous apprend qu'un jeune enfant nommé $1 (Administratif : $2, Diplomatique : $3, Militaire : $4, $5) est apparu à la cour. On le dit du sang de notre gouverneur et, bien que les circonstances de sa naissance soient entourées de secret et de scandale, nul ne peut nier la ressemblance.",
    ANewLeaderDesc$1$2$3$4$5$6:
       "L'ancien gouverneur a quitté ce monde, mais non sans avoir préparé la suite. Son héritier, $1 (Administratif : $2, Diplomatique : $3, Militaire : $4, $5 ans, enfants : $6), s'avance pour assumer le fardeau du pouvoir. Les rouages du gouvernement continuent de tourner, un peu plus lentement qu'avant.",
-   TheLeaderDiesWithoutAnHeirDesc$1$2$3$4$5$6: "Le gouverneur meurt sans héritier et, un instant, personne ne gouverne. Le Sénat nomme $1 comme successeur (Administratif : $2, Diplomatique : $3, Militaire : $4, $5 ans, enfants : $6), mais une autorité imposée de loin est mal acceptée. L'ordre demeure, mais la confiance est ébranlée.",
+   TheLeaderDiesWithoutAnHeirDesc$1$2$3$4$5$6:
+      "Le gouverneur meurt sans héritier et, un instant, personne ne gouverne. Le Sénat nomme $1 comme successeur (Administratif : $2, Diplomatique : $3, Militaire : $4, $5 ans, enfants : $6), mais une autorité imposée de loin est mal acceptée. L'ordre demeure, mais la confiance est ébranlée.",
    $1$2JoinsTheLeadersFamily: "$1 ($2) rejoint la famille du gouverneur.",
    $1$2DoesNotJoinTheLeadersFamily: "$1 ($2) ne rejoint pas la famille du gouverneur.",
    ResearchedProvinceDiscount$1$2: "Chaque province ayant recherché cette technologie en réduit le coût de $1 du coût de base. $2 provinces ont recherché cette technologie",
@@ -3734,7 +3750,8 @@ export const FR = {
    EliminateAtLeast$1BarbarianPolities: "Éliminer au moins $1 entités barbares",
    EliminatedBarbarianPolities: "Entités barbares éliminées",
    TheSpoilsOfVictory: "Le butin de la victoire",
-   TheSpoilsOfVictoryDesc: "Nous avons brisé une entité barbare. Nos commandants nous pressent maintenant de mettre les méthodes de nos ennemis vaincus au service de la province. Piller nos terres non centrales pourrait renforcer notre administration et nos armées, mais les habitants se souviendraient de la dévastation.",
+   TheSpoilsOfVictoryDesc:
+      "Nous avons brisé une entité barbare. Nos commandants nous pressent maintenant de mettre les méthodes de nos ennemis vaincus au service de la province. Piller nos terres non centrales pourrait renforcer notre administration et nos armées, mais les habitants se souviendraient de la dévastation.",
    SanctionPlunderForOurProvince: "Autoriser le pillage au profit de notre province",
    HearthsBeyondTheRhine: "Des foyers au-delà du Rhin",
    HearthsBeyondTheRhineDesc:
@@ -3950,7 +3967,8 @@ export const FR = {
    SeekConcordAmongOurCongregations: "Rechercher la concorde entre nos congrégations",
    UpholdAClearConfessionOfFaith: "Défendre une confession de foi claire",
    SoundCoinStrongTreasury: "Bonne monnaie, trésor solide",
-   SoundCoinStrongTreasuryDesc: "Anastasius a introduit de plus grandes pièces de cuivre à la valeur clairement marquée. La réforme promet des échanges mieux réglés, mais nos marchés et nos bureaux fiscaux doivent s'adapter. Nous pouvons financer le changement ou laisser à nos marchands le temps d'en supporter le coût.",
+   SoundCoinStrongTreasuryDesc:
+      "Anastasius a introduit de plus grandes pièces de cuivre à la valeur clairement marquée. La réforme promet des échanges mieux réglés, mais nos marchés et nos bureaux fiscaux doivent s'adapter. Nous pouvons financer le changement ou laisser à nos marchands le temps d'en supporter le coût.",
    FundOurCurrencyExchange: "Financer notre change de monnaie",
    EaseTheBurdenOnOurMerchants: "Alléger la charge de nos marchands",
    ASoldierTakesThePurple: "Un soldat revêt la pourpre",
@@ -3962,11 +3980,13 @@ export const FR = {
    ContributeToImperialAmbitions: "Contribuer aux ambitions impériales",
    InvestInOurProvincialWorks: "Investir dans nos travaux provinciaux",
    RomeWrittenIntoLaw: "Rome inscrite dans la loi",
-   RomeWrittenIntoLawDesc: "Les commissaires de Justinian ont réuni les constitutions impériales en un nouveau code. Nos magistrats doivent concilier son autorité avec les coutumes et les privilèges dont dépend la vie locale. Nous pouvons investir dans une administration judiciaire commune ou préserver une place aux arrangements locaux.",
+   RomeWrittenIntoLawDesc:
+      "Les commissaires de Justinian ont réuni les constitutions impériales en un nouveau code. Nos magistrats doivent concilier son autorité avec les coutumes et les privilèges dont dépend la vie locale. Nous pouvons investir dans une administration judiciaire commune ou préserver une place aux arrangements locaux.",
    TrainOurMagistratesInTheCode: "Former nos magistrats au code",
    PreserveOurLocalSettlements: "Préserver nos arrangements locaux",
    TheCityCriesNika: "La ville crie Nika",
-   TheCityCriesNikaDesc: "Aux cris de Nika, les factions de Constantinople se sont dressées contre le gouvernement impérial. Incendies et violences ont semé la terreur dans la capitale, et la nouvelle atteint notre province. Nous pouvons envoyer de l'aide aux victimes ou employer nos ressources à maintenir l'ordre chez nous.",
+   TheCityCriesNikaDesc:
+      "Aux cris de Nika, les factions de Constantinople se sont dressées contre le gouvernement impérial. Incendies et violences ont semé la terreur dans la capitale, et la nouvelle atteint notre province. Nous pouvons envoyer de l'aide aux victimes ou employer nos ressources à maintenir l'ordre chez nous.",
    SendReliefFromOurProvince: "Envoyer des secours de notre province",
    KeepOrderInOurTowns: "Maintenir l'ordre dans nos villes",
    TheTriumphOfBelisarius: "Le triomphe de Belisarius",
@@ -3990,7 +4010,8 @@ export const FR = {
    TheLombardsEnterItalyDesc: "Alboin a mené les Lombards en Italie, des familles autant que des guerriers. Leur arrivée apporte des demandes de terres et une nouvelle incertitude aux provinces occidentales. Nous devons surveiller ce que deviendront leurs ambitions.",
    WeMustWatchTheirAdvance: "Nous devons surveiller leur avancée",
    TheReignOfMaurice: "Le règne de Maurice",
-   TheReignOfMauriceDesc: "Maurice, un commandant éprouvé sur la frontière orientale, a succédé à Tiberius. Le nouvel empereur hérite des exigences contraires des soldats, des fonctionnaires et des contribuables. Nous pouvons soutenir l'administration de l'armée ou veiller à ce que nos propres communautés puissent prospérer.",
+   TheReignOfMauriceDesc:
+      "Maurice, un commandant éprouvé sur la frontière orientale, a succédé à Tiberius. Le nouvel empereur hérite des exigences contraires des soldats, des fonctionnaires et des contribuables. Nous pouvons soutenir l'administration de l'armée ou veiller à ce que nos propres communautés puissent prospérer.",
    StrengthenOurMilitaryAdministration: "Renforcer notre administration militaire",
    GiveOurTaxpayersBreathingRoom: "Laisser respirer nos contribuables",
    APersianKingInOurDebt: "Un roi perse notre débiteur",
@@ -4012,14 +4033,16 @@ export const FR = {
    TheFirstCaliphDesc: "Muhammad est mort, et Abu Bakr a pris la tête de la communauté musulmane en tant que calife. La question de la succession donne une forme nouvelle à la puissance qui grandit en Arabie. Nous devons tenir compte de cette autorité politique naissante.",
    WeMustHeedThisEmergingPower: "Nous devons prêter attention à cette puissance naissante",
    AnEmperorInTheEternalCity: "Un empereur dans la Ville éternelle",
-   AnEmperorInTheEternalCityDesc: "Constans s'est rendu à Rome, où le pape Vitalian l'a reçu. La présence d'un empereur dans l'ancienne capitale rappelle des liens que la distance et les querelles ont distendus. Nous pouvons envoyer des représentants pour honorer l'événement ou consacrer nos ressources aux besoins de nos propres villes.",
+   AnEmperorInTheEternalCityDesc:
+      "Constans s'est rendu à Rome, où le pape Vitalian l'a reçu. La présence d'un empereur dans l'ancienne capitale rappelle des liens que la distance et les querelles ont distendus. Nous pouvons envoyer des représentants pour honorer l'événement ou consacrer nos ressources aux besoins de nos propres villes.",
    SendOurRepresentativesToRome: "Envoyer nos représentants à Rome",
    RepairOurProvincialRoads: "Réparer nos routes provinciales",
    TheRiseOfBulgaria: "L'essor de la Bulgarie",
    TheRiseOfBulgariaDesc: "Les Bulgares d'Asparuh ont établi une nouvelle puissance sur le bas Danube. Leur présence donne à la cour impériale un autre voisin dont on ne peut ignorer les ambitions. Nous devons compter avec un État qui peut offrir le danger comme l'occasion.",
    WeMustReckonWithTheBulgars: "Nous devons compter avec les Bulgares",
    TheCanonsOfTrullo: "Les canons de Trullo",
-   TheCanonsOfTrulloDesc: "Le concile réuni dans la salle à coupole de Constantinople a promulgué des canons sur la discipline et les coutumes chrétiennes. Ses décisions dépassent la doctrine et touchent la conduite du clergé et le culte quotidien. Nous devons décider comment nos fonctionnaires et nos communautés religieuses y répondront.",
+   TheCanonsOfTrulloDesc:
+      "Le concile réuni dans la salle à coupole de Constantinople a promulgué des canons sur la discipline et les coutumes chrétiennes. Ses décisions dépassent la doctrine et touchent la conduite du clergé et le culte quotidien. Nous devons décider comment nos fonctionnaires et nos communautés religieuses y répondront.",
    SupportDisciplineInOurChurches: "Soutenir la discipline dans nos églises",
    MediateAmongOurCongregations: "Arbitrer entre nos congrégations",
    ThePurpleChangesHands: "La pourpre change de mains",
@@ -4036,7 +4059,8 @@ export const FR = {
    RebuildOurAdministration: "Reconstruire notre administration",
    MakeOurDefensesReady: "Tenir nos défenses prêtes",
    BlackBannersInTheEast: "Bannières noires en Orient",
-   BlackBannersInTheEastDesc: "Le mouvement abbasside a renversé la dynastie omeyyade, et un nouveau calife revendique le pouvoir sous ses bannières noires. Une nouvelle cour amène des protecteurs inconnus et des intentions incertaines. Nous pouvons rechercher de nouveaux liens diplomatiques ou préparer notre province à un voisin moins prévisible.",
+   BlackBannersInTheEastDesc:
+      "Le mouvement abbasside a renversé la dynastie omeyyade, et un nouveau calife revendique le pouvoir sous ses bannières noires. Une nouvelle cour amène des protecteurs inconnus et des intentions incertaines. Nous pouvons rechercher de nouveaux liens diplomatiques ou préparer notre province à un voisin moins prévisible.",
    SeekContactsWithTheNewCourt: "Rechercher des contacts avec la nouvelle cour",
    StrengthenOurProvincialDefenses: "Renforcer nos défenses provinciales",
    LandsForSaintPeter: "Des terres pour saint Pierre",
@@ -4054,7 +4078,8 @@ export const FR = {
    SendOurRecognitionToIrene: "Envoyer notre reconnaissance à Irene",
    CondemnTheViolenceAtCourt: "Condamner la violence à la cour",
    TwoEmperorsOneRomanLegacy: "Deux empereurs, un héritage romain",
-   TwoEmperorsOneRomanLegacyDesc: "À Rome, le pape Leo a posé une couronne impériale sur la tête de Charlemagne. Constantinople revendique toujours l'héritage des Césars, mais une autre cour parle désormais avec la voix d'un empereur. Nous devons décider ce que cette prétention rivale signifie pour notre propre avenir romain.",
+   TwoEmperorsOneRomanLegacyDesc:
+      "À Rome, le pape Leo a posé une couronne impériale sur la tête de Charlemagne. Constantinople revendique toujours l'héritage des Césars, mais une autre cour parle désormais avec la voix d'un empereur. Nous devons décider ce que cette prétention rivale signifie pour notre propre avenir romain.",
    StandByTheEmperorInTheEast: "Rester aux côtés de l'empereur d'Orient",
    RecognizeTheWesternImperialCrown: "Reconnaître la couronne impériale d'Occident",
    LetOurOwnDeedsProclaimRome: "Que nos propres actes proclament Rome",
@@ -4291,12 +4316,14 @@ export const FR = {
       "Les camps huns de la Tisza se sont tus. Leurs anciens cavaliers amènent maintenant familles et troupeaux à nos portes, et demandent quelle parole fera loi sur les anciens pâturages. Notre conseil réunit leurs capitaines autour d'une même table ; un nouveau nom pour notre royaume pourrait les lier à nous, mais il faudra plus qu'un festin pour les gouverner.",
    ProclaimTheHunnicEmpire: "Proclamer l'Empire hunnique",
    BeyondTheCarpathianRoads: "Au-delà des routes des Carpates",
-   BeyondTheCarpathianRoadsDesc: "Nos troupes emplissent les cours d'Apulum, et les chariots d'impôts ne cessent d'arriver. Les officiers déplient les cartes des passages du Danube vers Moesia et des routes de l'ouest vers Pannonia. Les marchands demandent des chemins plus sûrs, tandis que nos capitaines veulent une direction claire avant que les réserves ne s'épuisent.",
+   BeyondTheCarpathianRoadsDesc:
+      "Nos troupes emplissent les cours d'Apulum, et les chariots d'impôts ne cessent d'arriver. Les officiers déplient les cartes des passages du Danube vers Moesia et des routes de l'ouest vers Pannonia. Les marchands demandent des chemins plus sûrs, tandis que nos capitaines veulent une direction claire avant que les réserves ne s'épuisent.",
    PressOurClaimAcrossTheDanube: "Faire valoir notre revendication au-delà du Danube",
    PressOurClaimToPannonia: "Faire valoir notre revendication sur Pannonia",
    InvestInFrontierEnvoys: "Investir dans les envoyés de la frontière",
    HarboursOnTheBlackSea: "Des ports sur la mer Noire",
-   HarboursOnTheBlackSeaDesc: "Sur nos quais de la mer Noire, les pêcheurs déchargent à côté des barges de grain, et les clercs discutent des droits dans l'air salé. Trois ports répondent désormais à nos fonctionnaires. Les paysans de l'intérieur veulent un meilleur accès aux navires, des envoyés de passage demandent audience et les garnisons demandent qui gardera les cargaisons.",
+   HarboursOnTheBlackSeaDesc:
+      "Sur nos quais de la mer Noire, les pêcheurs déchargent à côté des barges de grain, et les clercs discutent des droits dans l'air salé. Trois ports répondent désormais à nos fonctionnaires. Les paysans de l'intérieur veulent un meilleur accès aux navires, des envoyés de passage demandent audience et les garnisons demandent qui gardera les cargaisons.",
    ImproveTheCoastalEstates: "Améliorer les domaines côtiers",
    AppointPortClerksAndEnvoys: "Nommer des clercs de port et des envoyés",
    RecruitTheHarbourGuards: "Recruter les gardes des ports",
@@ -4311,27 +4338,32 @@ export const FR = {
    EmpowerTheCoastalGovernors: "Renforcer les gouverneurs de la côte",
    ProtectThePortsManyShrines: "Protéger les nombreux sanctuaires des ports",
    ACaesarAtViminacium: "Un César à Viminacium",
-   ACaesarAtViminaciumDesc: "Les étendards emplissent les rues tandis que Severus élève le jeune Caracalla au rang de César. Les soldats acclament devant le camp de Viminacium, et les messagers exigent des logements pour la suite impériale. Notre conseil y voit l'occasion de remettre ses requêtes directement en des mains puissantes.",
+   ACaesarAtViminaciumDesc:
+      "Les étendards emplissent les rues tandis que Severus élève le jeune Caracalla au rang de César. Les soldats acclament devant le camp de Viminacium, et les messagers exigent des logements pour la suite impériale. Notre conseil y voit l'occasion de remettre ses requêtes directement en des mains puissantes.",
    HostTheImperialRetinue: "Héberger la suite impériale",
    PetitionForLocalSupplyContracts: "Demander des contrats de fourniture locaux",
    LimitCompulsoryBilleting: "Limiter le logement forcé des troupes",
    TheColoniaSNewCoin: "La nouvelle monnaie de la colonia",
-   TheColoniaSNewCoinDesc: "Du bronze tout neuf passe des soldats aux vendeurs de Viminacium. Gordian a accordé à la ville le rang de colonia et le droit de battre monnaie ; ses magistrats rêvent déjà d'un marché plus riche aux portes du camp. Nos marchands veulent que les nouveaux privilèges profitent aussi à leurs ateliers.",
+   TheColoniaSNewCoinDesc:
+      "Du bronze tout neuf passe des soldats aux vendeurs de Viminacium. Gordian a accordé à la ville le rang de colonia et le droit de battre monnaie ; ses magistrats rêvent déjà d'un marché plus riche aux portes du camp. Nos marchands veulent que les nouveaux privilèges profitent aussi à leurs ateliers.",
    FundTheMarketAndMintSupply: "Financer le marché et l'approvisionnement de l'atelier monétaire",
    AuditTheNewCivicAccounts: "Contrôler les nouveaux comptes civiques",
    SellPrivilegedMarketLeases: "Vendre des baux de marché privilégiés",
    CnivaAtTheGatesOfNovae: "Cniva aux portes de Novae",
-   CnivaAtTheGatesOfNovaeDesc: "Des bandes gothiques se rassemblent devant Novae, où les murs de la légion se dressent entre Cniva et les dépôts du fleuve. Les charrettes des paysans se bousculent avec les chariots de l'armée sur les routes d'accès. Nos magasiniers entendent les cors d'alarme depuis les portes, et chaque sac de grain a deux prétendants.",
+   CnivaAtTheGatesOfNovaeDesc:
+      "Des bandes gothiques se rassemblent devant Novae, où les murs de la légion se dressent entre Cniva et les dépôts du fleuve. Les charrettes des paysans se bousculent avec les chariots de l'armée sur les routes d'accès. Nos magasiniers entendent les cors d'alarme depuis les portes, et chaque sac de grain a deux prétendants.",
    StockTheLegionSDefenses: "Garnir les défenses de la légion",
    ShelterTheFarmingHouseholds: "Abriter les foyers paysans",
    EscortGrainAlongTheRiver: "Escorter le grain le long du fleuve",
    TheWoundedFromNaissus: "Les blessés de Naissus",
-   TheWoundedFromNaissusDesc: "L'annonce de la victoire arrive avant les blessés. L'armée de Claudius a brisé l'armée gothique près de Naissus, mais des charrettes amènent maintenant en ville des soldats épuisés, tandis que des pillards dispersés hantent les routes. Nos citoyens suspendent des guirlandes au-dessus de portes où s'entassent déjà des lits de fortune.",
+   TheWoundedFromNaissusDesc:
+      "L'annonce de la victoire arrive avant les blessés. L'armée de Claudius a brisé l'armée gothique près de Naissus, mais des charrettes amènent maintenant en ville des soldats épuisés, tandis que des pillards dispersés hantent les routes. Nos citoyens suspendent des guirlandes au-dessus de portes où s'entassent déjà des lits de fortune.",
    PayForCareAndConvalescence: "Payer les soins et la convalescence",
    PatrolTheRoadsAroundNaissus: "Patrouiller sur les routes autour de Naissus",
    RequisitionSuppliesForTheArmy: "Réquisitionner des vivres pour l'armée",
    UlfilasAndHisFlock: "Ulfilas et son troupeau",
-   UlfilasAndHisFlockDesc: "Les familles qui suivent l'évêque Ulfilas arrivent avec leurs ballots, leur bétail et leurs livres, fuyant la persécution d'au-delà du Danube. Constantius leur a permis de s'installer près de Nicopolis. Leurs prières sonnent étrangement aux oreilles de nos citadins, mais il leur faut des toits et des champs avant le retour du froid.",
+   UlfilasAndHisFlockDesc:
+      "Les familles qui suivent l'évêque Ulfilas arrivent avec leurs ballots, leur bétail et leurs livres, fuyant la persécution d'au-delà du Danube. Constantius leur a permis de s'installer près de Nicopolis. Leurs prières sonnent étrangement aux oreilles de nos citadins, mais il leur faut des toits et des champs avant le retour du froid.",
    ProvideSeedAndSettlementGrants: "Accorder des semences et des aides à l'installation",
    ArbitrateLeasesWithLocalVillages: "Arbitrer les baux avec les villages locaux",
    SupportTheBishopSTranslators: "Soutenir les traducteurs de l'évêque",
@@ -4342,7 +4374,8 @@ export const FR = {
    TightenCustomsInspections: "Durcir les contrôles douaniers",
    PetitionForDisplacedTraders: "Plaider pour les négociants évincés",
    HungerAtTheCrossing: "La faim au passage du fleuve",
-   HungerAtTheCrossingDesc: "De l'autre côté du Danube, des familles gothiques supplient qu'on les laisse passer pour échapper aux Huns. La permission impériale est venue, mais les arrivants affamés attendent devant des entrepôts verrouillés. On nous rapporte que des fonctionnaires exigent des enfants en échange de nourriture ; aux débarcadères, le désespoir tourne à la fureur.",
+   HungerAtTheCrossingDesc:
+      "De l'autre côté du Danube, des familles gothiques supplient qu'on les laisse passer pour échapper aux Huns. La permission impériale est venue, mais les arrivants affamés attendent devant des entrepôts verrouillés. On nous rapporte que des fonctionnaires exigent des enfants en échange de nourriture ; aux débarcadères, le désespoir tourne à la fureur.",
    BuyGrainForTheArrivingFamilies: "Acheter du grain pour les familles qui arrivent",
    InvestigateTheCorruptSuppliers: "Enquêter sur les fournisseurs corrompus",
    ConcentrateGuardsAtTheDepots: "Concentrer les gardes aux dépôts",
@@ -4353,7 +4386,8 @@ export const FR = {
    PlaceTheGatesUnderMilitaryGuard: "Placer les portes sous garde militaire",
    MoveExposedHouseholdsInland: "Déplacer les foyers exposés vers l'intérieur",
    RidersFromTheUtus: "Les cavaliers de l'Utus",
-   RidersFromTheUtusDesc: "Des chevaux sans cavalier atteignent les villages avant les survivants. Arnegisclus est tombé en combattant Attila au bord de l'Utus, et l'armée de campagne ne peut plus couvrir nos routes. Dans les forts les plus proches, les guetteurs scrutent la poussière en quête de leurs camarades et y voient des bannières inconnues.",
+   RidersFromTheUtusDesc:
+      "Des chevaux sans cavalier atteignent les villages avant les survivants. Arnegisclus est tombé en combattant Attila au bord de l'Utus, et l'armée de campagne ne peut plus couvrir nos routes. Dans les forts les plus proches, les guetteurs scrutent la poussière en quête de leurs camarades et y voient des bannières inconnues.",
    ConcentrateSuppliesInsideTheForts: "Concentrer les vivres dans les forts",
    EscortVillagersAwayFromTheRoads: "Escorter les villageois loin des routes",
    RansomCaptivesThroughLocalEnvoys: "Racheter les captifs par des envoyés locaux",
@@ -4394,7 +4428,8 @@ export const FR = {
    RecognizeMoreLocalCustoms: "Reconnaître davantage de coutumes locales",
    ProtectMoreLocalShrines: "Protéger davantage de sanctuaires locaux",
    ARealmBeyondTheDanube: "Un royaume au-delà du Danube",
-   ARealmBeyondTheDanubeDesc: "Notre administration compte désormais trois fois plus de districts que nos anciennes frontières. Les courriers empilent cartes et requêtes sur la table du conseil ; les soldats attendent de nouvelles affectations, et les voisins se souviennent encore de nos campagnes. L'étendue de notre autorité exige un règlement durable.",
+   ARealmBeyondTheDanubeDesc:
+      "Notre administration compte désormais trois fois plus de districts que nos anciennes frontières. Les courriers empilent cartes et requêtes sur la table du conseil ; les soldats attendent de nouvelles affectations, et les voisins se souviennent encore de nos campagnes. L'étendue de notre autorité exige un règlement durable.",
    StrengthenTheMilitaryStaff: "Renforcer l'état-major",
    ReconcileOurNeighbours: "Nous réconcilier avec nos voisins",
    ProvinceHunnicEmpire: "Empire hunnique",
@@ -4480,7 +4515,8 @@ export const FR = {
    CommissionCopiesForVisitingScholars: "Commander des copies pour les érudits de passage",
    EndowInstructionForLocalScribes: "Financer la formation des scribes locaux",
    TheGapsInTheWalls: "Les brèches dans les murs",
-   TheGapsInTheWallsDesc: "L'annonce de pillards goths atteint Nicopolis avant les pillards eux-mêmes. Les citoyens traînent des pierres vers les pans de mur négligés, et des messagers attendent de l'aide de Corcyra, de l'autre côté du détroit. Chaque charrette affectée aux défenses en est une de moins pour nos marchés.",
+   TheGapsInTheWallsDesc:
+      "L'annonce de pillards goths atteint Nicopolis avant les pillards eux-mêmes. Les citoyens traînent des pierres vers les pans de mur négligés, et des messagers attendent de l'aide de Corcyra, de l'autre côté du détroit. Chaque charrette affectée aux défenses en est une de moins pour nos marchés.",
    PayCrewsToCloseTheBreaches: "Payer des équipes pour fermer les brèches",
    CoordinateAidWithCorcyra: "Coordonner l'aide avec Corcyra",
    LettersFromSardica: "Des lettres de Sardica",
@@ -4503,7 +4539,8 @@ export const FR = {
    StrengthenOurReceivingQuays: "Renforcer nos quais d'accueil",
    SettleDisplacedFamiliesNearOurTowns: "Installer les familles sinistrées près de nos villes",
    TotilasShips: "Les navires de Totila",
-   TotilasShipsDesc: "La flotte de Totila est passée à Corcyra et a frappé la côte. Les navires de ravitaillement destinés à la guerre en Italie sont interceptés, et nos entrepôts se remplissent de cargaisons qu'aucun capitaine ne veut risquer. Des messagers de l'intérieur signalent des pillards près de Dodona ; le danger ne s'arrête plus au rivage.",
+   TotilasShipsDesc:
+      "La flotte de Totila est passée à Corcyra et a frappé la côte. Les navires de ravitaillement destinés à la guerre en Italie sont interceptés, et nos entrepôts se remplissent de cargaisons qu'aucun capitaine ne veut risquer. Des messagers de l'intérieur signalent des pillards près de Dodona ; le danger ne s'arrête plus au rivage.",
    PayForEscortsAndConvoyStores: "Payer des escortes et des vivres pour les convois",
    StockRefugesAlongTheInlandRoads: "Garnir des refuges le long des routes de l'intérieur",
    ASaintAcrossTheWater: "Un saint de l'autre côté de l'eau",
@@ -4673,7 +4710,8 @@ export const FR = {
    ProvisionTheHilltopRefuge: "Ravitailler le refuge de la colline",
    EscortCargoOutOfTheLowerTown: "Escorter les cargaisons hors de la ville basse",
    ATaxCollectorInPurple: "Un percepteur en pourpre",
-   ATaxCollectorInPurpleDesc: "Des troupes mutinées arrivent à Adramyttium et acclament empereur le percepteur Theodosius. On dit qu'il a tenté de se cacher avant qu'elles ne le trouvent. Les soldats emplissent maintenant le front de mer et réclament des vivres, tandis que nos clercs contemplent les comptes laissés inachevés par l'homme soudain élevé au-dessus d'eux.",
+   ATaxCollectorInPurpleDesc:
+      "Des troupes mutinées arrivent à Adramyttium et acclament empereur le percepteur Theodosius. On dit qu'il a tenté de se cacher avant qu'elles ne le trouvent. Les soldats emplissent maintenant le front de mer et réclament des vivres, tandis que nos clercs contemplent les comptes laissés inachevés par l'homme soudain élevé au-dessus d'eux.",
    KeepTheTaxOfficesWorking: "Maintenir les bureaux fiscaux en activité",
    ArrangeSuppliesToSpeedDeparture: "Fournir des vivres pour hâter leur départ",
    TheHeightsOfPergamum: "Les hauteurs de Pergamum",
@@ -4712,7 +4750,8 @@ export const FR = {
    ImproveRoadsToFarmsAndWorkshops: "Améliorer les routes des fermes et des ateliers",
    CoordinateMarketsAndHarbourTraffic: "Coordonner les marchés et le trafic des ports",
    SmokeBeyondTheBosporus: "De la fumée au-delà du Bosphore",
-   SmokeBeyondTheBosporusDesc: "Des pillards goths sont passés dans les riches villes autour de Nicomedia. Les familles arrivent avec des charrettes surchargées et parlent de pillages le long de la route de Nicaea. Nos places de marché se remplissent de gens qui ont échappé aux pillards mais ont laissé derrière eux leur grain et leurs outils.",
+   SmokeBeyondTheBosporusDesc:
+      "Des pillards goths sont passés dans les riches villes autour de Nicomedia. Les familles arrivent avec des charrettes surchargées et parlent de pillages le long de la route de Nicaea. Nos places de marché se remplissent de gens qui ont échappé aux pillards mais ont laissé derrière eux leur grain et leurs outils.",
    ProvideSeedAndShelter: "Fournir des semences et un abri",
    GuardTheRoadsBetweenOurTowns: "Garder les routes entre nos villes",
    ACourtAtOurDoor: "Une cour à notre porte",
@@ -4731,11 +4770,13 @@ export const FR = {
    OpenSheltersForTheWounded: "Ouvrir des refuges aux blessés",
    EscortTheScatteredTroopsOnward: "Escorter plus loin les troupes dispersées",
    DustOverTheGulf: "De la poussière sur le golfe",
-   DustOverTheGulfDesc: "Un tremblement de terre fait s'écrouler dans les rues les toits et les colonnades de Nicomedia. Le feu suit dans les décombres, et des cris montent de maisons que les sauveteurs ne peuvent atteindre. Les survivants se rassemblent au bord du golfe, attendant de nous un abri, tandis que les gravats bloquent l'accès aux dernières réserves.",
+   DustOverTheGulfDesc:
+      "Un tremblement de terre fait s'écrouler dans les rues les toits et les colonnades de Nicomedia. Le feu suit dans les décombres, et des cris montent de maisons que les sauveteurs ne peuvent atteindre. Les survivants se rassemblent au bord du golfe, attendant de nous un abri, tandis que les gravats bloquent l'accès aux dernières réserves.",
    FundRescueCrewsAndTemporaryHomes: "Financer des secours et des logements provisoires",
    ClearTheSupplyRoutesFirst: "Dégager d'abord les voies de ravitaillement",
    TwoSealsOnTheGrainOrders: "Deux sceaux sur les ordres de grain",
-   TwoSealsOnTheGrainOrdersDesc: "Les officiers de Procopius tiennent Nicaea tandis que Valens amène ses troupes contre la ville. Des ordres de livraison de grain aux sceaux rivaux arrivent à nos entrepôts, chacun exigeant une obéissance immédiate. Les charretiers cachent leurs attelages, craignant que l'armée qui n'aura rien reçu ne s'en souvienne.",
+   TwoSealsOnTheGrainOrdersDesc:
+      "Les officiers de Procopius tiennent Nicaea tandis que Valens amène ses troupes contre la ville. Des ordres de livraison de grain aux sceaux rivaux arrivent à nos entrepôts, chacun exigeant une obéissance immédiate. Les charretiers cachent leurs attelages, craignant que l'armée qui n'aura rien reçu ne s'en souvienne.",
    ReserveGrainForCivilianMarkets: "Garder du grain pour les marchés civils",
    NegotiateSafePassageForSuppliers: "Négocier un libre passage pour les fournisseurs",
    AFallenFavouritesDebts: "Les dettes d'un favori déchu",
@@ -4754,11 +4795,13 @@ export const FR = {
    HireBoatsForEndangeredHouseholds: "Louer des bateaux pour les foyers en danger",
    GuardAndProvisionTheLandings: "Garder et ravitailler les débarcadères",
    AtTheWallsOfNicaea: "Sous les murs de Nicaea",
-   AtTheWallsOfNicaeaDesc: "Une armée omeyyade a atteint Nicaea. Les pierres frappent les murs tandis que les familles des champs voisins se pressent à l'intérieur avec leurs bêtes et leurs ballots de grain. Nos défenseurs tiennent encore les portes, mais les maçons ont besoin de bois et les cours bondées ont besoin de pain.",
+   AtTheWallsOfNicaeaDesc:
+      "Une armée omeyyade a atteint Nicaea. Les pierres frappent les murs tandis que les familles des champs voisins se pressent à l'intérieur avec leurs bêtes et leurs ballots de grain. Nos défenseurs tiennent encore les portes, mais les maçons ont besoin de bois et les cours bondées ont besoin de pain.",
    SupplyTheMasonsAndWallGuards: "Ravitailler les maçons et les gardes des murs",
    OrganizeBreadAndCourtyardShelters: "Organiser le pain et les abris des cours",
    BeyondOurBorders: "Au-delà de nos frontières",
-   BeyondOurBordersDesc: "Les coffres de solde arrivent au terrain de rassemblement, et nos officiers annoncent assez d'hommes et de vivres pour une campagne au-delà de la frontière. Des envoyés apportent des revendications rivales sur les terres de nos voisins, chacune promettant une autre voie vers plus d'influence. Notre force peut donner du poids à l'une d'elles.",
+   BeyondOurBordersDesc:
+      "Les coffres de solde arrivent au terrain de rassemblement, et nos officiers annoncent assez d'hommes et de vivres pour une campagne au-delà de la frontière. Des envoyés apportent des revendications rivales sur les terres de nos voisins, chacune promettant une autre voie vers plus d'influence. Notre force peut donner du poids à l'une d'elles.",
    FromTheFarmsToTheStrait: "Des fermes au détroit",
    FromTheFarmsToTheStraitDesc:
       "Les comptes de Hadrianoi et de Sestos arrivent désormais à nos bureaux sous le même sceau. Les charrettes de l'intérieur apportent bois et grain vers la côte, où les bateliers attendent près d'entrepôts bondés. Les deux districts étant fermement entre nos mains, leurs magistrats nous demandent d'assurer ce flux de marchandises.",
@@ -4842,7 +4885,8 @@ export const FR = {
    EndowReliefForIndebtedFamilies: "Financer des secours pour les familles endettées",
    ReviewAbusiveDebtClaims: "Examiner les créances abusives",
    EmptyCartsFromTheMountains: "Des charrettes vides venues des montagnes",
-   EmptyCartsFromTheMountainsDesc: "Des pillards isauriens menacent Seleucia, et les muletiers rapportent des embuscades sur les routes de montagne. Les négociants qui passent d'habitude du plateau aux ports du sud refusent maintenant de partir sans escorte. Nos marchés manquent de tout avant même qu'un pillard ne soit en vue.",
+   EmptyCartsFromTheMountainsDesc:
+      "Des pillards isauriens menacent Seleucia, et les muletiers rapportent des embuscades sur les routes de montagne. Les négociants qui passent d'habitude du plateau aux ports du sud refusent maintenant de partir sans escorte. Nos marchés manquent de tout avant même qu'un pillard ne soit en vue.",
    EscortTheMountainCaravans: "Escorter les caravanes des montagnes",
    BuySuppliesAlongSaferRoutes: "Acheter des vivres par des routes plus sûres",
    SoupOutsideTheStorehouses: "De la soupe devant les entrepôts",
@@ -4874,7 +4918,8 @@ export const FR = {
    ClaimsAlongTheCaravanRoadsDesc:
       "Les coffres de revenus arrivent à Ancyra avec les caravanes, et notre trésorier ne refuse plus toutes les demandes d'escorte. Les marchands nous présentent des requêtes sur des routes disputées vers la côte nord et les cols du Taurus. Nos revenus grandissants donnent à ces revendications un poids qu'elles n'avaient pas quand nos coffres étaient vides.",
    ARoadBetweenTwoSeas: "Une route entre deux mers",
-   ARoadBetweenTwoSeasDesc: "Les comptes des ports de Tios et de Pompeiopolis se côtoient sur la table de notre clerc. Les deux ports répondent désormais à nous, reliant les caravanes du plateau à des rivages lointains. Capitaines, fournisseurs de l'armée et délégués des villes se rassemblent sous le portique, attendant de savoir comment nous userons de cette nouvelle portée.",
+   ARoadBetweenTwoSeasDesc:
+      "Les comptes des ports de Tios et de Pompeiopolis se côtoient sur la table de notre clerc. Les deux ports répondent désormais à nous, reliant les caravanes du plateau à des rivages lointains. Capitaines, fournisseurs de l'armée et délégués des villes se rassemblent sous le portique, attendant de savoir comment nous userons de cette nouvelle portée.",
    ReserveCargoSpaceForArmySupplies: "Réserver de la place pour le ravitaillement de l'armée",
    SponsorAGatheringOfThePortTowns: "Financer un rassemblement des villes portuaires",
    SettleTheHarbourCommunitiesDisputes: "Régler les litiges des communautés portuaires",
@@ -4888,7 +4933,8 @@ export const FR = {
    OrdersFromTheUplandDepotsDesc:
       "À Caesarea, les officiers étalent des croquis d'itinéraires à côté des registres des dépôts. Les courriers connaissent les routes de l'ouest et les cols qui descendent vers la plaine du sud, et notre état-major a préparé les ordres nécessaires à une campagne. Des revendications frontalières attendent notre aval avant le départ des messagers.",
    VeteransAtTheMusterGround: "Des vétérans au terrain de rassemblement",
-   VeteransAtTheMusterGroundDesc: "Les vétérans de nos campagnes victorieuses reviennent aux terrains de rassemblement des hauteurs, aux côtés de recrues des districts nouvellement inscrits. Autour des feux, les vieux soldats débattent des leçons qui les ont gardés en vie. Nos officiers demandent lesquels de ces hommes doivent former les prochaines levées.",
+   VeteransAtTheMusterGroundDesc:
+      "Les vétérans de nos campagnes victorieuses reviennent aux terrains de rassemblement des hauteurs, aux côtés de recrues des districts nouvellement inscrits. Autour des feux, les vieux soldats débattent des leçons qui les ont gardés en vie. Nos officiers demandent lesquels de ces hommes doivent former les prochaines levées.",
    AppointVeteranInfantryInstructors: "Nommer des vétérans instructeurs d'infanterie",
    AppointVeteranArcheryInstructors: "Nommer des vétérans instructeurs de tir à l'arc",
    AppointVeteranCavalryInstructors: "Nommer des vétérans instructeurs de cavalerie",
@@ -4909,7 +4955,8 @@ export const FR = {
    RecruitTheCaravanNegotiators: "Recruter les négociateurs de caravanes",
    CommissionExperiencedLocalOfficers: "Engager des officiers locaux expérimentés",
    RecruitsFromThePlateau: "Des recrues du plateau",
-   RecruitsFromThePlateauDesc: "Des rôles militaires arrivent des districts de Galatia établis sous notre autorité. Des capitaines locaux amènent des recrues qui connaissent les pistes et les points d'eau du plateau, mais leur entraînement diffère du nôtre. Au terrain d'exercice, nos officiers attendent d'affecter des instructeurs expérimentés aux nouvelles compagnies.",
+   RecruitsFromThePlateauDesc:
+      "Des rôles militaires arrivent des districts de Galatia établis sous notre autorité. Des capitaines locaux amènent des recrues qui connaissent les pistes et les points d'eau du plateau, mais leur entraînement diffère du nôtre. Au terrain d'exercice, nos officiers attendent d'affecter des instructeurs expérimentés aux nouvelles compagnies.",
    TrainTheInfantryCompanies: "Entraîner les compagnies d'infanterie",
    TrainTheArcheryCompanies: "Entraîner les compagnies d'archers",
    TrainTheCavalryCompanies: "Entraîner les compagnies de cavalerie",
@@ -4929,7 +4976,8 @@ export const FR = {
    PromoteTheOfficersNamedByTheTowns: "Promouvoir les officiers désignés par les villes",
    AdvanceTrustedMagistratesToCouncil: "Faire entrer au conseil des magistrats de confiance",
    AHarbourBeneathOurProtection: "Un port sous notre protection",
-   AHarbourBeneathOurProtectionDesc: "Des envoyés de Lycia arrivent avec une escorte modeste et des lettres des quelques districts sur lesquels leur gouvernement peut encore compter. Notre réputation a grandi tandis que leurs ressources ont fondu. Ils demandent à regagner leurs ports avec la promesse que les menaces contre leurs villes nous concerneront aussi.",
+   AHarbourBeneathOurProtectionDesc:
+      "Des envoyés de Lycia arrivent avec une escorte modeste et des lettres des quelques districts sur lesquels leur gouvernement peut encore compter. Notre réputation a grandi tandis que leurs ressources ont fondu. Ils demandent à regagner leurs ports avec la promesse que les menaces contre leurs villes nous concerneront aussi.",
    FromThePlateauToTheSouthernQuays: "Du plateau aux quais du sud",
    FromThePlateauToTheSouthernQuaysDesc:
       "D'Ancyra aux ports de Lycia et à la plaine de Cilicia, chaque district figure désormais dans nos registres fonciers. Les délégués emplissent notre salle avec des coutumes, des obligations sacrées et des façons de percevoir les taxes différentes. Les routes lient leurs villes entre elles, mais nos clercs ne peuvent régler toutes les questions locales depuis un seul bureau.",
@@ -5257,7 +5305,8 @@ export const FR = {
    SupplyTheIslandReligiousHouses: "Ravitailler les maisons religieuses des îles",
    EquipSheltersForOurCoastalCrews: "Équiper des abris pour nos équipages côtiers",
    BrokenOarsOffCorsica: "Des rames brisées au large de Corsica",
-   BrokenOarsOffCorsicaDesc: "Ricimer a battu une flotte vandale au large de Corsica. La nouvelle court vers le sud, jusqu'à Turris et Olbia, plus vite que toute assurance que la mer est sûre. Nos capitaines montrent des gréements abîmés et des équipages incomplets ; au-delà de la passe, les navires de grain attendent qu'un autre s'aventure le premier.",
+   BrokenOarsOffCorsicaDesc:
+      "Ricimer a battu une flotte vandale au large de Corsica. La nouvelle court vers le sud, jusqu'à Turris et Olbia, plus vite que toute assurance que la mer est sûre. Nos capitaines montrent des gréements abîmés et des équipages incomplets ; au-delà de la passe, les navires de grain attendent qu'un autre s'aventure le premier.",
    EquipCoastalPatrols: "Équiper des patrouilles côtières",
    EscortTheWaitingMerchantmen: "Escorter les navires marchands en attente",
    RepairBoatsAndSupportTheCrews: "Réparer les bateaux et soutenir les équipages",
@@ -6102,17 +6151,20 @@ export const FR = {
    ReformTheEmpiresLandTaxRegisters: "Réformer les registres fonciers de l'empire",
    EnrichTheLandsOfOurNewEmpire: "Enrichir les terres de notre nouvel empire",
    AnEmpireInTheMaking: "Un empire en devenir",
-   AnEmpireInTheMakingDesc: "Notre autorité s'étend sur plus de trois cents districts et embrasse des communautés aux coutumes et aux besoins très différents. Ce qui n'était qu'une entreprise régionale a pris les proportions d'un empire. Nous devons lier ces terres entre elles sans épuiser le gouvernement qui les tient.",
+   AnEmpireInTheMakingDesc:
+      "Notre autorité s'étend sur plus de trois cents districts et embrasse des communautés aux coutumes et aux besoins très différents. Ce qui n'était qu'une entreprise régionale a pris les proportions d'un empire. Nous devons lier ces terres entre elles sans épuiser le gouvernement qui les tient.",
    GovernThroughRegionalCapitals: "Gouverner par des capitales régionales",
    AccommodateRegionalCultures: "Faire une place aux cultures régionales",
    AffirmOurMandateToRule: "Affirmer notre mandat pour gouverner",
    UnifyHebei: "Unifier Hebei",
-   UnifyHebeiDesc: "Les plaines au nord du fleuve Jaune et leurs accès montagneux répondent désormais à un seul gouvernement. Les fonctionnaires de Hebei apportent les registres de vastes domaines et d'établissements peuplés. Là où des armées rivales se disputaient récoltes et recrues, une administration commune peut maintenant mettre la terre en valeur.",
+   UnifyHebeiDesc:
+      "Les plaines au nord du fleuve Jaune et leurs accès montagneux répondent désormais à un seul gouvernement. Les fonctionnaires de Hebei apportent les registres de vastes domaines et d'établissements peuplés. Là où des armées rivales se disputaient récoltes et recrues, une administration commune peut maintenant mettre la terre en valeur.",
    DevelopTheNorthernFarmlands: "Développer les terres agricoles du nord",
    RecruitFromTheCommanderies: "Recruter dans les commanderies",
    SurveyTheEstatesForTaxation: "Recenser les domaines pour l'impôt",
    SecureLiaodong: "S'assurer de Liaodong",
-   SecureLiaodongDesc: "Nos sceaux ont atteint les établissements et les places fortes de Liaodong. Les soldats de la frontière attendent de nouveaux ordres, tandis que les communautés locales veulent être sûres qu'une autorité lointaine respectera leurs besoins. La nouvelle de l'accord repart vers les Plaines centrales, portant notre nom avec elle.",
+   SecureLiaodongDesc:
+      "Nos sceaux ont atteint les établissements et les places fortes de Liaodong. Les soldats de la frontière attendent de nouveaux ordres, tandis que les communautés locales veulent être sûres qu'une autorité lointaine respectera leurs besoins. La nouvelle de l'accord repart vers les Plaines centrales, portant notre nom avec elle.",
    MusterTheFrontierWarriors: "Rassembler les guerriers de la frontière",
    ReconcileTheFrontierCommunities: "Réconcilier les communautés de la frontière",
    ProclaimOurMasteryOfLiaodong: "Proclamer notre maîtrise de Liaodong",
@@ -6132,7 +6184,8 @@ export const FR = {
    RecruitSoldiersFromJingzhou: "Recruter des soldats à Jingzhou",
    FortifyTheRiverCrossings: "Fortifier les passages du fleuve",
    UnifyJiangdong: "Unifier Jiangdong",
-   UnifyJiangdongDesc: "Le bas fleuve et les établissements du sud-est reconnaissent désormais une autorité commune. Leurs voies d'eau portent les produits de districts fertiles vers des marchés florissants. En joignant leur prospérité à notre gouvernement, nous pouvons faire de Jiangdong un pilier durable du royaume.",
+   UnifyJiangdongDesc:
+      "Le bas fleuve et les établissements du sud-est reconnaissent désormais une autorité commune. Leurs voies d'eau portent les produits de districts fertiles vers des marchés florissants. En joignant leur prospérité à notre gouvernement, nous pouvons faire de Jiangdong un pilier durable du royaume.",
    ExpandRiverAndCoastalCommerce: "Développer le commerce fluvial et côtier",
    DevelopSouthernWorkshops: "Développer les ateliers du sud",
    IntegrateTheSouthernDistricts: "Intégrer les districts du sud",
@@ -6142,7 +6195,8 @@ export const FR = {
    BringTheFertileEstatesToTax: "Soumettre les domaines fertiles à l'impôt",
    EmployTheTalentsOfBashu: "Employer les talents de Bashu",
    UnifyJiaozhou: "Unifier Jiaozhou",
-   UnifyJiaozhouDesc: "Les marchands des ports de Jiaozhou présentent désormais leurs cargaisons à nos fonctionnaires. Les commanderies du sud relient notre royaume à des marchés lointains, et leurs ateliers fournissent des biens recherchés par les navires de passage. Les négociants locaux demandent un accord qui fasse durer ce commerce.",
+   UnifyJiaozhouDesc:
+      "Les marchands des ports de Jiaozhou présentent désormais leurs cargaisons à nos fonctionnaires. Les commanderies du sud relient notre royaume à des marchés lointains, et leurs ateliers fournissent des biens recherchés par les navires de passage. Les négociants locaux demandent un accord qui fasse durer ce commerce.",
    EncourageMaritimeCommerce: "Encourager le commerce maritime",
    OpenNewMaritimeTradeRoutes: "Ouvrir de nouvelles routes maritimes",
    DevelopLocalProduction: "Développer la production locale",
@@ -6152,20 +6206,24 @@ export const FR = {
    ExtendOurInfluenceThroughEnvoys: "Étendre notre influence par des envoyés",
    MobilizeNorthernStrength: "Mobiliser la force du nord",
    UnifyTheSouth: "Unifier le Sud",
-   UnifyTheSouthDesc: "Les fleuves du sud, les bassins de l'ouest et les commanderies de l'extrême sud sont réunis sous notre bannière. Leurs récoltes, leurs revenus et leurs recrues peuvent maintenant soutenir un gouvernement commun. Nous devons organiser ces ressources pour que la force du sud serve tout le royaume.",
+   UnifyTheSouthDesc:
+      "Les fleuves du sud, les bassins de l'ouest et les commanderies de l'extrême sud sont réunis sous notre bannière. Leurs récoltes, leurs revenus et leurs recrues peuvent maintenant soutenir un gouvernement commun. Nous devons organiser ces ressources pour que la force du sud serve tout le royaume.",
    SurveyTheSouthernLandsForTax: "Recenser les terres du sud pour l'impôt",
    DevelopTheWealthOfTheSouth: "Développer la richesse du sud",
    OrganizeRecruitmentInTheSouth: "Organiser le recrutement dans le sud",
    AllUnderHeaven: "Tout sous le ciel",
-   AllUnderHeavenDesc: "Les bannières qui divisaient le royaume ont cédé à une seule autorité. De la frontière du nord aux mers du sud, nos fonctionnaires gouvernent des terres que se disputaient des cours rivales. Que l'Empire de Chine soit proclamé, et que ses institutions préservent l'unité que nos efforts ont gagnée.",
+   AllUnderHeavenDesc:
+      "Les bannières qui divisaient le royaume ont cédé à une seule autorité. De la frontière du nord aux mers du sud, nos fonctionnaires gouvernent des terres que se disputaient des cours rivales. Que l'Empire de Chine soit proclamé, et que ses institutions préservent l'unité que nos efforts ont gagnée.",
    ProclaimTheEmpireOfChina: "Proclamer l'Empire de Chine",
    TheVeteransOfLiang: "Les vétérans de Liang",
-   TheVeteransOfLiangDesc: "Les vétérans qui marchaient sous Dong Zhuo emplissent encore nos rangs. Endurcis par les campagnes de la frontière occidentale, ils ont une expérience qui manque aux jeunes recrues. Leurs commandants attendent des ordres : repartir en campagne, entrer à l'état-major ou enseigner à l'armée ce qu'ils ont appris.",
+   TheVeteransOfLiangDesc:
+      "Les vétérans qui marchaient sous Dong Zhuo emplissent encore nos rangs. Endurcis par les campagnes de la frontière occidentale, ils ont une expérience qui manque aux jeunes recrues. Leurs commandants attendent des ordres : repartir en campagne, entrer à l'état-major ou enseigner à l'armée ce qu'ils ont appris.",
    MusterTheVeterans: "Rassembler les vétérans",
    EstablishAnOfficerCorps: "Créer un corps d'officiers",
    LetTheVeteransTrainTheArmy: "Laisser les vétérans entraîner l'armée",
    JiaXusCounsel: "Le conseil de Jia Xu",
-   JiaXusCounselDesc: "Jia Xu met le conseil en garde : des soldats peuvent prendre des commanderies, mais pas les gouverner seuls. Nos clercs croulent déjà sous les nominations et les requêtes. Il propose soit d'étendre l'administration civile, soit d'affecter du personnel expérimenté à nos envoyés et à nos commandants.",
+   JiaXusCounselDesc:
+      "Jia Xu met le conseil en garde : des soldats peuvent prendre des commanderies, mais pas les gouverner seuls. Nos clercs croulent déjà sous les nominations et les requêtes. Il propose soit d'étendre l'administration civile, soit d'affecter du personnel expérimenté à nos envoyés et à nos commandants.",
    ExtendTheCivilAdministration: "Étendre l'administration civile",
    SupportEnvoysAndCommanders: "Soutenir les envoyés et les commandants",
    RivalriesWithinTheLiangArmy: "Rivalités dans l'armée de Liang",
@@ -6214,7 +6272,8 @@ export const FR = {
    GiveLocalCustomsAPlaceInOurRealm: "Donner aux coutumes locales une place dans notre royaume",
    LetOurCommandersUpholdOurMandate: "Laisser nos commandants défendre notre mandat",
    TheStrengthBehindTheLegend: "La force derrière la légende",
-   TheStrengthBehindTheLegendDesc: "Vétérans et jeunes officiers ambitieux se rassemblent au camp de Lu Bu, attirés par le nom du guerrier le plus redouté du royaume. Certains veulent une place dans la prochaine campagne ; d'autres espèrent apprendre ses méthodes ou gagner un poste à l'état-major. La réputation les a menés ici. À nous d'en faire une force.",
+   TheStrengthBehindTheLegendDesc:
+      "Vétérans et jeunes officiers ambitieux se rassemblent au camp de Lu Bu, attirés par le nom du guerrier le plus redouté du royaume. Certains veulent une place dans la prochaine campagne ; d'autres espèrent apprendre ses méthodes ou gagner un poste à l'état-major. La réputation les a menés ici. À nous d'en faire une force.",
    TrainTheArmyInLuBusMethods: "Entraîner l'armée aux méthodes de Lu Bu",
    ChenGongsCounsel: "Le conseil de Chen Gong",
    ChenGongsCounselDesc:
@@ -6227,7 +6286,8 @@ export const FR = {
    TrainFieldTroopsAndGarrisons: "Entraîner les troupes de campagne et les garnisons",
    RecruitExperiencedOfficers: "Recruter des officiers expérimentés",
    TheContestForYan: "La lutte pour Yan",
-   TheContestForYanDesc: "La paix avec Cao Cao n'a pas décidé qui commandera les Plaines centrales. Nos officiers poussent à revendiquer ses terres, tandis que les fonctionnaires du fisc comptent le prix d'une autre campagne. L'argent envoyé aux camps ne peut aussi rétablir les champs et les ateliers qui les nourrissent.",
+   TheContestForYanDesc:
+      "La paix avec Cao Cao n'a pas décidé qui commandera les Plaines centrales. Nos officiers poussent à revendiquer ses terres, tandis que les fonctionnaires du fisc comptent le prix d'une autre campagne. L'argent envoyé aux camps ne peut aussi rétablir les champs et les ateliers qui les nourrissent.",
    PressOurClaimAndPrepareForWar: "Faire valoir notre revendication et préparer la guerre",
    RestoreTheFieldsAndTreasury: "Rétablir les champs et le trésor",
    ChenDengAndTheSettlementOfXu: "Chen Deng et l'organisation de Xu",
@@ -6255,7 +6315,8 @@ export const FR = {
    FundStrongerDefensesAndSupplyDepots: "Financer de meilleures défenses et des dépôts",
    GatherTheArmyForADecisiveBlow: "Rassembler l'armée pour un coup décisif",
    MoreThanAWarrior: "Plus qu'un guerrier",
-   MoreThanAWarriorDesc: "Le cœur des terres de Cao Cao répond désormais à Lu Bu. Ceux qui ne voyaient en lui qu'un guerrier sans assise durable doivent compter avec ses sceaux sur les registres des Plaines centrales. Fonctionnaires, familles locales et commandants régionaux attendent les nominations qui changeront la victoire en gouvernement.",
+   MoreThanAWarriorDesc:
+      "Le cœur des terres de Cao Cao répond désormais à Lu Bu. Ceux qui ne voyaient en lui qu'un guerrier sans assise durable doivent compter avec ses sceaux sur les registres des Plaines centrales. Fonctionnaires, familles locales et commandants régionaux attendent les nominations qui changeront la victoire en gouvernement.",
    RetainExperiencedCivilOfficials: "Garder les fonctionnaires civils expérimentés",
    WinTheSupportOfLocalFamilies: "Gagner le soutien des familles locales",
    EstablishRegionalMilitaryCommands: "Établir des commandements militaires régionaux",
@@ -6266,7 +6327,8 @@ export const FR = {
    GatherScholarsBeneathOurBanner: "Réunir les lettrés sous notre bannière",
    HonorOurServiceToTheHan: "Honorer notre service envers les Han",
    PacifyTheBlackMountains: "Pacifier les monts Noirs",
-   PacifyTheBlackMountainsDesc: "Les places fortes des monts Noirs reçoivent désormais nos ordres. Leurs communautés connaissent les cols mieux que tout fonctionnaire envoyé des plaines, et leur coopération comptera longtemps après le départ de nos armées. Dans ces collines, le sceau des Yuan doit devenir plus qu'un signe de conquête.",
+   PacifyTheBlackMountainsDesc:
+      "Les places fortes des monts Noirs reçoivent désormais nos ordres. Leurs communautés connaissent les cols mieux que tout fonctionnaire envoyé des plaines, et leur coopération comptera longtemps après le départ de nos armées. Dans ces collines, le sceau des Yuan doit devenir plus qu'un signe de conquête.",
    EstablishYuanAuthorityInTheHills: "Établir l'autorité des Yuan dans les collines",
    ReconcileTheMountainCommunities: "Réconcilier les communautés des montagnes",
    OrganizeTheDefenseOfThePasses: "Organiser la défense des cols",
@@ -6287,10 +6349,12 @@ export const FR = {
    ReconcileYuanShusFormerSubjects: "Réconcilier les anciens sujets de Yuan Shu",
    RegisterTheEstatesForTaxation: "Enregistrer les domaines pour l'impôt",
    ZhangHeJoinsOurService: "Zhang He entre à notre service",
-   ZhangHeJoinsOurServiceDesc: "La lutte pour le nord exige des commandants capables de faire plus que mener une charge. Zhang He, dit Junyi, a montré un œil sûr sur le champ de bataille et une main ferme dans le commandement. Nous pouvons l'accueillir à notre service et profiter de ses talents dans les campagnes à venir.",
+   ZhangHeJoinsOurServiceDesc:
+      "La lutte pour le nord exige des commandants capables de faire plus que mener une charge. Zhang He, dit Junyi, a montré un œil sûr sur le champ de bataille et une main ferme dans le commandement. Nous pouvons l'accueillir à notre service et profiter de ses talents dans les campagnes à venir.",
    WelcomeZhangHeIntoOurService: "Accueillir Zhang He à notre service",
    SettlingTheNorthernRivalry: "Régler la rivalité du nord",
-   SettlingTheNorthernRivalryDesc: "Les anciennes commanderies de Gongsun Zan reconnaissent désormais le sceau des Yuan. Les fonctionnaires du fisc apportent leurs registres, les notables locaux offrent leur aide pour rétablir la production et les foyers militaires attendent de nouveaux commandants. La rivalité du nord nous laisse des terres à gouverner autant que des victoires à célébrer.",
+   SettlingTheNorthernRivalryDesc:
+      "Les anciennes commanderies de Gongsun Zan reconnaissent désormais le sceau des Yuan. Les fonctionnaires du fisc apportent leurs registres, les notables locaux offrent leur aide pour rétablir la production et les foyers militaires attendent de nouveaux commandants. La rivalité du nord nous laisse des terres à gouverner autant que des victoires à célébrer.",
    ReorganizeTheNorthernTaxOffices: "Réorganiser les bureaux fiscaux du nord",
    EnlistLocalSupportForProduction: "Obtenir le soutien local pour la production",
    MusterTheNorthernMilitaryHouseholds: "Rassembler les foyers militaires du nord",
@@ -6299,12 +6363,14 @@ export const FR = {
       "Cao Cao reste hors de notre autorité. Au conseil, les officiers soutiennent qu'il faut tourner contre lui la force de Hebei, tandis que les fonctionnaires prônent la patience jusqu'à ce que les champs et le trésor puissent supporter une autre campagne. Faire valoir notre revendication donnerait un but à l'armée, mais détournerait des revenus du travail chez nous.",
    ReplenishOurFieldsAndTreasury: "Regarnir nos champs et notre trésor",
    AProclamationAgainstCaoCao: "Une proclamation contre Cao Cao",
-   AProclamationAgainstCaoCaoDesc: "Des ébauches de proclamation contre Cao Cao circulent entre les rédacteurs du conseil. Certaines parlent aux foyers qui craignent la guerre, d'autres aux soldats qui attendent la bataille, d'autres encore à des hommes dont la loyauté envers Cao Cao pourrait vaciller. Les mots que nous choisirons décideront où notre appel sera entendu.",
+   AProclamationAgainstCaoCaoDesc:
+      "Des ébauches de proclamation contre Cao Cao circulent entre les rédacteurs du conseil. Certaines parlent aux foyers qui craignent la guerre, d'autres aux soldats qui attendent la bataille, d'autres encore à des hommes dont la loyauté envers Cao Cao pourrait vaciller. Les mots que nous choisirons décideront où notre appel sera entendu.",
    ReassureOurPeopleOfOurCause: "Rassurer notre peuple sur notre cause",
    RallyOurSoldiersAgainstCaoCao: "Rallier nos soldats contre Cao Cao",
    UndermineLoyaltyInCaoCaosRanks: "Saper la loyauté dans les rangs de Cao Cao",
    ProvisioningTheGreaterArmy: "Ravitailler la plus grande armée",
-   ProvisioningTheGreaterArmyDesc: "Notre armée est plus forte que celle de Cao Cao, mais chaque soldat de plus doit être nourri. Le conseil apprend que les convois sont mal gardés et les dépôts encombrés. Les officiers demandent de l'argent pour les vivres et les escortes ; le trésorier demande combien nous sommes prêts à payer pour garder notre avantage.",
+   ProvisioningTheGreaterArmyDesc:
+      "Notre armée est plus forte que celle de Cao Cao, mais chaque soldat de plus doit être nourri. Le conseil apprend que les convois sont mal gardés et les dépôts encombrés. Les officiers demandent de l'argent pour les vivres et les escortes ; le trésorier demande combien nous sommes prêts à payer pour garder notre avantage.",
    FullyProvisionAndGuardTheConvoys: "Ravitailler et garder pleinement les convois",
    ReinforceTheDepotsAndSupplyConvoys: "Renforcer les dépôts et les convois",
    SendAModestSupplementOfSupplies: "Envoyer un modeste complément de vivres",
@@ -6318,11 +6384,13 @@ export const FR = {
    CultivateTiesWithLocalFamilies: "Cultiver des liens avec les familles locales",
    AffirmOurDevotionToTheHanCourt: "Affirmer notre dévouement à la cour des Han",
    CompanionsThroughAdversity: "Compagnons dans l'adversité",
-   CompanionsThroughAdversityDesc: "Guan Yu et Zhang Fei sont restés aux côtés de Liu Bei pendant des années d'épreuves. Après nos victoires, de jeunes officiers recherchent leur enseignement, et les commandants de garnison demandent des hommes formés à leurs méthodes. L'expérience de nos plus vieux compagnons peut maintenant former plus que leurs propres troupes.",
+   CompanionsThroughAdversityDesc:
+      "Guan Yu et Zhang Fei sont restés aux côtés de Liu Bei pendant des années d'épreuves. Après nos victoires, de jeunes officiers recherchent leur enseignement, et les commandants de garnison demandent des hommes formés à leurs méthodes. L'expérience de nos plus vieux compagnons peut maintenant former plus que leurs propres troupes.",
    PrepareOurArmiesForNewCampaigns: "Préparer nos armées à de nouvelles campagnes",
    StrengthenDisciplineInOurGarrisons: "Renforcer la discipline dans nos garnisons",
    TheResponsibilityOfXu: "La responsabilité de Xu",
-   TheResponsibilityOfXuDesc: "Les commanderies autrefois gouvernées par Tao Qian répondent maintenant à nous. Les fonctionnaires apportent des registres fiscaux à réviser, les familles locales veulent être sûres d'un traitement juste et les foyers militaires attendent des ordres. Nos premières nominations montreront au peuple de Xu ce qu'il peut attendre du gouvernement de Liu Bei.",
+   TheResponsibilityOfXuDesc:
+      "Les commanderies autrefois gouvernées par Tao Qian répondent maintenant à nous. Les fonctionnaires apportent des registres fiscaux à réviser, les familles locales veulent être sûres d'un traitement juste et les foyers militaires attendent des ordres. Nos premières nominations montreront au peuple de Xu ce qu'il peut attendre du gouvernement de Liu Bei.",
    ReviseTheTaxRegistersOfXu: "Réviser les registres fiscaux de Xu",
    ReconcileThePeopleOfXuToOurRule: "Rallier le peuple de Xu à notre autorité",
    MusterTheMilitaryHouseholdsOfXu: "Rassembler les foyers militaires de Xu",
@@ -6332,7 +6400,8 @@ export const FR = {
    PressOurClaimToLuBusLands: "Faire valoir notre revendication sur les terres de Lu Bu",
    SendEnvoysToPreservePeaceWithLuBu: "Envoyer des émissaires pour préserver la paix avec Lu Bu",
    GuanPingEntersOurService: "Guan Ping entre à notre service",
-   GuanPingEntersOurServiceDesc: "Guan Ping propose de poursuivre le service de sa maison auprès de Liu Bei. Il porte un nom déjà honoré dans nos camps, mais doit gagner la confiance qui l'accompagne. Nos victoires récentes ont ouvert des postes à de nouveaux officiers, et une invitation le ferait venir sous notre bannière.",
+   GuanPingEntersOurServiceDesc:
+      "Guan Ping propose de poursuivre le service de sa maison auprès de Liu Bei. Il porte un nom déjà honoré dans nos camps, mais doit gagner la confiance qui l'accompagne. Nos victoires récentes ont ouvert des postes à de nouveaux officiers, et une invitation le ferait venir sous notre bannière.",
    WelcomeGuanPingIntoOurService: "Accueillir Guan Ping à notre service",
    AnOldComradeFromTheNorth: "Un vieux compagnon du nord",
    AnOldComradeFromTheNorthDesc:
@@ -6373,15 +6442,18 @@ export const FR = {
       "Les registres de Chengdu et les anciennes commanderies de Liu Zhang sont à nous d'administrer. Les familles établies du bassin observent les partisans venus avec nos armées, chacun attendant une place dans l'ordre nouveau. Un accord durable doit faire place aux services rendus en campagne comme à l'influence enracinée dans le pays.",
    WinTheSupportOfTheWesternFamilies: "Gagner le soutien des familles de l'ouest",
    NewAppointmentsAtChengdu: "Nouvelles nominations à Chengdu",
-   NewAppointmentsAtChengduDesc: "Les disputes sur les nominations et les comptes emplissent les bureaux de Chengdu. Le jugement mesuré de Jiang Wan et le tact de Fei Yi les désignent pour un travail qui demande autant de patience que d'autorité. Tous deux pourraient donner à l'administration de l'ouest une main plus sûre.",
+   NewAppointmentsAtChengduDesc:
+      "Les disputes sur les nominations et les comptes emplissent les bureaux de Chengdu. Le jugement mesuré de Jiang Wan et le tact de Fei Yi les désignent pour un travail qui demande autant de patience que d'autorité. Tous deux pourraient donner à l'administration de l'ouest une main plus sûre.",
    AppointJiangWanAndFeiYiToOffice: "Nommer Jiang Wan et Fei Yi à une charge",
    TheNorthernGateway: "La porte du nord",
-   TheNorthernGatewayDesc: "Les cols de Hanzhong gardent maintenant le cœur de nos terres occidentales. Au-delà s'étendent les routes du nord, qui invitent à une autre campagne, tandis que les défenses des montagnes abritent le bassin derrière nous. Les officiers étudient les itinéraires et comptent les foyers qui pourraient fournir la prochaine levée.",
+   TheNorthernGatewayDesc:
+      "Les cols de Hanzhong gardent maintenant le cœur de nos terres occidentales. Au-delà s'étendent les routes du nord, qui invitent à une autre campagne, tandis que les défenses des montagnes abritent le bassin derrière nous. Les officiers étudient les itinéraires et comptent les foyers qui pourraient fournir la prochaine levée.",
    PrepareHanzhongForANorthernCampaign: "Préparer Hanzhong à une campagne au nord",
    FortifyThePassesIntoOurHeartland: "Fortifier les cols menant au cœur de nos terres",
    OrganizeHanzhongsMilitaryHouseholds: "Organiser les foyers militaires de Hanzhong",
    TheNextGenerationOfCommanders: "La nouvelle génération de commandants",
-   TheNextGenerationOfCommandersDesc: "Guan Xing et Zhang Bao offrent leurs épées à Liu Bei. Le nom de leurs pères impose le respect dans chaque camp, mais l'héritage seul ne gagnera pas la confiance des soldats. Notre domaine grandissant a de la place pour de nouveaux commandants, et les deux jeunes hommes demandent à faire leurs preuves.",
+   TheNextGenerationOfCommandersDesc:
+      "Guan Xing et Zhang Bao offrent leurs épées à Liu Bei. Le nom de leurs pères impose le respect dans chaque camp, mais l'héritage seul ne gagnera pas la confiance des soldats. Notre domaine grandissant a de la place pour de nouveaux commandants, et les deux jeunes hommes demandent à faire leurs preuves.",
    CommissionGuanXingAndZhangBao: "Nommer Guan Xing et Zhang Bao officiers",
    APrincipledVoiceAtCourt: "Une voix intègre à la cour",
    APrincipledVoiceAtCourtDesc: "À Chengdu, tous les requérants n'apportent pas des avis agréables. Dong Yun est connu pour parler franchement et remplir ses devoirs avec soin, même quand se taire serait plus facile. Lui donner une place à la cour apporterait une voix indépendante à nos délibérations.",
@@ -6549,7 +6621,8 @@ export const FR = {
    HaveTheLingsOrganizeTheDistrictLevies: "Charger les Ling d'organiser les levées du district",
    AskTheLingsToRallyTheLocalFamilies: "Demander aux Ling de rallier les familles locales",
    APretendersSeal: "Le sceau d'un prétendant",
-   APretendersSealDesc: "Avec entre les mains le Sceau impérial que nous lui avions laissé en gage, Yuan Shu s'est proclamé empereur à Shouchun. Ses envoyés nous rappellent les faveurs qu'il fit autrefois à notre maison, mais reconnaître son trône ferait de nous des rebelles aux yeux de tous les fidèles des Han. Nos scribes attendent notre réponse.",
+   APretendersSealDesc:
+      "Avec entre les mains le Sceau impérial que nous lui avions laissé en gage, Yuan Shu s'est proclamé empereur à Shouchun. Ses envoyés nous rappellent les faveurs qu'il fit autrefois à notre maison, mais reconnaître son trône ferait de nous des rebelles aux yeux de tous les fidèles des Han. Nos scribes attendent notre réponse.",
    WriteToYuanShuAndBreakWithHim: "Écrire à Yuan Shu et rompre avec lui",
    AnswerHimWithCourtesyAndKeepOurTies: "Lui répondre avec courtoisie et garder nos liens",
    GeneralWhoSmitesRebels: "Général qui châtie les rebelles",
@@ -6623,7 +6696,8 @@ export const FR = {
    ProvinceSunQuan: "Sun Quan",
    $1Succeeds$2AsLeader: "$1 succède à $2 comme gouverneur",
    CleverAsAChild: "L'esprit d'un enfant",
-   CleverAsAChildDesc: "À dix ans, Kong Rong entra grâce à ses bons mots chez le grand fonctionnaire Li Ying, et Beihai apprécie toujours les esprits vifs. Nos sièges sont toujours pleins d'invités et nos coupes jamais vides, et les lettrés de toutes les cours sont ici les bienvenus. Une telle hospitalité gagne des amis, mais il faut la payer.",
+   CleverAsAChildDesc:
+      "À dix ans, Kong Rong entra grâce à ses bons mots chez le grand fonctionnaire Li Ying, et Beihai apprécie toujours les esprits vifs. Nos sièges sont toujours pleins d'invités et nos coupes jamais vides, et les lettrés de toutes les cours sont ici les bienvenus. Une telle hospitalité gagne des amis, mais il faut la payer.",
    FillOurOfficesWithScholars: "Emplir nos bureaux de lettrés",
    KeepOurHallOpenToEveryCourt: "Garder notre salle ouverte à toutes les cours",
    AffirmOurLoyaltyToTheHanCourt: "Affirmer notre loyauté envers la cour des Han",
@@ -6637,7 +6711,8 @@ export const FR = {
    PressOurClaimAgainstYuanShu: "Faire valoir notre revendication contre Yuan Shu",
    WinOverThePeopleOfXu: "Gagner le peuple de Xu",
    TheSettlementOfXu: "L'organisation de Xu",
-   TheSettlementOfXuDesc: "Tout Xu répond désormais à nous. Les maisons marchandes de Donghai envoient de somptueux cadeaux pour gagner notre faveur, tandis que les colonies agricoles de Xiapi sont à moitié abandonnées, leurs digues et leurs canaux en ruine. Nos premières mesures montreront au peuple de Xu ce que signifie notre autorité.",
+   TheSettlementOfXuDesc:
+      "Tout Xu répond désormais à nous. Les maisons marchandes de Donghai envoient de somptueux cadeaux pour gagner notre faveur, tandis que les colonies agricoles de Xiapi sont à moitié abandonnées, leurs digues et leurs canaux en ruine. Nos premières mesures montreront au peuple de Xu ce que signifie notre autorité.",
    AcceptTheGiftsOfTheMerchantHouses: "Accepter les cadeaux des maisons marchandes",
    RestoreTheFarmColoniesOfXiapi: "Rétablir les colonies agricoles de Xiapi",
    BeneathMountTai: "Au pied du mont Tai",
@@ -6700,7 +6775,8 @@ export const FR = {
    ThePassingOfLiuBiaoDesc: "Les portes de la chambre de Liu Biao sont closes depuis l'aube. Enfin, un serviteur sort en portant son sceau, et la maison prend le deuil. Des hommes venus à Jingzhou en réfugiés ont perdu le gouverneur qui les avait accueillis.",
    MournLiuBiao: "Pleurer Liu Biao",
    CarryTheHanBannerNorth: "Porter la bannière des Han au nord",
-   CarryTheHanBannerNorthDesc: "Des fonctionnaires des terres de Cao Cao et de Li Jue ont apporté leurs sceaux à notre cour. Certains demandent à faire revivre les anciennes charges des Han, dont les titres pèsent encore parmi les familles du nord. D'autres offrent leurs services à notre propre administration provinciale.",
+   CarryTheHanBannerNorthDesc:
+      "Des fonctionnaires des terres de Cao Cao et de Li Jue ont apporté leurs sceaux à notre cour. Certains demandent à faire revivre les anciennes charges des Han, dont les titres pèsent encore parmi les familles du nord. D'autres offrent leurs services à notre propre administration provinciale.",
    EstablishANorthernSeatOfGovernment: "Établir un siège de gouvernement au nord",
    AppointTheNorthernOfficersToCourt: "Nommer à la cour les officiers du nord",
    TheSealInPawn: "Le sceau en gage",
@@ -6750,15 +6826,18 @@ export const FR = {
    PeacefulCommerceDesc$1$2: "$1 de profit commercial pour chaque point de stabilité positive en temps de paix (jusqu'à $2)",
    GrainLogistics: "Logistique des céréales",
    TwoThousandMenForXu: "Deux mille hommes pour Xu",
-   TwoThousandMenForXuDesc: "Liu Bei nous demande deux mille cavaliers et fantassins pour secourir Xu, et désigne Zhao Yun pour les mener. Nos hommes connaissent bien son étendard. Nous pouvons rassembler les deux forces, ou échanger des officiers pour que les soldats des deux camps apprennent les signaux les uns des autres.",
+   TwoThousandMenForXuDesc:
+      "Liu Bei nous demande deux mille cavaliers et fantassins pour secourir Xu, et désigne Zhao Yun pour les mener. Nos hommes connaissent bien son étendard. Nous pouvons rassembler les deux forces, ou échanger des officiers pour que les soldats des deux camps apprennent les signaux les uns des autres.",
    MusterOurTroopsWithLiuBeis: "Rassembler nos troupes avec celles de Liu Bei",
    ExchangeOurOfficersWithLiuBei: "Échanger des officiers avec Liu Bei",
    AShareOfJiProvince: "Une part de la province de Ji",
-   AShareOfJiProvinceDesc: "Yuan Shao nous a poussés à marcher sur Ji, puis a pris la province à Han Fu pour lui-même. Cinq de ses districts nous envoient maintenant leurs registres. Nos capitaines ont commencé à compter les hommes aptes au service, tandis que les magistrats demandent des arpenteurs pour remettre en culture les champs négligés.",
+   AShareOfJiProvinceDesc:
+      "Yuan Shao nous a poussés à marcher sur Ji, puis a pris la province à Han Fu pour lui-même. Cinq de ses districts nous envoient maintenant leurs registres. Nos capitaines ont commencé à compter les hommes aptes au service, tandis que les magistrats demandent des arpenteurs pour remettre en culture les champs négligés.",
    RaiseOurLeviesInJi: "Lever des troupes à Ji",
    SurveyTheEstatesInOurDistricts: "Recenser les domaines de nos districts",
    TianKaisClaimToQingzhou: "La prétention de Tian Kai sur Qingzhou",
-   TianKaisClaimToQingzhouDesc: "Quand nous avons nommé Tian Kai inspecteur de Qingzhou, une grande partie de sa province répondait encore à d'autres. Cinq districts autrefois tenus par Kong Rong reçoivent maintenant nos officiers. Nous avons les registres pour doter en personnel les bureaux de l'inspecteur ou tirer des levées régulières pour notre commandement du sud.",
+   TianKaisClaimToQingzhouDesc:
+      "Quand nous avons nommé Tian Kai inspecteur de Qingzhou, une grande partie de sa province répondait encore à d'autres. Cinq districts autrefois tenus par Kong Rong reçoivent maintenant nos officiers. Nous avons les registres pour doter en personnel les bureaux de l'inspecteur ou tirer des levées régulières pour notre commandement du sud.",
    StaffOurInspectorsOffices: "Doter en personnel les bureaux de notre inspecteur",
    RaiseLeviesForOurSouthernCommand: "Lever des troupes pour notre commandement du sud",
    TheBlackMountainCommanderies: "Les commanderies des monts Noirs",
@@ -6772,7 +6851,8 @@ export const FR = {
    PutOurVeteransInDistrictOffice: "Confier des charges de district à nos vétérans",
    SeekCourtHonorsForOurCommanders: "Demander à la cour des honneurs pour nos commandants",
    TheGranariesOfYijing: "Les greniers de Yijing",
-   TheGranariesOfYijingDesc: "Yuan Shao étant en campagne, nos charrettes de grain restent derrière les portes de Yijing. Les hommes des villages alentour proposent de s'enrôler si nous nourrissons leurs familles. Les magistrats veulent du grain de semence pour que les champs paient de nouveau l'impôt. Pour escorter l'un ou l'autre convoi, il faut retirer des hommes des murs.",
+   TheGranariesOfYijingDesc:
+      "Yuan Shao étant en campagne, nos charrettes de grain restent derrière les portes de Yijing. Les hommes des villages alentour proposent de s'enrôler si nous nourrissons leurs familles. Les magistrats veulent du grain de semence pour que les champs paient de nouveau l'impôt. Pour escorter l'un ou l'autre convoi, il faut retirer des hommes des murs.",
    FeedTheHouseholdsOfOurRecruits: "Nourrir les foyers de nos recrues",
    SupplySeedGrainToOurTaxpayers: "Fournir du grain de semence à nos contribuables",
    AFireOutsideTheWalls: "Un feu hors des murs",
@@ -6780,7 +6860,8 @@ export const FR = {
    LeadOurRidersOutAtTheSignal: "Mener nos cavaliers dehors au signal",
    HoldOurRidersForASecondMessenger: "Retenir nos cavaliers jusqu'à un second messager",
    HorseMarketsOfLiaoxi: "Les marchés aux chevaux de Liaoxi",
-   HorseMarketsOfLiaoxiDesc: "Les marchands de chevaux mènent maintenant leurs troupeaux à travers nos districts de l'est vers les foires de Liaoxi. Nous pouvons prendre le péage en pièces à la porte. Les éleveurs nous offrent des cavaliers pour la levée, en échange d'étals où leurs foyers pourront commercer chaque saison.",
+   HorseMarketsOfLiaoxiDesc:
+      "Les marchands de chevaux mènent maintenant leurs troupeaux à travers nos districts de l'est vers les foires de Liaoxi. Nous pouvons prendre le péage en pièces à la porte. Les éleveurs nous offrent des cavaliers pour la levée, en échange d'étals où leurs foyers pourront commercer chaque saison.",
    CollectTollsAtOurHorseFairs: "Percevoir des péages à nos foires aux chevaux",
    AdmitTheBreedersToOurMarkets: "Admettre les éleveurs sur nos marchés",
    PortsOfTheNorthernCoast: "Les ports de la côte nord",
@@ -6794,11 +6875,13 @@ export const FR = {
    SeekInvestitureForOurRuleInJi: "Demander l'investiture pour notre autorité à Ji",
    StaffOurCivilAndMilitaryOffices: "Doter en personnel nos bureaux civils et militaires",
    TwoVictoriesAndAnEmptyGranary: "Deux victoires et un grenier vide",
-   TwoVictoriesAndAnEmptyGranaryDesc: "Nos cavaliers reviennent de Chang'an : Ma Chao a tué Wang Fang et pris Li Meng vivant. Puis la dernière charrette de grain s'est trouvée vide, et nous avons dû rappeler l'armée. Les cavaliers demandent à servir de nouveau sous Ma Chao. Nos intendants militaires ont apporté des plans pour une meilleure récolte.",
+   TwoVictoriesAndAnEmptyGranaryDesc:
+      "Nos cavaliers reviennent de Chang'an : Ma Chao a tué Wang Fang et pris Li Meng vivant. Puis la dernière charrette de grain s'est trouvée vide, et nous avons dû rappeler l'armée. Les cavaliers demandent à servir de nouveau sous Ma Chao. Nos intendants militaires ont apporté des plans pour une meilleure récolte.",
    GiveMaChaoOurVanguard: "Donner notre avant-garde à Ma Chao",
    FundOurQuartermastersGranaries: "Financer les greniers de nos intendants",
    TheHorseFairsOfLiang: "Les foires aux chevaux de Liang",
-   TheHorseFairsOfLiangDesc: "Des éleveurs des anciens districts de Han Sui ont amené leurs plus belles bêtes à notre foire. Nos capitaines pourraient passer la journée à choisir des montures et à former leurs hommes. À la porte, des marchands de tout Liang offrent de l'argent pour le droit de commercer sous notre sceau.",
+   TheHorseFairsOfLiangDesc:
+      "Des éleveurs des anciens districts de Han Sui ont amené leurs plus belles bêtes à notre foire. Nos capitaines pourraient passer la journée à choisir des montures et à former leurs hommes. À la porte, des marchands de tout Liang offrent de l'argent pour le droit de commercer sous notre sceau.",
    LetOurCaptainsPickTheMounts: "Laisser nos capitaines choisir les montures",
    LicenseTheDealersAtOurFair: "Accorder des licences aux marchands de notre foire",
    ANameOnTheGirdleEdict: "Un nom sur l'édit de la ceinture",
@@ -6815,11 +6898,13 @@ export const FR = {
    PayToProvisionOurFieldArmy: "Payer le ravitaillement de notre armée de campagne",
    EndowDepotsForOurCampaigns: "Financer des dépôts pour nos campagnes",
    RelayStationsOfHexi: "Les relais de Hexi",
-   RelayStationsOfHexiDesc: "Dans nos cinq nouveaux établissements de Hexi, les gardiens des relais ont creusé des puits et stocké du fourrage. Les caravanes peuvent maintenant franchir les étapes sèches avec des marchandises à vendre. Nos recruteurs veulent aussi des chevaux frais pour amener des hommes des villages isolés.",
+   RelayStationsOfHexiDesc:
+      "Dans nos cinq nouveaux établissements de Hexi, les gardiens des relais ont creusé des puits et stocké du fourrage. Les caravanes peuvent maintenant franchir les étapes sèches avec des marchandises à vendre. Nos recruteurs veulent aussi des chevaux frais pour amener des hommes des villages isolés.",
    OpenOurStationsToCaravans: "Ouvrir nos relais aux caravanes",
    ReserveOurMountsForRecruiters: "Réserver nos montures aux recruteurs",
    TheSouthernHorseRoad: "La route des chevaux du sud",
-   TheSouthernHorseRoadDesc: "Nos chevaux de bât ont franchi les cols jusqu'à Hanzhong. Les convoyeurs savent quelles pistes supportent un chargement de fer et où abriter une file de mules sous les pluies. Nous pouvons leur accorder des licences pour porter les produits de la vallée ou les faire venir au camp pour instruire nos officiers.",
+   TheSouthernHorseRoadDesc:
+      "Nos chevaux de bât ont franchi les cols jusqu'à Hanzhong. Les convoyeurs savent quelles pistes supportent un chargement de fer et où abriter une file de mules sous les pluies. Nous pouvons leur accorder des licences pour porter les produits de la vallée ou les faire venir au camp pour instruire nos officiers.",
    LicenseOurPackhorseTrade: "Accorder des licences pour notre commerce de bât",
    EnlistGuidesForOurOfficers: "Enrôler des guides pour nos officiers",
    TheSummonsToXu: "La convocation à Xu",
@@ -6833,7 +6918,8 @@ export const FR = {
    SeekCourtSanctionForOurEasternSeat: "Demander l'aval de la cour pour notre siège de l'est",
    StaffOurNewCommanderies: "Doter en personnel nos nouvelles commanderies",
    HorsesAndSilkOfShu: "Chevaux et soie de Shu",
-   HorsesAndSilkOfShuDesc: "Nos caravanes de Hanzhong amènent des chevaux de l'ouest à Shu et rapportent de la soie. Le long de la route, les paysans ont planté des mûriers et les éleveurs se sont installés dans les pâturages. Nous pouvons enregistrer les domaines et soutenir leurs métiers à tisser, ou enrôler les cavaliers et leurs montures dans nos armées.",
+   HorsesAndSilkOfShuDesc:
+      "Nos caravanes de Hanzhong amènent des chevaux de l'ouest à Shu et rapportent de la soie. Le long de la route, les paysans ont planté des mûriers et les éleveurs se sont installés dans les pâturages. Nous pouvons enregistrer les domaines et soutenir leurs métiers à tisser, ou enrôler les cavaliers et leurs montures dans nos armées.",
    RegisterTheEstatesUnderOurSeal: "Enregistrer les domaines sous notre sceau",
    EnrollHorsemenForOurArmies: "Enrôler des cavaliers dans nos armées",
    ProvinceMaChao: "Ma Chao",
@@ -6841,7 +6927,8 @@ export const FR = {
    CavalryLogisticsDesc$1$2$3: "$1 d'entretien de l'armée pour chaque $2 d'unités de cavalerie dans l'armée (jusqu'à $3)",
    LivestockCommerce: "Commerce du bétail",
    LiuYansSeal: "Le sceau de Liu Yan",
-   LiuYansSealDesc: "Zhao Wei et les officiers de Yi ont apporté le sceau de Liu Yan à son fils. Devant la salle se tiennent les troupes de Dongzhou, que Liu Yan avait recrutées parmi les familles de réfugiés. Leurs capitaines ont aligné les rangs pour l'inspection. À l'intérieur, les officiers attendent toujours d'être reçus.",
+   LiuYansSealDesc:
+      "Zhao Wei et les officiers de Yi ont apporté le sceau de Liu Yan à son fils. Devant la salle se tiennent les troupes de Dongzhou, que Liu Yan avait recrutées parmi les familles de réfugiés. Leurs capitaines ont aligné les rangs pour l'inspection. À l'intérieur, les officiers attendent toujours d'être reçus.",
    ReceiveTheOfficersOfYi: "Recevoir les officiers de Yi",
    ReviewTheDongzhouTroops: "Passer en revue les troupes de Dongzhou",
    WatchfiresAboveShu: "Des feux de garde au-dessus de Shu",
@@ -6864,7 +6951,8 @@ export const FR = {
    TrainPilotsForTheGrainBoats: "Former des pilotes pour les bateaux de grain",
    TrainPilotsForTheTroopBoats: "Former des pilotes pour les bateaux de troupes",
    AMemorialAtTheGate: "Un mémoire à la porte",
-   AMemorialAtTheGateDesc: "À la porte de Chengdu, notre escorte s'arrête. Wang Lei est suspendu la tête en bas au-dessus de la route et tend un mémoire. Nous comptons accueillir des troupes du camp de Liu Bei pour garder la frontière de Hanzhong. Avant que nous ne repartions, il nous demande de nommer celui qui fera repartir ces troupes.",
+   AMemorialAtTheGateDesc:
+      "À la porte de Chengdu, notre escorte s'arrête. Wang Lei est suspendu la tête en bas au-dessus de la route et tend un mémoire. Nous comptons accueillir des troupes du camp de Liu Bei pour garder la frontière de Hanzhong. Avant que nous ne repartions, il nous demande de nommer celui qui fera repartir ces troupes.",
    RideOnToWelcomeTheDelegation: "Poursuivre la route pour accueillir la délégation",
    DismountAndHearWangLei: "Descendre de cheval et écouter Wang Lei",
    AYearOfGrain: "Une année de grain",
@@ -6884,11 +6972,13 @@ export const FR = {
    SeatTheMagistratesAtTheRiverPort: "Installer les magistrats au port du fleuve",
    SendTheBrocadeToTheCourt: "Envoyer le brocart à la cour",
    AMeasureForTheRoad: "Une mesure pour la route",
-   AMeasureForTheRoadDesc: "Dans les maisons d'hôtes de Hanzhong, un voyageur peut prendre assez de riz et de viande pour la route. Aucun gardien ne lui demande son nom. Nos libateurs rapportent que les coffres les plus proches des cols se vident les premiers ; plus haut dans la vallée, on peut encore marcher un jour sans trouver de repas.",
+   AMeasureForTheRoadDesc:
+      "Dans les maisons d'hôtes de Hanzhong, un voyageur peut prendre assez de riz et de viande pour la route. Aucun gardien ne lui demande son nom. Nos libateurs rapportent que les coffres les plus proches des cols se vident les premiers ; plus haut dans la vallée, on peut encore marcher un jour sans trouver de repas.",
    RefillTheHousesAtThePasses: "Regarnir les maisons des cols",
    SendRiceToTheValleyHouses: "Envoyer du riz aux maisons de la vallée",
    TheRoadsOfTheLibationers: "Les routes des libateurs",
-   TheRoadsOfTheLibationersDesc: "Les libateurs ont remis leurs comptes. Un district a taillé des marches dans un talus abrupt ; un autre a posé de la pierre là où les roues s'enfonçaient jusqu'à l'essieu. Pour la première fois, le marchand de grain et le porteur de nos convocations demandent tous deux à prendre la route haute.",
+   TheRoadsOfTheLibationersDesc:
+      "Les libateurs ont remis leurs comptes. Un district a taillé des marches dans un talus abrupt ; un autre a posé de la pierre là où les roues s'enfonçaient jusqu'à l'essieu. Pour la première fois, le marchand de grain et le porteur de nos convocations demandent tous deux à prendre la route haute.",
    GiveTheGrainCartsPrecedence: "Donner la priorité aux charrettes de grain",
    GiveOurCouriersFreshMounts: "Donner des chevaux frais à nos courriers",
    TheJadeSealOfHanning: "Le sceau de jade de Hanning",
@@ -6915,11 +7005,13 @@ export const FR = {
    PromiseAidAgainstLiuBei: "Promettre de l'aide contre Liu Bei",
    HonorTheEnvoyButReturnThePledge: "Honorer l'envoyé mais rendre la promesse",
    PutSealsOnTheStorehouses: "Mettre les entrepôts sous scellés",
-   PutSealsOnTheStorehousesDesc: "Les dernières charrettes de grain arrivent sous escorte. Leur capitaine demande la permission de brûler les réserves si l'ennemi approche. Les charretiers connaissent les villages qui ont rempli ces sacs. Si nous ne voulons pas garder le grain sous le sceau public, ils demandent à le rapporter.",
+   PutSealsOnTheStorehousesDesc:
+      "Les dernières charrettes de grain arrivent sous escorte. Leur capitaine demande la permission de brûler les réserves si l'ennemi approche. Les charretiers connaissent les villages qui ont rempli ces sacs. Si nous ne voulons pas garder le grain sous le sceau public, ils demandent à le rapporter.",
    SetThePublicSealsOnTheDoors: "Apposer les sceaux publics sur les portes",
    SendTheCartsBackToTheVillages: "Renvoyer les charrettes aux villages",
    TheMastersEmptySeat: "La place vide du Maître",
-   TheMastersEmptySeatDesc: "Les libateurs sont venus pleurer Zhang Lu. Un vieil homme de la vallée la plus lointaine prend sa place habituelle près de la porte, où le Maître l'appelait toujours le premier pour qu'il rentre avant la nuit. Ce soir, il reste. De l'autre côté de la route, la maison d'hôtes a fait de la place à tous.",
+   TheMastersEmptySeatDesc:
+      "Les libateurs sont venus pleurer Zhang Lu. Un vieil homme de la vallée la plus lointaine prend sa place habituelle près de la porte, où le Maître l'appelait toujours le premier pour qu'il rentre avant la nuit. Ce soir, il reste. De l'autre côté de la route, la maison d'hôtes a fait de la place à tous.",
    ReceiveTheLibationersInMourning: "Recevoir les libateurs en deuil",
    TheGranariesOfThreeValleys: "Les greniers des trois vallées",
    TheGranariesOfThreeValleysDesc:
@@ -6960,7 +7052,8 @@ export const FR = {
    GrantPastureChartersToTheQiang: "Accorder des chartes de pâturage aux Qiang",
    PutOurFrontierCaptainsInOffice: "Donner des charges à nos capitaines de la frontière",
    TheSaltPansOfHedong: "Les salines de Hedong",
-   TheSaltPansOfHedongDesc: "Nos bannières ont franchi le fleuve Jaune et cinq districts de Hedong sont à nous. Aux marais salants, les charrettes s'alignent déjà sur les digues en attendant les bons d'impôt. Le long des méandres, les passeurs qui ont fait traverser notre avant-garde proposent de former nos officiers et de guider les prochaines traversées.",
+   TheSaltPansOfHedongDesc:
+      "Nos bannières ont franchi le fleuve Jaune et cinq districts de Hedong sont à nous. Aux marais salants, les charrettes s'alignent déjà sur les digues en attendant les bons d'impôt. Le long des méandres, les passeurs qui ont fait traverser notre avant-garde proposent de former nos officiers et de guider les prochaines traversées.",
    TaxTheSaltPansOfHedong: "Imposer les salines de Hedong",
    EnlistRiverBoatmenForOurArmies: "Enrôler des bateliers dans nos armées",
    RumorsOfAWesternMarch: "Rumeurs d'une marche vers l'ouest",
@@ -7058,7 +7151,8 @@ export const FR = {
    ProvideHallsForTheScholars: "Fournir des salles aux lettrés",
    SettleTheHouseholdsOnIdleLand: "Installer les foyers sur des terres inoccupées",
    TheWesternApproach: "L'accès occidental",
-   TheWesternApproachDesc: "Nos courriers traversent maintenant cinq anciens districts de Gongsun Zan sans s'arrêter à la tour de guet d'un autre seigneur. Les capitaines de la route de l'ouest demandent des dépôts de grain pour ravitailler les camps avancés, tandis que les clercs locaux apportent des listes de fermes abandonnées dont les propriétaires ont fui les combats.",
+   TheWesternApproachDesc:
+      "Nos courriers traversent maintenant cinq anciens districts de Gongsun Zan sans s'arrêter à la tour de guet d'un autre seigneur. Les capitaines de la route de l'ouest demandent des dépôts de grain pour ravitailler les camps avancés, tandis que les clercs locaux apportent des listes de fermes abandonnées dont les propriétaires ont fui les combats.",
    ProvisionTheWesternGarrisons: "Ravitailler les garnisons de l'ouest",
    RestoreTheAbandonedFarms: "Rétablir les fermes abandonnées",
    ASealForYongning: "Un sceau pour Yongning",
@@ -7591,4 +7685,6 @@ export const FR = {
    DefensiveLogistics: "Logistique défensive",
    DefensiveLogisticsDesc$1: "$1 d'entretien de l'armée pendant une guerre menée comme défenseur principal (plusieurs guerres ne se cumulent pas)",
    TKGovernor: "Gouverneur",
+   AdoptASon: "Adopt a Son",
+   OurLeaderIsMarried: "Our leader is married",
 };

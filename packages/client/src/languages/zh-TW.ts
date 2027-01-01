@@ -7345,4 +7345,6 @@ export const ZH_TW = {
    DefensiveLogistics: "Defensive Logistics",
    DefensiveLogisticsDesc$1: "$1 Army Maintenance while fighting a war as lead defender (multiple wars do not stack)",
    TKGovernor: "總督",
+   AdoptASon: "Adopt a Son",
+   OurLeaderIsMarried: "Our leader is married",
 };

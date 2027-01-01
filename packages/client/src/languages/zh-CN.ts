@@ -7113,4 +7113,6 @@ export const ZH_CN = {
    DefensiveLogistics: "防御后勤",
    DefensiveLogisticsDesc$1: "作为主导防守方参战时，军队维护费 $1（多场战争不叠加）",
    TKGovernor: "州牧",
+   AdoptASon: "收养一子",
+   OurLeaderIsMarried: "我们的统治者已婚",
 };

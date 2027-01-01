@@ -7594,4 +7594,6 @@ export const TR = {
    DefensiveLogistics: "Defensive Logistics",
    DefensiveLogisticsDesc$1: "$1 Army Maintenance while fighting a war as lead defender (multiple wars do not stack)",
    TKGovernor: "Vali",
+   AdoptASon: "Adopt a Son",
+   OurLeaderIsMarried: "Our leader is married",
 };

@@ -879,6 +879,11 @@ class TimedActionDefinitions {
       duration: 10 * 12,
       cooldown: 10 * 12,
    };
+   AdoptSon: ITimedAction = {
+      name: () => $t(L.AdoptASon),
+      duration: 5 * 12,
+      cooldown: 10 * 12,
+   };
    SettleTile: ITimedAction = {
       name: () => $t(L.SettleANewTile),
       duration: 0,
