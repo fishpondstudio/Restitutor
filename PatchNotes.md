@@ -1,4 +1,4 @@
-## Adopt a Son
+## Adopt a Son (all scenarios)
 
 - You can now adopt a son from the Family Tree to secure your succession.
 - Spend 1 Mandate to welcome a local boy aged 5 to 15 into your family, at the cost of -5% Prestige for 5 years.
