@@ -72,7 +72,7 @@ export const MaTengEvents = {
    },
    MaTengEvent3: {
       name: () => $t(L.ANameOnTheGirdleEdict),
-      desc: () => $t(L.ANameOnTheGirdleEdictDesc),
+      desc: () => $t(L.DongChengsSecretEdictDesc),
       image: EventImage.TKGirdleEdict,
       condition: {
          province: new Set(["MaTeng"]),
@@ -198,8 +198,8 @@ export const MaTengEvents = {
       ],
    },
    MaTengEvent8: {
-      name: () => $t(L.TheSummonsToXu),
-      desc: () => $t(L.TheSummonsToXuDesc),
+      name: () => $t(L.CaoCaosSummons),
+      desc: () => $t(L.CaoCaosSummonsDesc),
       image: EventImage.TKMaTengSummons,
       condition: {
          province: new Set(["MaTeng"]),
@@ -214,12 +214,12 @@ export const MaTengEvents = {
       },
       buttons: [
          {
-            label: () => $t(L.AnswerXuAndEntrustLiangToOurHeir),
+            label: () => $t(L.AnswerTheSummonsAndEntrustLiangToOurHeir),
             custom: [tkCharacterSuccessionEffect("MaChao"), setProvinceNameOverrideEffect("MaChao")],
             casusBelli: { CaoCao: { casusBelli: "PublicEnemy", duration: 60 } },
          },
          {
-            label: () => $t(L.RefuseToSendOurLordToXu),
+            label: () => $t(L.RefuseToSendOurLordToCaoCao),
             modifiers: {
                Prestige: { type: "multiply", value: -0.1, duration: 36 },
                Stability: { type: "add", value: -10, duration: 36 },

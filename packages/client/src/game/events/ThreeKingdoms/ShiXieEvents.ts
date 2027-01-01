@@ -104,7 +104,7 @@ export const ShiXieEvents = {
    },
    ShiXieEvent5: {
       name: () => $t(L.TwoEnvoysInTheSouth),
-      desc: () => $t(L.TwoEnvoysInTheSouthDesc),
+      desc: () => $t(L.EnvoysFromLiuBiaoAndCaoCaoDesc),
       image: EventImage.TKShiXieTwoEnvoys,
       condition: {
          province: new Set(["ShiXie"]),
@@ -117,7 +117,7 @@ export const ShiXieEvents = {
       },
       buttons: [
          {
-            label: () => $t(L.AcceptTheImperialSealFromXu),
+            label: () => $t(L.AcceptTheSealFromCaoCao),
             resources: { consulPoint: 2 },
             attitudes: { CaoCao: { type: "add", value: 30, duration: 60 } },
             casusBelli: { LiuBiao: { casusBelli: "ImperialMandate", duration: 60 } },

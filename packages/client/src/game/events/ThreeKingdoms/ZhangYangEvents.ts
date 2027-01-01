@@ -31,8 +31,8 @@ export const ZhangYangEvents = {
       ],
    },
    ZhangYangEvent2: {
-      name: () => $t(L.GrainForTheWanderingCourt),
-      desc: () => $t(L.GrainForTheWanderingCourtDesc),
+      name: () => $t(L.GrainForTheStarvingCourt),
+      desc: () => $t(L.GrainForTheStarvingCourtDesc),
       image: EventImage.TKZhangYangWanderingCourt,
       condition: {
          province: new Set(["ZhangYang"]),
@@ -44,12 +44,12 @@ export const ZhangYangEvents = {
       },
       buttons: [
          {
-            label: () => $t(L.EscortTheCourtAndRebuildLuoyang),
+            label: () => $t(L.SendGrainToTheCourt),
             resources: { diplomatic: 50, consulPoint: 2 },
             modifiers: { Stability: { type: "add", value: 10, duration: 36 } },
          },
          {
-            label: () => $t(L.HoldTheFordsAgainstLiJuesPursuit),
+            label: () => $t(L.HoldTheFordsAgainstLiJue),
             resources: { military: 50, generalSkillPoint: 1 },
             modifiers: { Defense: { type: "multiply", value: 0.1, duration: 36 } },
             casusBelli: { LiJue: { casusBelli: "ImperialMandate", duration: 60 } },
@@ -78,8 +78,8 @@ export const ZhangYangEvents = {
       ],
    },
    ZhangYangEvent4: {
-      name: () => $t(L.DongZhaosLetterFromXu),
-      desc: () => $t(L.DongZhaosLetterFromXuDesc),
+      name: () => $t(L.DongZhaosLetter),
+      desc: () => $t(L.DongZhaosLetterDesc),
       image: EventImage.TKCouncilDeliberation,
       condition: {
          province: new Set(["ZhangYang"]),
@@ -92,7 +92,7 @@ export const ZhangYangEvents = {
       },
       buttons: [
          {
-            label: () => $t(L.SendEnvoysAndProvisionsToXu),
+            label: () => $t(L.OpenOurRoadsToCaoCaosEnvoys),
             resources: { diplomatic: 50, consulPoint: 2 },
             attitudes: { CaoCao: { type: "add", value: 30, duration: 60 } },
          },
@@ -177,7 +177,7 @@ export const ZhangYangEvents = {
    },
    ZhangYangEvent8: {
       name: () => $t(L.TheRoadBackToChangan),
-      desc: () => $t(L.TheRoadBackToChanganDesc),
+      desc: () => $t(L.TheWesternRoadIsSafeAgainDesc),
       image: EventImage.TKArmyProvisioning,
       condition: {
          province: new Set(["ZhangYang"]),

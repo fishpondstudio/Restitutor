@@ -1,5 +1,5 @@
 import { Select } from "@mantine/core";
-import { keysOf } from "@project/shared/src/utils/Helper";
+import { formatDelta, keysOf } from "@project/shared/src/utils/Helper";
 import { useState } from "react";
 import {
    EnlistCourtSupportAction,
@@ -14,6 +14,7 @@ import { getResourceName } from "../game/definitions/ProvinceResources";
 import { TimedActions } from "../game/definitions/TimedAction";
 import { GameStateUpdated } from "../game/Events";
 import { getRelation } from "../game/logic/DiplomacyLogic";
+import { CourtControllerFavorYearly } from "../game/logic/ImperialCourtLogic";
 import { getProvinceName } from "../game/logic/ProvinceLogic";
 import { getProvinceResource } from "../game/logic/ResourceLogic";
 import { TimedActionDescComp } from "../game/logic/TimedActionDescComp";
@@ -26,6 +27,7 @@ import { AncestralTempleSlotComp } from "./AncestralTempleSlotComp";
 import { CharacterSlotCapacityComp } from "./CharacterSlotCapacityComp";
 import { showPanel } from "./common/ShowPanel";
 import { SidebarComp, SidebarImageHeader } from "./common/SidebarComp";
+import { FloatingTip } from "./components/FloatingTip";
 import { DissolveTreatyModal } from "./DissolveTreatyModal";
 import { HeaderImages } from "./HeaderImages";
 import { NullifyTruceModal } from "./NullifyTruceModal";
@@ -51,6 +53,7 @@ export function ImperialCourtPage(): React.ReactNode {
          p !== G.save.state.playerProvince &&
          (getRelation(G.save.state.playerProvince, p, G.save)?.infiltrate.value ?? 0) > 0,
    );
+   const courtController = G.save.state.courtController;
    return (
       <SidebarComp title={<SidebarImageHeader image={HeaderImages.ImperialCourt} title={$t(L.ImperialCourt)} />}>
          <div className="h1 row">
@@ -65,6 +68,23 @@ export function ImperialCourtPage(): React.ReactNode {
                style={{ height: "2.1rem", margin: "-0.5rem 0" }}
             />
          </div>
+         {courtController && (
+            <FloatingTip
+               label={() =>
+                  $t(
+                     L.CourtControlDesc$1$2$3$1,
+                     getProvinceName(courtController, G.save),
+                     formatDelta(CourtControllerFavorYearly),
+                     getResourceName("consulPoint", G.save.state.scenario),
+                  )
+               }
+            >
+               <div className="row m10">
+                  <div className="f1">{$t(L.ControlledBy)}</div>
+                  <div>{getProvinceName(courtController, G.save)}</div>
+               </div>
+            </FloatingTip>
+         )}
          <div style={Grid2} className="m10">
             <TimedActionButton timedAction="RequestFunding" />
             <TimedActionButton timedAction="CutPublicSpending" />

@@ -21,6 +21,7 @@ import { GameStateUpdated } from "./Events";
 import { GameOption } from "./GameOption";
 import { addAttitudeModifier, getProvincesWithinDiplomaticRange, getRelation } from "./logic/DiplomacyLogic";
 import { makeTKCharacterGovernor } from "./logic/GovernorLogic";
+import { ensureCourtController } from "./logic/ImperialCourtLogic";
 import { formatPersonName } from "./logic/NameLogic";
 import { tickProduction } from "./logic/ProductionLogic";
 import {
@@ -64,6 +65,7 @@ export class GameState {
       consulCandidates: [],
       votes: new Map(),
    };
+   courtController: Province | null = null;
    completedTutorials: Set<Tutorial> = new Set();
    tiles: Map<Tile, ITileData> = new Map();
    wars: IWar[] = [];
@@ -127,6 +129,7 @@ export function createSaveGame({
       votes: new Map(),
    };
    save.state.tiles = initTiles(save);
+   ensureCourtController(save);
    rollTradeOffers(save);
    initTileUpgrades(save);
    initTileProductions(save);

@@ -2,7 +2,7 @@ import { uuid4 } from "@project/shared/src/utils/Helper";
 import type { SaveGame } from "../GameState";
 import { showInfo } from "../logic/AlertLogic";
 
-const ChronicleEntryTypes = ["DiplomaticTreaty", "WarStarted", "WarEnded"];
+const ChronicleEntryTypes = ["DiplomaticTreaty", "WarStarted", "WarEnded", "CourtControlChanged"];
 export type ChronicleEntryType = (typeof ChronicleEntryTypes)[number];
 
 export interface IChronicleEntry {

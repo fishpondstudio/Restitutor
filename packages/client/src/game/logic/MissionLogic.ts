@@ -28,6 +28,7 @@ import {
 import type { ConditionChecks } from "./Calculation";
 import { cleanUpProvince } from "./CleanupProvince";
 import { getMarriageAlliance, getRelation } from "./DiplomacyLogic";
+import { transferCourtControl } from "./ImperialCourtLogic";
 import { getApostolicSeeTiles, getCulturePercentage } from "./InternalAffairsLogic";
 import {
    addProvinceStat,
@@ -95,6 +96,7 @@ export function annexTiles({
 
 function onProvinceFullyAnnexed(annexedProvince: Province, province: Province, save: SaveGame): void {
    transferProvinceCharacters(annexedProvince, province, save);
+   transferCourtControl(annexedProvince, province, save);
    cleanUpProvince(annexedProvince, save);
    addProvinceResource("mandate", 1, province, save);
    if (annexedProvince in SpawnedProvinces) {

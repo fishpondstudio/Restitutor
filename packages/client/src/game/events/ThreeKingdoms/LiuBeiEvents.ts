@@ -428,7 +428,7 @@ export const LiuBeiEvents = {
    },
    LiuBeiEvent17: {
       name: () => $t(L.TheContinuationOfHan),
-      desc: () => $t(L.TheContinuationOfHanDesc),
+      desc: () => $t(L.TheThroneOfHanFaltersDesc),
       image: EventImage.TKRegionalAssembly,
       achievement: "ThreeKingdomsHan",
       condition: {

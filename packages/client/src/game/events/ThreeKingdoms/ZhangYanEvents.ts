@@ -158,7 +158,7 @@ export const ZhangYanEvents = {
    },
    ZhangYanEvent7: {
       name: () => $t(L.TheSealOfAnguo),
-      desc: () => $t(L.TheSealOfAnguoDesc),
+      desc: () => $t(L.CaoCaoOffersZhangYanAPatentDesc),
       image: EventImage.TKZhangYanAnguoPatent,
       condition: {
          province: new Set(["ZhangYan"]),

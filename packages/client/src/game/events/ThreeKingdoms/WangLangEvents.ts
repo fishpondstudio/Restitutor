@@ -81,8 +81,8 @@ export const WangLangEvents = {
       ],
    },
    WangLangEvent4: {
-      name: () => $t(L.ASummonsFromXu),
-      desc: () => $t(L.ASummonsFromXuDesc),
+      name: () => $t(L.CaoCaosSummons),
+      desc: () => $t(L.CaoCaoSummonsWangLangDesc),
       image: EventImage.TKWangLangXuSummons,
       condition: {
          province: new Set(["WangLang"]),
@@ -95,7 +95,7 @@ export const WangLangEvents = {
       },
       buttons: [
          {
-            label: () => $t(L.HonorTheCourtAndSendEnvoysNorth),
+            label: () => $t(L.AnswerWithCourtesyAndSendOurEnvoys),
             resources: { diplomatic: 50, consulPoint: 2 },
             attitudes: { CaoCao: { type: "add", value: 20, duration: 60 } },
          },

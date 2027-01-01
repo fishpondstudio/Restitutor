@@ -11,6 +11,7 @@ import { GameOption } from "./game/GameOption";
 import { GameState, type SaveGame } from "./game/GameState";
 import { emptyRelation, fixRelations, getRelations } from "./game/logic/DiplomacyLogic";
 import { ensureHeir } from "./game/logic/GovernorLogic";
+import { ensureCourtController } from "./game/logic/ImperialCourtLogic";
 import { initProvince, setProvinceStat } from "./game/logic/ProvinceLogic";
 import { provinceResourceOf } from "./game/logic/ResourceLogic";
 import { getNameGenerator } from "./game/logic/ScenarioLogic";
@@ -115,6 +116,7 @@ export function migrateSave(save: SaveGame): void {
       save.options.version = 11;
    }
    fixRelations(save);
+   ensureCourtController(save);
    for (const [tile, data] of save.state.tiles) {
       if (!data.autonomy) {
          data.autonomy = 0;

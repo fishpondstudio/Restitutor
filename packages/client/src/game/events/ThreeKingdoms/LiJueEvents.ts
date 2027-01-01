@@ -134,7 +134,7 @@ export const LiJueEvents = {
    },
    LiJueEvent5: {
       name: () => $t(L.ThePriceOfCourtlyRespect),
-      desc: () => $t(L.ThePriceOfCourtlyRespectDesc),
+      desc: () => $t(L.SilverForTheCourtInOurCareDesc),
       image: EventImage.TKDiplomaticSubsidy,
       condition: {
          province: new Set(["LiJue"]),
@@ -146,7 +146,7 @@ export const LiJueEvents = {
       },
       buttons: [
          {
-            label: () => $t(L.SendSilverToTheHanCourt),
+            label: () => $t(L.FundTheCourtInOurCare),
             resources: { gold: -1000, consulPoint: 3 },
             modifiers: { Prestige: { type: "multiply", value: 0.1, duration: 36 } },
          },

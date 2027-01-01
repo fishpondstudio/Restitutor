@@ -6124,8 +6124,6 @@ export const UA = {
    BringOrderToTheTaxRegisters: "Упорядкувати податкові реєстри",
    OrganizeTheMilitaryHouseholds: "Упорядкувати військові родини",
    ThePriceOfCourtlyRespect: "Ціна шани при дворі",
-   ThePriceOfCourtlyRespectDesc: "Наші кордони розширилися, та придворні урядовці досі вважають нас спадкоємцями військового режиму Дун Чжо. Щедра субсидія надала б ваги нашим запевненням у вірності Хань. Інші радять витратити це срібло на досвідчених урядовців, які здобудуть шану впорядкованим правлінням.",
-   SendSilverToTheHanCourt: "Надіслати срібло ханьському дворові",
    EmployRespectedCivilOfficials: "Залучити шанованих цивільних урядовців",
    XuHuangsDiscipline: "Дисципліна Сюй Хуана",
    XuHuangsDisciplineDesc:
@@ -6492,8 +6490,6 @@ export const UA = {
    WriteToYuanShuAndBreakWithHim: "Написати Юань Шу й порвати з ним",
    AnswerHimWithCourtesyAndKeepOurTies: "Відповісти чемно й зберегти наші зв'язки",
    GeneralWhoSmitesRebels: "Полководець, що карає бунтівників",
-   GeneralWhoSmitesRebelsDesc:
-      "Наші стяги майорять над У, Куайцзі та Луцзяном, а Хуа Сінь відчинив брами Юйчжана. Цао Цао, що тримає імператора в Сюї, не може виділити військо, щоб змагатися за південь, тож прагне прив'язати нас почестями. Двір надає нашому володареві звання Полководця, що карає бунтівників, і пропонує шлюб між домами Цао і Сунь. Ми можемо просити двір ушанувати командирів, що здобули ці землі, або затвердити урядовців, які нині ними правлять.",
    SeekHonorsForOurOfficers: "Просити почестей для наших командирів",
    SeekConfirmationOfOurAppointments: "Просити затвердити наші призначення",
    TheSealAndCord: "Печатка і шнур",
@@ -6539,18 +6535,12 @@ export const UA = {
    SendTheWhiteCladBoatsUpriver: "Послати вгору рікою човни з людьми в білому",
    KeepZhuRanOnTheFrontierAndHonorOurAgreement: "Лишити Чжу Жаня на прикордонні й дотримати угоди",
    TheKingOfWu: "Ван У",
-   TheKingOfWuDesc:
-      "Лю Бей спускається Янцзи на чолі великого війська, присягнувши помститися за Гуань Юя. Щоб Вей не вдарив нам у спину, ми відрядили на північ Чжао Цзи оголосити нас васалами Цао Пі. Тепер вейський посланець Сін Чжень прибуває з грамотою, що іменує нашого володаря ваном У, і в'їжджає в нашу браму, не спішившись. Чжан Чжао докоряє йому за пиху, а Сюй Шен плаче, що У мусить перед будь-ким схилятися.",
-   BowToWeiAndReceiveThePatent: "Схилитися перед Вей і прийняти грамоту",
-   SendXingZhenBackToLuoyang: "Відіслати Сін Чженя назад до Лояна",
    LuXunTakesCommandAtYiling: "Лу Сюнь очолює військо під Іліном",
    LuXunTakesCommandAtYilingDesc:
       "Військо Шу заглибилося далеко в Цзінчжоу. Кань Цзе ручається за Лу Сюня життям усієї своєї родини, і наш володар вручає юному вченому меч командувача. Старі полководці ремствують, що мусять коритися книжникові-юнакові. Лу Сюнь просить часу: ворожі табори тягнуться на сімсот лі крізь ліси, а літня спека виснажить їхніх людей.",
    GiveLuXunSoleCommand: "Доручити Лу Сюню одноосібне командування",
    OrderAnImmediateCounterattack: "Наказати негайно контратакувати",
    DengZhiComesFromShu: "Ден Чжи прибуває з Шу",
-   DengZhiComesFromShuDesc:
-      "Ден Чжи прибуває з Шу, щоб відновити союз, розірваний через Цзінчжоу. Щоб випробувати його мужність, ми велимо закип'ятити в нашій залі величезний казан олії й вишикувати на сходах озброєних людей. Ден Чжи лише сміється й пропонує сам стрибнути туди, якщо У так мало потребує чесних посланців. Поки Вей погрожує обом нашим дворам, ми можемо відновити зв'язки з Шу або зосередити увагу на прикордонній залозі.",
    RenewTheAllianceWithShu: "Відновити союз із Шу",
    StrengthenTheFrontierGarrison: "Посилити прикордонну залогу",
    TheYellowDragonEra: "Ера Жовтого дракона",
@@ -6741,8 +6731,6 @@ export const UA = {
    LetOurCaptainsPickTheMounts: "Дати нашим сотникам добрати коней",
    LicenseTheDealersAtOurFair: "Видати грамоти торговцям на нашому ярмарку",
    ANameOnTheGirdleEdict: "Ім'я під указом із пояса",
-   ANameOnTheGirdleEdictDesc:
-      "Коли наше товариство підводиться, щоб іти, Дун Чен виймає з імператорового пояса смужку шовку. На ній — таємний наказ проти Цао Цао. На другому аркуші — імена тих, хто присягнув діяти. Дун Чен кладе перед нами пензель. Щойно там з'явиться наше ім'я, ми зможемо виступити в похід за справу імператора.",
    PledgeOurArmsAgainstCaoCao: "Присягнути нашу зброю проти Цао Цао",
    KeepOurPeaceWithCaoCao: "Зберегти мир із Цао Цао",
    HanSuiSeeksOurProtection: "Хань Суй шукає нашої оборони",
@@ -6761,11 +6749,6 @@ export const UA = {
    TheSouthernHorseRoadDesc: "Наші в'ючні коні пройшли перевалами до Ханьчжуну. Погоничі знають, які стежки витримають вантаж заліза і де в негоду прихистити валку мулів. Ми можемо видати їм грамоти возити добро долини або взяти їх до табору, щоб навчали наших старшин.",
    LicenseOurPackhorseTrade: "Видати грамоти на нашу в'ючну торгівлю",
    EnlistGuidesForOurOfficers: "Найняти провідників для наших старшин",
-   TheSummonsToXu: "Виклик до Сюй",
-   TheSummonsToXuDesc:
-      "Виклик із Сюй сягає нас у Ляні. Хуан Куй запропонував допомогти нам виступити проти Цао Цао, та якщо звістка про змову дійде до двору, наш володар заплатить життям, і Ма Чао доведеться продовжувати нашу справу. Відмовитися від виклику перед зібраними старшинами означало б поставити під сумнів нашу власну владу.",
-   AnswerXuAndEntrustLiangToOurHeir: "Відгукнутися на виклик Сюй і доручити Лян нашому спадкоємцеві",
-   RefuseToSendOurLordToXu: "Не відпускати нашого володаря до Сюй",
    TheWesternArmyEntersThePlains: "Західне військо вступає на рівнини",
    TheWesternArmyEntersThePlainsDesc: "Реєстри серединних рівнин дійшли до нас у Ченьлю. Урядники пропонують своє місто як осідок, звідки ми могли б правити сходом із благословення двору. Наші писарі також склали укази для повного штату цивільних урядників, посланців і військових старшин у нових округах.",
    SeekCourtSanctionForOurEasternSeat: "Просити схвалення двору для нашого східного осідку",
@@ -6881,9 +6864,6 @@ export const UA = {
    TaxTheOasisEstatesAndCollectGateTolls: "Обкласти податком маєтки в оазах і збирати мито біля брам",
    EnlistTheRemountBreedersOfHexi: "Залучити хесійських конярів",
    ZhongYaosLetter: "Лист Чжун Яо",
-   ZhongYaosLetterDesc:
-      "Гонець від наглядача столичної округи Чжун Яо прибуває з чемним листом та імператорською печаткою. Він закликає нас покласти край чварам у Ляні й послати одного із синів Хань Суя служити при дворі в Сюї на знак доброї волі. Наші старші сотники застерігають: щойно син опиниться за мурами Цао Цао, наші списи вже ніколи не належатимуть цілком нам.",
-   SendOurSonToTheCourtAtXu: "Послати сина до двору в Сюї",
    KeepOurKinWithinJincheng: "Залишити рідних у Цзіньчені",
    TheWeiValleyGranaries: "Житниці долини Вей",
    TheWeiValleyGranariesDesc:
@@ -6939,9 +6919,6 @@ export const UA = {
    OpenTheRidgeRoadsToGrainCarts: "Відкрити хребтові дороги для хлібних возів",
    RaiseLeviesAlongTheFiveRidges: "Набрати ополчення вздовж П'яти хребтів",
    TwoEnvoysInTheSouth: "Двоє посланців на Півдні",
-   TwoEnvoysInTheSouthDesc:
-      "Того самого тижня до нашої річкової пристані причалюють два човни. Один везе Лай Гуна, якого Лю Бяо послав на південь правити Цзяочжоу від імені Цзінчжоу. Другий привозить указ від двору Цао Цао в Сюї, що затверджує Ши Сє Полководцем, що втихомирює Південь, і доручає йому нагляд за всіма сімома округами. Обидва посланці чекають у нашій залі, щоб побачити, чию печатку ми піднесемо першою.",
-   AcceptTheImperialSealFromXu: "Прийняти імператорську печатку із Сюя",
    ReceiveLiuBiaosEnvoyInPeace: "Прийняти посланця Лю Бяо з миром",
    TheHighlandRoadToZangke: "Гірський шлях до Цзанке",
    TheHighlandRoadToZangkeDesc:
@@ -6998,8 +6975,6 @@ export const UA = {
    ProvisionTheWesternGarrisons: "Забезпечити західні залоги",
    RestoreTheAbandonedFarms: "Відродити покинуті хутори",
    ASealForYongning: "Печатка для Юннін",
-   ASealForYongningDesc:
-      "Від двору Цао Цао прибуває посланець з імператорською грамотою, що іменує Гуньсунь Ду Полководцем бойової звитяги та хоу Юннін. Наші старшини бурмочуть, що володареві Ляодуну Юннін мало потрібен. Ми можемо виставити печатку й плекати зв'язки з двором Цао або замкнути її в зброярні й подбати про власну оборону.",
    DisplayTheSealAndSendOurEnvoys: "Виставити печатку й послати посланців",
    PutTheSealAwayInTheArsenal: "Сховати печатку в зброярні",
    AFootholdAcrossTheSea: "Опора за морем",
@@ -7094,10 +7069,6 @@ export const UA = {
       "Кожне місто й гірський острог, що колись належали Янь Байху на північ від Цяньтану, тепер коряться Шаньїню. Перевізники вільно ходять між Куайцзі та У, не зупиняючись на чужих заставах, і привозять свіжі земельні реєстри разом зі зданими клинками. Наші урядовці питають: спершу внести щойно втихомирені маєтки до податкових списків чи записати до власного ополчення горян, що колись ішли за Білим Тигром.",
    RegisterTheEstatesOfWuCommandery: "Переписати маєтки округу У",
    EnrollTheSurrenderedHillLevies: "Записати горян, що здалися, до ополчення",
-   ASummonsFromXu: "Виклик із Сюя",
-   ASummonsFromXuDesc:
-      "Гонець від двору Цао Цао в Сюї прибуває до Шаньїня з імператорським викликом, що вихваляє класичну вченість Ван Лана й пропонує йому високий уряд біля престолу. Наші писарі зауважують, що чемна відповідь і дарунки забезпечать Куайцзі імператорське визнання; наші сотники відказують, що запрошення на північ — лише ввічливий спосіб спорожнити наш осідок, і закликають тримати оборону напоготові.",
-   HonorTheCourtAndSendEnvoysNorth: "Ушанувати двір і послати посланців на північ",
    DeclineTheSummonsAndGuardKuaiji: "Відхилити виклик і стерегти Куайцзі",
    MastersOfTheRiverMouth: "Володарі гирла",
    MastersOfTheRiverMouthDesc:
@@ -7212,8 +7183,6 @@ export const UA = {
    StaffYesHallsWithOurOwnClerks: "Посадити власних писарів у палатах Є",
    TurnThePlainsGarrisonsIntoOurArmy: "Обернути рівнинні залоги на наше військо",
    TheSealOfAnguo: "Печатка Аньго",
-   TheSealOfAnguoDesc:
-      "Від двору Цао Цао прибуває посланець з імператорською грамотою, що іменує Чжан Яня Полководцем, що умиротворює Північ, і хоу Аньго, та запрошує військо Чорних гір стати серед законних воєначальників імперії. Прийнявши почесті двору, ми здобудемо імператорську ласку й збережемо мир на нашому південному крилі; відкинувши грамоту, вбережемо свою волю, хоч наші ватажки й остерігають, що це накличе гнів Цао Цао.",
    AcceptCaoCaosPatentOfAnguo: "Прийняти грамоту Цао Цао на Аньго",
    RefuseTheSealAndKeepTheHillsFree: "Відкинути печатку й зберегти гори вільними",
    ToTheBohaiShore: "До берегів Бохаю",
@@ -7236,20 +7205,11 @@ export const UA = {
       "Призначений правителем Хенея, Чжан Ян тримає Єван і нагірні перевали Бінчжоу, де втікачі, посланці й мандрівні воєначальники переходять між Гуаньчжуном і східними рівнинами. Відомий лагідною рукою та щедрим столом, наш намісник бачить суперників, що озброюються на кожному кордоні. Місцеві управителі просять осадити розорені родини на багатому північному березі Хуанхе, а наші воєначальники закликають зібрати вершників Шандана та Юньчжуна.",
    SettleRefugeesOnTheRiverFarms: "Осадити втікачів на прирічних нивах",
    MusterTheHorsemenOfBingzhou: "Зібрати вершників Бінчжоу",
-   GrainForTheWanderingCourt: "Зерно для мандрівного двору",
-   GrainForTheWanderingCourtDesc:
-      "До Євана долинає звістка, що імператор Сянь утік від боїв у Чан'ані й переправився через Хуанхе в лахмітті, поки його міністри шукають їжу при дорозі. Чжан Ян — найближчий володар із повними житницями й відкритими шляхами до Лояна. Рушивши на південь із возами зерна й теслями, щоб супроводити двір і звести нові палати серед руїн, ми здобудемо імператорську ласку й тривку прихильність; згуртувавши ж наших воєначальників на річкових бродах, зможемо проголосити свій мандат проти погоні Лі Цзюе.",
-   EscortTheCourtAndRebuildLuoyang: "Супроводити двір і відбудувати Лоян",
-   HoldTheFordsAgainstLiJuesPursuit: "Тримати броди проти погоні Лі Цзюе",
    TheTaihangStrongholds: "Тайханські твердині",
    TheTaihangStrongholdsDesc:
       "Остроги Чорних гір уздовж Тайханських хребтів тепер коряться Євану, а не плюндрують наші східні долини. В'ючні шляхи, що єднають Бінчжоу з Хебейською рівниною, відкриті під єдиною печаткою. Наші писарі приносять свіжі перелічення нагірних полів, готових увійти до податкових списків, а наші воєначальники бажають набрати гірських розвідників, що знають кожну ущелину пасма.",
    SurveyTheHiddenMountainValleys: "Описати приховані гірські долини",
    EnlistTheScoutsOfTheTaihang: "Набрати розвідників Тайханю",
-   DongZhaosLetterFromXu: "Лист Дун Чжао із Сюя",
-   DongZhaosLetterFromXuDesc:
-      "Дун Чжао, що колись служив поруч із Чжан Яном у Хенеї, пише з двору Цао Цао в Сюї, просячи відкритих шляхів, поставок зерна й приязних листів, поки імператорський дім облаштовується на південь від річки. Наші писарі доводять, що вірність Сюю принесе імператорські почесті й заспокоїть наш південний кордон; наші урядники ж остерігають, що, віддавши владу двору Цао Цао, ми лишимо Хеней затиснутим уздовж Хуанхе.",
-   SendEnvoysAndProvisionsToXu: "Відрядити посланців і харч до Сюя",
    GuardOurCrossingsOnTheYellowRiver: "Стерегти наші переправи на Хуанхе",
    ADebtOfBingzhou: "Борг Бінчжоу",
    ADebtOfBingzhouDesc:
@@ -7266,8 +7226,6 @@ export const UA = {
    ExtendYewangsOfficesAcrossTheRiver: "Поширити управи Євана за річку",
    GarrisonTheSouthernRiverCrossings: "Поставити залоги на південних переправах",
    TheRoadBackToChangan: "Шлях назад до Чан'аня",
-   TheRoadBackToChanganDesc:
-      "Усі західні повіти Лі Цзюе тепер шлють свої книги на схід через Хедун і заставу Тун, віддаючи Чан'ань і долину Вей під нашу печатку. Тим самим шляхом, де Чжан Ян колись зустрів голодну імператорську колісницю, знову безпечно ходять купці й урядові гінці. Наші міністри просять відновити імператорські поштові станції, щоб піднести нашу вагу при дворі, а наші інтенданти хочуть зібрати захоплені врожаї долини Вей для польових військ.",
    RestoreTheImperialRoadToChangan: "Відновити імператорський шлях до Чан'аня",
    ProvisionOurWesternFieldArmies: "Забезпечити харчем наші західні польові війська",
    FromBingzhouToTheHebeiPlain: "Від Бінчжоу до Хебейської рівнини",
@@ -7302,8 +7260,6 @@ export const UA = {
       "Коли його попросили назвати мужів, здатних радити нам у справах держави, Сюнь Юй указує на свого родича Сюнь Ю та молодшого вченого на ім'я Го Цзя. Перший служив при імператорському дворі й зазнав ув'язнення за змову проти Дун Чжо. Другий уже зважив сподівання Юань Шао й не знайшов причин лишатися в нього на службі.",
    InviteBothScholarsToOurCouncil: "Запросити обох учених до нашої ради",
    TheCourtAtXu: "Двір у Сюї",
-   TheCourtAtXuDesc:
-      "Імператор повернувся до Лояна, але в залах прийомів росте трава, а його міністри ходять у поле збирати коріння. За намовою Сюнь Юя ми запропонували Синові Неба дім у Сюї. Ледве прибули перші вози з палацовими архівами, як наші урядники вже міркують, як володарі держави відповідатимуть на заклик, скріплений імператорською печаткою.",
    ReceiveTheEmperorWithFullHonors: "Прийняти імператора з усіма почестями",
    ReopenTheImperialOfficesAtXu: "Знову відкрити імператорські управи в Сюї",
    IssueCommandsInTheEmperorsName: "Видавати накази іменем імператора",
@@ -7493,8 +7449,6 @@ export const UA = {
    CharterTheMerchantsOfTheCoast: "Видати грамоти купцям узбережжя",
    ExpandTheCoastalSettlements: "Розширити прибережні поселення",
    TheContinuationOfHan: "Тяглість Хань",
-   TheContinuationOfHanDesc:
-      "Звістка про зречення імператора дійшла до Ченду. Дехто з наших урядників одягнув жалобу, вважаючи, що дім Хань загинув. Вчені нашого двору наполягають, що доки нащадок імператора Цзіна має вірність люду, наступництво не перервано. Біля вівтаря на південь від міста зібрані міністри просять нас зберегти родові храми й продовжити жертвоприношення ханьських імператорів.",
    ProclaimTheContinuationOfHan: "Проголосити тяглість Хань",
    HonorTheAncestorsWithoutANewTitle: "Вшанувати предків без нового титулу",
    AnnounceTheDynastyOfWu: "Оголосити династію У",
@@ -7519,4 +7473,53 @@ export const UA = {
    TKGovernor: "Намісник",
    AdoptASon: "Adopt a Son",
    OurLeaderIsMarried: "Our leader is married",
+   $1ControlsTheImperialCourt: "$1 controls the Imperial Court",
+   $1Eliminated$2AndTookControlOfTheImperialCourt: "<Province>$1</Province> eliminated <Province>$2</Province> and took control of the Imperial Court",
+   OfferingTheEmperorAHomeAtXuDesc:
+      "The imperial court is now in our hands, but its ministers are hungry and its halls are in disrepair. At Xun Yu's urging we have offered the Son of Heaven a home at Xu. The first carts bearing the palace archives have scarcely arrived when our officers begin to consider how the lords of the realm will answer a summons bearing the imperial seal.",
+   SilverForTheCourtInOurCareDesc:
+      "Our borders have grown and the emperor lives under our protection, but court officials still regard us as heirs to Dong Zhuo's military regime. A generous subsidy for the palace would give weight to our professions of loyalty to the Han. Others urge us to spend that silver on experienced officials who can earn respect through orderly government.",
+   FundTheCourtInOurCare: "Fund the court in our care",
+   GrainForTheStarvingCourt: "Grain for the Starving Court",
+   GrainForTheStarvingCourtDesc:
+      "Word reaches Yewang that famine grips the court under Li Jue's control. Emperor Xian goes in rags while his ministers forage for food. Zhang Yang is the nearest lord with full granaries. Sending grain carts to the palace will earn imperial favor and lasting goodwill, while rallying our captains along the river fords lets us proclaim a mandate against Li Jue.",
+   SendGrainToTheCourt: "Send grain to the court",
+   HoldTheFordsAgainstLiJue: "Hold the fords against Li Jue",
+   DongZhaosLetter: "Dong Zhao's Letter",
+   DongZhaosLetterDesc:
+      "Dong Zhao, who once served beside Zhang Yang in Henei, writes on Cao Cao's behalf. He asks us to open our roads to Cao Cao's envoys, provision them on their way to the imperial court, and keep up friendly letters. Our clerks argue that helping them will bring imperial honors and quiet our southern border; our officers warn that Cao Cao's growing influence will leave Henei hemmed in along the Yellow River.",
+   OpenOurRoadsToCaoCaosEnvoys: "Open our roads to Cao Cao's envoys",
+   TheWesternRoadIsSafeAgainDesc:
+      "All of Li Jue's western districts now send their registers east through Hedong and Tong Pass, placing Chang'an and the Wei valley under our seal. Along a road long haunted by deserters and hungry refugees, merchants and official couriers move in safety again. Our ministers ask to restore the imperial post stations to raise our standing at court, while our quartermasters want the captured Wei valley harvests stocked for the field armies.",
+   SendOurSonToCaoCao: "Send our son to Cao Cao",
+   DongChengsSecretEdictDesc:
+      "Dong Cheng has smuggled a strip of silk out of the palace, hidden in a girdle the emperor gave him. It bears a secret order naming Cao Cao a traitor to the Han. A second sheet carries the names of those sworn to act. Dong Cheng lays a brush before us. Once our name is there, we can take the field in the emperor's cause.",
+   CaoCaosSummons: "Cao Cao's Summons",
+   CaoCaosSummonsDesc: "A summons from Cao Cao reaches us in Liang. Huang Kui has offered to help us act against him, but if Cao Cao learns of the plot, our lord will pay with his life and Ma Chao must carry on our cause. To refuse the summons before our assembled officers would put our own authority in doubt.",
+   AnswerTheSummonsAndEntrustLiangToOurHeir: "Answer the summons and entrust Liang to our heir",
+   RefuseToSendOurLordToCaoCao: "Refuse to send our lord to Cao Cao",
+   TheThroneOfHanFaltersDesc:
+      "Across the realm, warlords invoke the Han throne but no longer obey it. Some among our officers already speak of the house of Han as though it had perished. The scholars of our court insist that so long as a descendant of Emperor Jing commands the loyalty of the people, the succession remains unbroken. At the altar south of Chengdu, the assembled ministers petition us to preserve the ancestral temples and carry on the sacrifices of the Han emperors.",
+   ControlledBy: "Controlled By",
+   CourtControlDesc$1$2$3$1: "$1, who controls the Imperial Court, gains $2 $3 each year. Control passes to whoever eliminates $1.",
+   XingZhenOffersTheTitleKingOfWuDesc:
+      "Liu Bei comes down the Yangtze at the head of a great army, sworn to avenge Guan Yu. To keep the Cao house from striking at our back, we have sent Zhao Zi north to offer our submission. Their envoy Xing Zhen now arrives to recognize our lord as King of Wu and rides through our gate without dismounting. Zhang Zhao rebukes his arrogance, and Xu Sheng weeps that Wu should bow to anyone.",
+   BowToTheCaoHouseAndAcceptTheTitle: "Bow to the Cao house and accept the title",
+   SendXingZhenBackNorth: "Send Xing Zhen back north",
+   DengZhiFacesTheCauldronDesc:
+      "Deng Zhi arrives from Shu to restore the alliance broken over Jing. To test his nerve, we set a great cauldron of oil boiling in our hall and line the steps with armed men. Deng Zhi only laughs and offers to leap in himself, if Wu has so little use for an honest envoy. With the Cao house threatening both our courts, we can renew our ties with Shu or devote our attention to the frontier garrison.",
+   AnEdictRecognizesOurConquestsDesc:
+      "Our banners fly over Wu, Kuaiji, and Lujiang, and Hua Xin has opened the gates of Yuzhang. The lords of the realm can no longer dismiss our house as a band of adventurers. An imperial edict now recognizes our conquests and names our lord General Who Smites Rebels. We can seek honors for the officers who won these lands or confirmation for the officials who now govern them.",
+   CaoCaoOffersGongsunDuASealDesc:
+      "An envoy from Cao Cao arrives with a newly cut seal and a proposal that Gongsun Du be styled General of Military Might and Marquis of Yongning. Our officers mutter that a lord who rules Liaodong has little need of Yongning. We can display the seal and cultivate ties with Cao Cao, or lock it away in the arsenal and see to our own defenses.",
+   CaoCaoOffersZhangYanAPatentDesc:
+      "An envoy from Cao Cao arrives with a patent and seal, proposing that Zhang Yan be styled General Who Pacifies the North and Marquis of Anguo and that the Black Mountain host take its place among the empire's regular commanders. Accepting will raise our standing at court and keep our southern flank at peace; turning the patent away preserves our freedom, though our captains warn it will invite Cao Cao's wrath.",
+   CaoCaoSummonsWangLangDesc:
+      "A courier arrives at Shanyin with a summons from Cao Cao. It praises Wang Lang's classical learning and invites him north to advise on the affairs of the realm. Our clerks note that answering with courtesy and gifts will raise Kuaiji's standing at court; our captains reply that an invitation north is only a polite way of emptying our seat and urge us to keep our defenses ready.",
+   AnswerWithCourtesyAndSendOurEnvoys: "Answer with courtesy and send our envoys",
+   EnvoysFromLiuBiaoAndCaoCaoDesc:
+      "Two boats tie up at our river quay in the same week. One carries Lai Gong, sent south by Liu Biao to govern Jiaozhou in Jingzhou's name. The other brings an envoy from Cao Cao with a seal, proposing that Shi Xie be styled General Who Pacifies the South and oversee all seven commanderies. Both envoys wait in our hall to see which seal we raise first.",
+   AcceptTheSealFromCaoCao: "Accept the seal from Cao Cao",
+   ZhongYaoAsksForASonOfHanSuiDesc:
+      "A courier from Zhong Yao arrives with a polite letter written on Cao Cao's behalf. He urges us to end our quarrels in Liang and send one of Han Sui's sons to serve under Cao Cao as a token of good faith. In return, Cao Cao will publicly praise our loyalty. Our senior captains warn that once a son sits behind Cao Cao's walls, our spears will never be wholly our own.",
 };

@@ -6239,9 +6239,6 @@ export const FR = {
    BringOrderToTheTaxRegisters: "Mettre de l'ordre dans les registres fiscaux",
    OrganizeTheMilitaryHouseholds: "Organiser les foyers militaires",
    ThePriceOfCourtlyRespect: "Le prix du respect de la cour",
-   ThePriceOfCourtlyRespectDesc:
-      "Nos frontières ont grandi, mais les fonctionnaires de la cour nous tiennent toujours pour les héritiers du régime militaire de Dong Zhuo. Une généreuse subvention donnerait du poids à nos déclarations de loyauté envers les Han. D'autres nous pressent de dépenser cet argent pour des fonctionnaires expérimentés qui gagneront le respect par un gouvernement ordonné.",
-   SendSilverToTheHanCourt: "Envoyer de l'argent à la cour des Han",
    EmployRespectedCivilOfficials: "Employer des fonctionnaires civils respectés",
    XuHuangsDiscipline: "La discipline de Xu Huang",
    XuHuangsDisciplineDesc:
@@ -6626,8 +6623,6 @@ export const FR = {
    WriteToYuanShuAndBreakWithHim: "Écrire à Yuan Shu et rompre avec lui",
    AnswerHimWithCourtesyAndKeepOurTies: "Lui répondre avec courtoisie et garder nos liens",
    GeneralWhoSmitesRebels: "Général qui châtie les rebelles",
-   GeneralWhoSmitesRebelsDesc:
-      "Nos bannières flottent sur Wu, Kuaiji et Lujiang, et Hua Xin a ouvert les portes de Yuzhang. Cao Cao, qui tient l'empereur à Xu, ne peut consacrer une armée au sud et cherche plutôt à nous lier par des honneurs. La cour nomme notre seigneur Général qui châtie les rebelles, et un mariage est proposé entre les maisons Cao et Sun. Nous pouvons demander à la cour d'honorer les officiers qui ont conquis ces terres ou de confirmer les fonctionnaires qui les gouvernent.",
    SeekHonorsForOurOfficers: "Demander des honneurs pour nos officiers",
    SeekConfirmationOfOurAppointments: "Demander la confirmation de nos nominations",
    TheSealAndCord: "Le sceau et le cordon",
@@ -6673,18 +6668,12 @@ export const FR = {
    SendTheWhiteCladBoatsUpriver: "Envoyer les bateaux vêtus de blanc en amont",
    KeepZhuRanOnTheFrontierAndHonorOurAgreement: "Garder Zhu Ran à la frontière et honorer notre accord",
    TheKingOfWu: "Le roi de Wu",
-   TheKingOfWuDesc:
-      "Liu Bei descend le Yangtze à la tête d'une grande armée, ayant juré de venger Guan Yu. Pour que Wei ne nous frappe pas dans le dos, nous avons envoyé Zhao Zi au nord nous déclarer vassaux de Cao Pi. L'envoyé de Wei, Xing Zhen, arrive avec un brevet nommant notre seigneur roi de Wu et passe notre porte sans descendre de cheval. Zhang Zhao blâme son arrogance, et Xu Sheng pleure de voir Wu s'incliner devant quelqu'un.",
-   BowToWeiAndReceiveThePatent: "S'incliner devant Wei et recevoir le brevet",
-   SendXingZhenBackToLuoyang: "Renvoyer Xing Zhen à Luoyang",
    LuXunTakesCommandAtYiling: "Lu Xun prend le commandement à Yiling",
    LuXunTakesCommandAtYilingDesc:
       "L'armée de Shu s'est enfoncée loin dans Jing. Kan Ze répond de Lu Xun sur la vie de sa propre maison, et notre seigneur remet au jeune lettré l'épée du commandement. Les généraux vétérans grognent d'obéir à un jeune homme nourri de livres. Lu Xun demande du temps : les camps ennemis s'étirent sur sept cents li à travers les forêts, et la chaleur de l'été usera leurs hommes.",
    GiveLuXunSoleCommand: "Donner à Lu Xun le commandement unique",
    OrderAnImmediateCounterattack: "Ordonner une contre-attaque immédiate",
    DengZhiComesFromShu: "Deng Zhi vient de Shu",
-   DengZhiComesFromShuDesc:
-      "Deng Zhi arrive de Shu pour rétablir l'alliance brisée au sujet de Jing. Pour éprouver son courage, nous faisons bouillir un grand chaudron d'huile dans notre salle et bordons les marches d'hommes armés. Deng Zhi se contente de rire et propose d'y sauter lui-même, si Wu fait si peu de cas d'un envoyé honnête. Wei menaçant nos deux cours, nous pouvons renouer nos liens avec Shu ou nous consacrer à la garnison de la frontière.",
    RenewTheAllianceWithShu: "Renouveler l'alliance avec Shu",
    StrengthenTheFrontierGarrison: "Renforcer la garnison de la frontière",
    TheYellowDragonEra: "L'ère du Dragon jaune",
@@ -6885,8 +6874,6 @@ export const FR = {
    LetOurCaptainsPickTheMounts: "Laisser nos capitaines choisir les montures",
    LicenseTheDealersAtOurFair: "Accorder des licences aux marchands de notre foire",
    ANameOnTheGirdleEdict: "Un nom sur l'édit de la ceinture",
-   ANameOnTheGirdleEdictDesc:
-      "Alors que nous nous levons pour partir, Dong Cheng tire une bande de soie de la ceinture de l'empereur. Elle porte un ordre secret contre Cao Cao. Une seconde feuille porte les noms de ceux qui ont juré d'agir. Dong Cheng pose un pinceau devant nous. Une fois notre nom inscrit, nous pourrons prendre les armes pour la cause de l'empereur.",
    PledgeOurArmsAgainstCaoCao: "Engager nos armes contre Cao Cao",
    KeepOurPeaceWithCaoCao: "Garder la paix avec Cao Cao",
    HanSuiSeeksOurProtection: "Han Sui demande notre protection",
@@ -6907,11 +6894,6 @@ export const FR = {
       "Nos chevaux de bât ont franchi les cols jusqu'à Hanzhong. Les convoyeurs savent quelles pistes supportent un chargement de fer et où abriter une file de mules sous les pluies. Nous pouvons leur accorder des licences pour porter les produits de la vallée ou les faire venir au camp pour instruire nos officiers.",
    LicenseOurPackhorseTrade: "Accorder des licences pour notre commerce de bât",
    EnlistGuidesForOurOfficers: "Enrôler des guides pour nos officiers",
-   TheSummonsToXu: "La convocation à Xu",
-   TheSummonsToXuDesc:
-      "Une convocation de Xu nous parvient à Liang. Huang Kui a proposé de nous aider à agir contre Cao Cao, mais si la cour apprend le complot, notre gouverneur le paiera de sa vie et Ma Chao devra poursuivre notre cause. Refuser la convocation devant nos officiers assemblés ferait douter de notre propre autorité.",
-   AnswerXuAndEntrustLiangToOurHeir: "Répondre à Xu et confier Liang à notre héritier",
-   RefuseToSendOurLordToXu: "Refuser d'envoyer notre gouverneur à Xu",
    TheWesternArmyEntersThePlains: "L'armée de l'ouest entre dans les Plaines",
    TheWesternArmyEntersThePlainsDesc:
       "Les registres des Plaines centrales nous sont parvenus à Chenliu. Les magistrats offrent leur ville comme siège d'où gouverner l'est avec la bénédiction de la cour. Nos clercs ont aussi préparé des mandats pour un personnel complet de fonctionnaires civils, d'envoyés et d'officiers dans les nouvelles commanderies.",
@@ -7037,9 +7019,6 @@ export const FR = {
    TaxTheOasisEstatesAndCollectGateTolls: "Imposer les domaines des oasis et percevoir les péages",
    EnlistTheRemountBreedersOfHexi: "Enrôler les éleveurs de chevaux de Hexi",
    ZhongYaosLetter: "La lettre de Zhong Yao",
-   ZhongYaosLetterDesc:
-      "Un courrier du directeur de la Suite, Zhong Yao, arrive avec une lettre courtoise et un sceau impérial. Il nous presse de mettre fin à nos querelles à Liang et d'envoyer l'un des fils de Han Sui servir à la cour de Xu en gage de bonne foi. Nos vieux capitaines préviennent qu'une fois un fils derrière les murs de Cao Cao, nos lances ne seront plus jamais tout à fait à nous.",
-   SendOurSonToTheCourtAtXu: "Envoyer notre fils à la cour de Xu",
    KeepOurKinWithinJincheng: "Garder nos proches à Jincheng",
    TheWeiValleyGranaries: "Les greniers de la vallée de la Wei",
    TheWeiValleyGranariesDesc:
@@ -7096,9 +7075,6 @@ export const FR = {
    OpenTheRidgeRoadsToGrainCarts: "Ouvrir les routes des crêtes aux charrettes de grain",
    RaiseLeviesAlongTheFiveRidges: "Lever des troupes le long des Cinq Crêtes",
    TwoEnvoysInTheSouth: "Deux envoyés dans le sud",
-   TwoEnvoysInTheSouthDesc:
-      "Deux bateaux s'amarrent à notre quai la même semaine. L'un porte Lai Gong, envoyé au sud par Liu Biao pour gouverner Jiaozhou au nom de Jingzhou. L'autre apporte un édit de la cour de Cao Cao à Xu, qui confirme Shi Xie comme Général qui pacifie le Sud et lui confie la surveillance des sept commanderies. Les deux envoyés attendent dans notre salle de voir quel sceau nous lèverons le premier.",
-   AcceptTheImperialSealFromXu: "Accepter le sceau impérial de Xu",
    ReceiveLiuBiaosEnvoyInPeace: "Recevoir en paix l'envoyé de Liu Biao",
    TheHighlandRoadToZangke: "La route des hauteurs vers Zangke",
    TheHighlandRoadToZangkeDesc:
@@ -7156,8 +7132,6 @@ export const FR = {
    ProvisionTheWesternGarrisons: "Ravitailler les garnisons de l'ouest",
    RestoreTheAbandonedFarms: "Rétablir les fermes abandonnées",
    ASealForYongning: "Un sceau pour Yongning",
-   ASealForYongningDesc:
-      "Un envoyé de la cour de Cao Cao arrive avec un brevet impérial nommant Gongsun Du Général de la Puissance militaire et marquis de Yongning. Nos officiers murmurent qu'un seigneur qui gouverne Liaodong n'a guère besoin de Yongning. Nous pouvons exposer le sceau et cultiver nos liens avec la cour des Cao, ou l'enfermer à l'arsenal et veiller à nos propres défenses.",
    DisplayTheSealAndSendOurEnvoys: "Exposer le sceau et envoyer nos émissaires",
    PutTheSealAwayInTheArsenal: "Ranger le sceau à l'arsenal",
    AFootholdAcrossTheSea: "Une tête de pont de l'autre côté de la mer",
@@ -7254,10 +7228,6 @@ export const FR = {
       "Chaque ville et chaque palissade des collines tenue autrefois par Yan Baihu au nord du Qiantang répond maintenant à Shanyin. Les passeurs vont librement entre Kuaiji et Wu sans s'arrêter à des postes rivaux, portant de nouveaux registres fonciers et des lames rendues. Nos fonctionnaires demandent s'il faut d'abord inscrire les domaines pacifiés aux registres fiscaux ou enrôler dans nos levées les hommes des collines qui suivaient le Tigre blanc.",
    RegisterTheEstatesOfWuCommandery: "Enregistrer les domaines de la commanderie de Wu",
    EnrollTheSurrenderedHillLevies: "Enrôler les levées des collines qui se sont rendues",
-   ASummonsFromXu: "Une convocation de Xu",
-   ASummonsFromXuDesc:
-      "Un courrier de la cour de Cao Cao à Xu arrive à Shanyin avec une convocation impériale louant le savoir classique de Wang Lang et lui offrant une haute charge près du trône. Nos clercs notent que répondre avec courtoisie et des cadeaux assurera à Kuaiji la reconnaissance impériale ; nos capitaines répliquent qu'une invitation au nord n'est qu'une façon polie de vider notre siège et nous pressent de tenir nos défenses prêtes.",
-   HonorTheCourtAndSendEnvoysNorth: "Honorer la cour et envoyer des émissaires au nord",
    DeclineTheSummonsAndGuardKuaiji: "Décliner la convocation et garder Kuaiji",
    MastersOfTheRiverMouth: "Maîtres de l'embouchure",
    MastersOfTheRiverMouthDesc:
@@ -7372,8 +7342,6 @@ export const FR = {
    StaffYesHallsWithOurOwnClerks: "Emplir les salles de Ye de nos propres clercs",
    TurnThePlainsGarrisonsIntoOurArmy: "Faire des garnisons des plaines notre armée",
    TheSealOfAnguo: "Le sceau d'Anguo",
-   TheSealOfAnguoDesc:
-      "Un envoyé de la cour de Cao Cao arrive avec un brevet impérial nommant Zhang Yan Général qui pacifie le Nord et marquis d'Anguo, et invitant l'armée des monts Noirs à prendre place parmi les commandants réguliers de l'empire. Accepter ces honneurs assure la faveur impériale et la paix sur notre flanc sud ; refuser le brevet préserve notre liberté, mais nos capitaines préviennent que cela attirera la colère de Cao Cao.",
    AcceptCaoCaosPatentOfAnguo: "Accepter le brevet d'Anguo de Cao Cao",
    RefuseTheSealAndKeepTheHillsFree: "Refuser le sceau et garder les collines libres",
    ToTheBohaiShore: "Jusqu'au rivage de Bohai",
@@ -7396,20 +7364,11 @@ export const FR = {
       "Nommé administrateur de Henei, Zhang Yang tient Yewang et les hauts cols de Bingzhou, où réfugiés, envoyés et capitaines errants passent entre Guanzhong et les plaines de l'est. Connu pour sa main douce et sa table généreuse, notre gouverneur voit ses rivaux s'armer sur toutes les frontières. Les intendants demandent à installer les foyers déplacés sur la riche rive nord du fleuve Jaune, tandis que nos capitaines prônent le rassemblement des cavaliers de Shangdang et de Yunzhong.",
    SettleRefugeesOnTheRiverFarms: "Installer des réfugiés dans les fermes du fleuve",
    MusterTheHorsemenOfBingzhou: "Rassembler les cavaliers de Bingzhou",
-   GrainForTheWanderingCourt: "Du grain pour la cour errante",
-   GrainForTheWanderingCourtDesc:
-      "On apprend à Yewang que l'empereur Xian a fui les combats de Chang'an et franchi le fleuve Jaune en haillons, tandis que ses ministres cherchent leur nourriture le long de la route. Zhang Yang est le seigneur le plus proche ayant des greniers pleins et des routes ouvertes vers Luoyang. Marcher au sud avec du grain et des charpentiers pour escorter la cour et relever des salles parmi les ruines vaudra la faveur impériale et une reconnaissance durable ; rallier nos capitaines aux gués du fleuve nous laisse proclamer un mandat contre la poursuite de Li Jue.",
-   EscortTheCourtAndRebuildLuoyang: "Escorter la cour et reconstruire Luoyang",
-   HoldTheFordsAgainstLiJuesPursuit: "Tenir les gués contre la poursuite de Li Jue",
    TheTaihangStrongholds: "Les places fortes des Taihang",
    TheTaihangStrongholdsDesc:
       "Les palissades des monts Noirs, le long des Taihang, répondent maintenant à Yewang au lieu de piller nos vallées de l'est. Les routes de bât reliant Bingzhou à la plaine de Hebei sont ouvertes sous un seul sceau. Nos clercs apportent de nouveaux relevés des champs des hauteurs, prêts pour les registres fiscaux, tandis que nos capitaines veulent enrôler les éclaireurs qui connaissent chaque défilé de la chaîne.",
    SurveyTheHiddenMountainValleys: "Recenser les vallées cachées des montagnes",
    EnlistTheScoutsOfTheTaihang: "Enrôler les éclaireurs des Taihang",
-   DongZhaosLetterFromXu: "La lettre de Dong Zhao, de Xu",
-   DongZhaosLetterFromXuDesc:
-      "Dong Zhao, qui servit autrefois aux côtés de Zhang Yang à Henei, écrit de la cour de Cao Cao à Xu pour demander des routes ouvertes, des envois de grain et des lettres amicales, alors que la maison de l'empereur s'installe au sud du fleuve. Nos clercs soutiennent que rester fidèles à Xu vaudra des honneurs impériaux et calmera notre frontière sud ; nos officiers préviennent que laisser à Cao Cao l'autorité de la cour enferme Henei le long du fleuve Jaune.",
-   SendEnvoysAndProvisionsToXu: "Envoyer des émissaires et des vivres à Xu",
    GuardOurCrossingsOnTheYellowRiver: "Garder nos passages du fleuve Jaune",
    ADebtOfBingzhou: "Une dette de Bingzhou",
    ADebtOfBingzhouDesc:
@@ -7426,8 +7385,6 @@ export const FR = {
    ExtendYewangsOfficesAcrossTheRiver: "Étendre les bureaux de Yewang au-delà du fleuve",
    GarrisonTheSouthernRiverCrossings: "Poster des garnisons aux passages du sud",
    TheRoadBackToChangan: "La route du retour à Chang'an",
-   TheRoadBackToChanganDesc:
-      "Tous les districts occidentaux de Li Jue envoient maintenant leurs registres à l'est par Hedong et la passe de Tong, plaçant Chang'an et la vallée de la Wei sous notre sceau. Sur la route même où Zhang Yang rencontra autrefois le cortège impérial affamé, marchands et courriers officiels circulent de nouveau en sécurité. Nos ministres veulent rétablir les relais impériaux pour rehausser notre rang à la cour, tandis que nos intendants veulent garder les récoltes de la vallée pour les armées de campagne.",
    RestoreTheImperialRoadToChangan: "Rétablir la route impériale de Chang'an",
    ProvisionOurWesternFieldArmies: "Ravitailler nos armées de campagne de l'ouest",
    FromBingzhouToTheHebeiPlain: "De Bingzhou à la plaine de Hebei",
@@ -7463,8 +7420,6 @@ export const FR = {
       "Prié de recommander des hommes capables de nous conseiller dans les affaires du royaume, Xun Yu nomme son parent Xun You et un lettré plus jeune, Guo Jia. Le premier a servi à la cour impériale et connu la prison pour avoir comploté contre Dong Zhuo. Le second a déjà examiné l'avenir de Yuan Shao et trouvé peu de raisons de rester à son service.",
    InviteBothScholarsToOurCouncil: "Inviter les deux lettrés à notre conseil",
    TheCourtAtXu: "La cour à Xu",
-   TheCourtAtXuDesc:
-      "L'empereur est revenu à Luoyang, mais l'herbe pousse dans les salles d'audience et ses ministres vont aux champs cueillir des racines. Pressés par Xun Yu, nous avons offert au Fils du Ciel une demeure à Xu. Les premières charrettes d'archives du palais sont à peine arrivées que nos officiers se demandent déjà comment les seigneurs du royaume répondront à une convocation portant le sceau impérial.",
    ReceiveTheEmperorWithFullHonors: "Recevoir l'empereur avec tous les honneurs",
    ReopenTheImperialOfficesAtXu: "Rouvrir les bureaux impériaux à Xu",
    IssueCommandsInTheEmperorsName: "Donner des ordres au nom de l'empereur",
@@ -7661,8 +7616,6 @@ export const FR = {
    CharterTheMerchantsOfTheCoast: "Accorder une charte aux marchands de la côte",
    ExpandTheCoastalSettlements: "Agrandir les établissements côtiers",
    TheContinuationOfHan: "La continuation des Han",
-   TheContinuationOfHanDesc:
-      "La nouvelle de l'abdication de l'empereur a atteint Chengdu. Certains de nos officiers ont pris le deuil, croyant que la maison Han a péri. Les lettrés de notre cour affirment que tant qu'un descendant de l'empereur Jing garde la loyauté du peuple, la succession n'est pas rompue. À l'autel au sud de la ville, les ministres assemblés nous demandent de préserver les temples ancestraux et de poursuivre les sacrifices des empereurs Han.",
    ProclaimTheContinuationOfHan: "Proclamer la continuation des Han",
    HonorTheAncestorsWithoutANewTitle: "Honorer les ancêtres sans nouveau titre",
    AnnounceTheDynastyOfWu: "Annoncer la dynastie de Wu",
@@ -7687,4 +7640,53 @@ export const FR = {
    TKGovernor: "Gouverneur",
    AdoptASon: "Adopt a Son",
    OurLeaderIsMarried: "Our leader is married",
+   $1ControlsTheImperialCourt: "$1 controls the Imperial Court",
+   $1Eliminated$2AndTookControlOfTheImperialCourt: "<Province>$1</Province> eliminated <Province>$2</Province> and took control of the Imperial Court",
+   OfferingTheEmperorAHomeAtXuDesc:
+      "The imperial court is now in our hands, but its ministers are hungry and its halls are in disrepair. At Xun Yu's urging we have offered the Son of Heaven a home at Xu. The first carts bearing the palace archives have scarcely arrived when our officers begin to consider how the lords of the realm will answer a summons bearing the imperial seal.",
+   SilverForTheCourtInOurCareDesc:
+      "Our borders have grown and the emperor lives under our protection, but court officials still regard us as heirs to Dong Zhuo's military regime. A generous subsidy for the palace would give weight to our professions of loyalty to the Han. Others urge us to spend that silver on experienced officials who can earn respect through orderly government.",
+   FundTheCourtInOurCare: "Fund the court in our care",
+   GrainForTheStarvingCourt: "Grain for the Starving Court",
+   GrainForTheStarvingCourtDesc:
+      "Word reaches Yewang that famine grips the court under Li Jue's control. Emperor Xian goes in rags while his ministers forage for food. Zhang Yang is the nearest lord with full granaries. Sending grain carts to the palace will earn imperial favor and lasting goodwill, while rallying our captains along the river fords lets us proclaim a mandate against Li Jue.",
+   SendGrainToTheCourt: "Send grain to the court",
+   HoldTheFordsAgainstLiJue: "Hold the fords against Li Jue",
+   DongZhaosLetter: "Dong Zhao's Letter",
+   DongZhaosLetterDesc:
+      "Dong Zhao, who once served beside Zhang Yang in Henei, writes on Cao Cao's behalf. He asks us to open our roads to Cao Cao's envoys, provision them on their way to the imperial court, and keep up friendly letters. Our clerks argue that helping them will bring imperial honors and quiet our southern border; our officers warn that Cao Cao's growing influence will leave Henei hemmed in along the Yellow River.",
+   OpenOurRoadsToCaoCaosEnvoys: "Open our roads to Cao Cao's envoys",
+   TheWesternRoadIsSafeAgainDesc:
+      "All of Li Jue's western districts now send their registers east through Hedong and Tong Pass, placing Chang'an and the Wei valley under our seal. Along a road long haunted by deserters and hungry refugees, merchants and official couriers move in safety again. Our ministers ask to restore the imperial post stations to raise our standing at court, while our quartermasters want the captured Wei valley harvests stocked for the field armies.",
+   SendOurSonToCaoCao: "Send our son to Cao Cao",
+   DongChengsSecretEdictDesc:
+      "Dong Cheng has smuggled a strip of silk out of the palace, hidden in a girdle the emperor gave him. It bears a secret order naming Cao Cao a traitor to the Han. A second sheet carries the names of those sworn to act. Dong Cheng lays a brush before us. Once our name is there, we can take the field in the emperor's cause.",
+   CaoCaosSummons: "Cao Cao's Summons",
+   CaoCaosSummonsDesc: "A summons from Cao Cao reaches us in Liang. Huang Kui has offered to help us act against him, but if Cao Cao learns of the plot, our lord will pay with his life and Ma Chao must carry on our cause. To refuse the summons before our assembled officers would put our own authority in doubt.",
+   AnswerTheSummonsAndEntrustLiangToOurHeir: "Answer the summons and entrust Liang to our heir",
+   RefuseToSendOurLordToCaoCao: "Refuse to send our lord to Cao Cao",
+   TheThroneOfHanFaltersDesc:
+      "Across the realm, warlords invoke the Han throne but no longer obey it. Some among our officers already speak of the house of Han as though it had perished. The scholars of our court insist that so long as a descendant of Emperor Jing commands the loyalty of the people, the succession remains unbroken. At the altar south of Chengdu, the assembled ministers petition us to preserve the ancestral temples and carry on the sacrifices of the Han emperors.",
+   ControlledBy: "Controlled By",
+   CourtControlDesc$1$2$3$1: "$1, who controls the Imperial Court, gains $2 $3 each year. Control passes to whoever eliminates $1.",
+   XingZhenOffersTheTitleKingOfWuDesc:
+      "Liu Bei comes down the Yangtze at the head of a great army, sworn to avenge Guan Yu. To keep the Cao house from striking at our back, we have sent Zhao Zi north to offer our submission. Their envoy Xing Zhen now arrives to recognize our lord as King of Wu and rides through our gate without dismounting. Zhang Zhao rebukes his arrogance, and Xu Sheng weeps that Wu should bow to anyone.",
+   BowToTheCaoHouseAndAcceptTheTitle: "Bow to the Cao house and accept the title",
+   SendXingZhenBackNorth: "Send Xing Zhen back north",
+   DengZhiFacesTheCauldronDesc:
+      "Deng Zhi arrives from Shu to restore the alliance broken over Jing. To test his nerve, we set a great cauldron of oil boiling in our hall and line the steps with armed men. Deng Zhi only laughs and offers to leap in himself, if Wu has so little use for an honest envoy. With the Cao house threatening both our courts, we can renew our ties with Shu or devote our attention to the frontier garrison.",
+   AnEdictRecognizesOurConquestsDesc:
+      "Our banners fly over Wu, Kuaiji, and Lujiang, and Hua Xin has opened the gates of Yuzhang. The lords of the realm can no longer dismiss our house as a band of adventurers. An imperial edict now recognizes our conquests and names our lord General Who Smites Rebels. We can seek honors for the officers who won these lands or confirmation for the officials who now govern them.",
+   CaoCaoOffersGongsunDuASealDesc:
+      "An envoy from Cao Cao arrives with a newly cut seal and a proposal that Gongsun Du be styled General of Military Might and Marquis of Yongning. Our officers mutter that a lord who rules Liaodong has little need of Yongning. We can display the seal and cultivate ties with Cao Cao, or lock it away in the arsenal and see to our own defenses.",
+   CaoCaoOffersZhangYanAPatentDesc:
+      "An envoy from Cao Cao arrives with a patent and seal, proposing that Zhang Yan be styled General Who Pacifies the North and Marquis of Anguo and that the Black Mountain host take its place among the empire's regular commanders. Accepting will raise our standing at court and keep our southern flank at peace; turning the patent away preserves our freedom, though our captains warn it will invite Cao Cao's wrath.",
+   CaoCaoSummonsWangLangDesc:
+      "A courier arrives at Shanyin with a summons from Cao Cao. It praises Wang Lang's classical learning and invites him north to advise on the affairs of the realm. Our clerks note that answering with courtesy and gifts will raise Kuaiji's standing at court; our captains reply that an invitation north is only a polite way of emptying our seat and urge us to keep our defenses ready.",
+   AnswerWithCourtesyAndSendOurEnvoys: "Answer with courtesy and send our envoys",
+   EnvoysFromLiuBiaoAndCaoCaoDesc:
+      "Two boats tie up at our river quay in the same week. One carries Lai Gong, sent south by Liu Biao to govern Jiaozhou in Jingzhou's name. The other brings an envoy from Cao Cao with a seal, proposing that Shi Xie be styled General Who Pacifies the South and oversee all seven commanderies. Both envoys wait in our hall to see which seal we raise first.",
+   AcceptTheSealFromCaoCao: "Accept the seal from Cao Cao",
+   ZhongYaoAsksForASonOfHanSuiDesc:
+      "A courier from Zhong Yao arrives with a polite letter written on Cao Cao's behalf. He urges us to end our quarrels in Liang and send one of Han Sui's sons to serve under Cao Cao as a token of good faith. In return, Cao Cao will publicly praise our loyalty. Our senior captains warn that once a son sits behind Cao Cao's walls, our spears will never be wholly our own.",
 };

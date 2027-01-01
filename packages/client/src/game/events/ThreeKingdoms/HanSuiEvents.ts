@@ -58,7 +58,7 @@ export const HanSuiEvents = {
    },
    HanSuiEvent3: {
       name: () => $t(L.ZhongYaosLetter),
-      desc: () => $t(L.ZhongYaosLetterDesc),
+      desc: () => $t(L.ZhongYaoAsksForASonOfHanSuiDesc),
       image: EventImage.TKCouncilDeliberation,
       condition: {
          province: new Set(["HanSui"]),
@@ -71,7 +71,7 @@ export const HanSuiEvents = {
       },
       buttons: [
          {
-            label: () => $t(L.SendOurSonToTheCourtAtXu),
+            label: () => $t(L.SendOurSonToCaoCao),
             resources: { consulPoint: 2, diplomatic: 50 },
             attitudes: { CaoCao: { type: "add", value: 30, duration: 60 } },
          },

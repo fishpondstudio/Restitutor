@@ -3,6 +3,7 @@ import { GreatWork } from "../../definitions/GreatWork";
 import { Province } from "../../definitions/Province";
 import type { ConditionChecks } from "../../logic/Calculation";
 import { tkCharacterSuccessionEffect } from "../../logic/GovernorLogic";
+import { controlsImperialCourtChecks } from "../../logic/ImperialCourtLogic";
 import {
    isCoreTileChecks,
    minCoreTileChecks,
@@ -112,12 +113,13 @@ export const CaoCaoEvents = {
    },
    CaoCaoEvent5: {
       name: () => $t(L.TheCourtAtXu),
-      desc: () => $t(L.TheCourtAtXuDesc),
+      desc: () => $t(L.OfferingTheEmperorAHomeAtXuDesc),
       image: EventImage.TKCourtAtXu,
       condition: {
          province: new Set(["CaoCao"]),
          year: [196, Number.POSITIVE_INFINITY],
          conditions: function* (province, save): ConditionChecks {
+            yield* controlsImperialCourtChecks(province, save);
             yield* tkCharacterAffiliationChecks("XunYu", province, save);
             yield* tkCharacterAliveChecks("XunYu", save);
             yield* victoryCountChecks(3, province, save);
@@ -768,6 +770,7 @@ export const CaoCaoEvents = {
             KongRong: Number.POSITIVE_INFINITY,
          },
          conditions: function* (province, save): ConditionChecks {
+            yield* controlsImperialCourtChecks(province, save);
             yield* minGovernmentTierChecks("Tier3", province, save);
             yield* requireProvinceNameOverrideNotEqualChecks(province, "EmpireOfChina", save);
          },

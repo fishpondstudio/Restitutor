@@ -77,7 +77,7 @@ export const GongsunDuEvents = {
    },
    GongsunDuEvent4: {
       name: () => $t(L.ASealForYongning),
-      desc: () => $t(L.ASealForYongningDesc),
+      desc: () => $t(L.CaoCaoOffersGongsunDuASealDesc),
       image: EventImage.TKGongsunDuYongning,
       condition: {
          province: new Set(["GongsunDu"]),

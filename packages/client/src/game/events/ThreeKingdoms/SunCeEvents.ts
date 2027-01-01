@@ -154,7 +154,7 @@ export const SunCeEvents = {
    },
    SunCeEvent6: {
       name: () => $t(L.GeneralWhoSmitesRebels),
-      desc: () => $t(L.GeneralWhoSmitesRebelsDesc),
+      desc: () => $t(L.AnEdictRecognizesOurConquestsDesc),
       image: EventImage.TKPublicProclamation,
       condition: {
          province: new Set(["SunCe"]),
@@ -392,7 +392,7 @@ export const SunCeEvents = {
    },
    SunCeEvent16: {
       name: () => $t(L.TheKingOfWu),
-      desc: () => $t(L.TheKingOfWuDesc),
+      desc: () => $t(L.XingZhenOffersTheTitleKingOfWuDesc),
       image: EventImage.TKRegionalAssembly,
       achievement: "ThreeKingdomsWu",
       condition: {
@@ -407,12 +407,12 @@ export const SunCeEvents = {
       },
       buttons: [
          {
-            label: () => $t(L.BowToWeiAndReceiveThePatent),
+            label: () => $t(L.BowToTheCaoHouseAndAcceptTheTitle),
             modifiers: { Prestige: { type: "multiply", value: 0.15, duration: 36 } },
             attitudes: { CaoCao: { type: "add", value: 20, duration: 36 } },
          },
          {
-            label: () => $t(L.SendXingZhenBackToLuoyang),
+            label: () => $t(L.SendXingZhenBackNorth),
             resources: { mandate: 1 },
             attitudes: { CaoCao: { type: "add", value: -20, duration: 36 } },
          },
@@ -445,7 +445,7 @@ export const SunCeEvents = {
    },
    SunCeEvent18: {
       name: () => $t(L.DengZhiComesFromShu),
-      desc: () => $t(L.DengZhiComesFromShuDesc),
+      desc: () => $t(L.DengZhiFacesTheCauldronDesc),
       image: EventImage.TKAllianceGathering,
       condition: {
          province: new Set(["SunCe"]),
