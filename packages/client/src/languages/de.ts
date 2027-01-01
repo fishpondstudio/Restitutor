@@ -6144,11 +6144,8 @@ export const DE = {
    DispatchRoyalEnvoysAcrossTheRealm: "Königliche Gesandte durch das Reich schicken",
    OrganizeOurRoyalMilitaryCommands: "Unsere königlichen Militärkommandos ordnen",
    TheThroneOfAnEmperor: "Der Thron eines Kaisers",
-   TheThroneOfAnEmperorDesc:
-      "Zweihundert Bezirke erwarten Ordnung von unserer Hauptstadt, und selbst ein Königstitel erscheint klein angesichts der Länder unter unserem Banner. Minister, Gelehrte und Generäle versammeln sich vor dem Altar und legen Denkschriften und glückverheißende Omen vor, die uns zur Kaiserwürde aufrufen. Eine neue Ära wird verkündet, der Kaiserhof den besten Talenten des Reiches geöffnet; unsere ersten Erlasse werden den Kurs des Reiches bestimmen.",
    ExpandTheImperialMinistries: "Die kaiserlichen Ministerien erweitern",
    ReformTheEmpiresLandTaxRegisters: "Die Grundsteuerregister des Reiches reformieren",
-   EnrichTheLandsOfOurNewEmpire: "Die Länder unseres neuen Reiches bereichern",
    AnEmpireInTheMaking: "Ein Reich entsteht",
    AnEmpireInTheMakingDesc: "Unsere Herrschaft erstreckt sich über dreihundert Bezirke mit sehr unterschiedlichen Bräuchen und Bedürfnissen. Was als regionales Unternehmen begann, hat die Ausmaße eines Reiches angenommen. Wir müssen diese Länder verbinden, ohne die Regierung zu erschöpfen, die sie zusammenhält.",
    GovernThroughRegionalCapitals: "Durch regionale Hauptstädte regieren",
@@ -7538,9 +7535,6 @@ export const DE = {
    TheLastInstructionsOfCaoCaoDesc:
       "Die Kopfschmerzen sind zurückgekehrt. Hua Tuo, der Arzt, den Cao Cao eines Anschlags auf sein Leben verdächtigte, ist im Gefängnis gestorben. Nun ruft Cao Cao seine Offiziere ans Krankenbett. Die Soldaten sollen auf ihren Posten bleiben, die Ämter ihre Arbeit fortsetzen, und kein Schatz soll ihm ins Grab gelegt werden. Die Heere und Gelehrten, die er ein Leben lang um sich geschart hat, unterstehen nun Cao Pi.",
    EntrustTheGovernmentToCaoPi: "Cao Pi die Regierung anvertrauen",
-   TheAbdicationOfEmperorXian: "Die Abdankung Kaiser Xians",
-   TheAbdicationOfEmperorXianDesc:
-      "Dreimal hat der Kaiser angeboten, uns den Thron zu überlassen, dreimal hat unser Hof abgelehnt. Nun werden das kaiserliche Siegel und die Amtsschnüre vor die am Abdankungsaltar versammelten Minister getragen. Die Sterndeuter haben einen glückverheißenden Tag für die Ausrufung von Wei gewählt. Nur der kaiserliche Sekretär hält den Pinsel noch über der Seide und wartet auf unsere Antwort.",
    ProclaimTheDynastyOfWei: "Die Wei-Dynastie ausrufen",
    DeclineTheSealAndReformOurCourt: "Das Siegel ablehnen und unseren Hof reformieren",
    TheSonsOfSimaYi: "Die Söhne Sima Yis",
@@ -7660,7 +7654,6 @@ export const DE = {
    TheThroneOfHanFaltersDesc:
       "Im ganzen Reich berufen sich Kriegsherren auf den Thron der Han, gehorchen ihm aber nicht mehr. Einige unserer Offiziere sprechen vom Haus Han bereits, als wäre es erloschen. Die Gelehrten an unserem Hof beharren darauf, dass die Thronfolge ungebrochen ist, solange das Volk einem Nachfahren Kaiser Jings die Treue hält. Am Altar südlich von Chengdu bitten uns die versammelten Minister, die Ahnentempel zu bewahren und die Opfer für die Han-Kaiser fortzuführen.",
    ControlledBy: "Kontrolliert von",
-   CourtControlDesc$1$2$3$1: "$1 kontrolliert den Kaiserhof und erhält jedes Jahr $2 $3. Die Kontrolle geht an denjenigen über, der $1 beseitigt.",
    XingZhenOffersTheTitleKingOfWuDesc:
       "Liu Bei zieht mit einem großen Heer den Jangtse hinab, um Guan Yu zu rächen. Damit uns das Haus Cao nicht in den Rücken fällt, haben wir Zhao Zi nach Norden geschickt und unsere Unterwerfung angeboten. Nun trifft Xing Zhen als Gesandter des Hauses Cao ein, um unseren Herrn als König von Wu anzuerkennen, und reitet durchs Tor, ohne abzusteigen. Zhang Zhao rügt seinen Hochmut, und Xu Sheng weint darüber, dass Wu sich überhaupt beugen muss.",
    BowToTheCaoHouseAndAcceptTheTitle: "Uns dem Haus Cao beugen und den Titel annehmen",
@@ -7681,4 +7674,15 @@ export const DE = {
    AcceptTheSealFromCaoCao: "Das Siegel von Cao Cao annehmen",
    ZhongYaoAsksForASonOfHanSuiDesc:
       "Ein Bote Zhong Yaos überbringt einen höflichen Brief, verfasst in Cao Caos Auftrag. Wir sollen die Fehden in Liang beenden und als Zeichen unseres guten Willens einen von Han Suis Söhnen in Cao Caos Dienst schicken. Im Gegenzug will Cao Cao unsere Treue öffentlich rühmen. Unsere erfahrenen Hauptleute warnen: Sitzt erst ein Sohn hinter Cao Caos Mauern, werden wir nie wieder allein über unsere Speere gebieten.",
+   TheFoundingOfWei: "Die Gründung von Wei",
+   TheFoundingOfWeiDesc:
+      "Von Hebei bis zum Huai-Fluss sind die Fürsten gefallen, die einst um das Reich stritten, und unsere Minister sprechen von den Han wie von einer vergangenen Dynastie. Ein Altar ist errichtet, und das Siegel und die Amtsschnüre werden davor gebracht. Die Sterndeuter haben einen glückverheißenden Tag für die Ausrufung von Wei gewählt. Nur der Sekretär hält den Pinsel noch über der Seide und wartet auf unsere Antwort.",
+   NoTitleButEmperorBefitsOurLandsDesc:
+      "Zweihundert Bezirke erwarten nun Ordnung von unserer Hauptstadt, und kein Titel außer dem des Kaisers wird den Ländern unter unserem Banner gerecht. Minister, Gelehrte und Generäle versammeln sich vor dem Altar und legen Denkschriften und glückverheißende Omen vor. Mit einem Kaiserhof, der den besten Talenten des Reiches offensteht, werden unsere Erlasse den Kurs des Reiches bestimmen.",
+   TheHanEmperorYieldedTheThroneTo$1: "Der Han-Kaiser hat <Province>$1</Province> den Thron überlassen",
+   OurOwnCourtGrants$1$2EachYear: "Unser eigener Hof gewährt jedes Jahr $1 $2",
+   OurCourt: "Unser Hof",
+   TheHanCourtHasAbdicated: "Der Han-Hof hat abgedankt",
+   HanCourtControlDesc$1$2$3$1: "$1 kontrolliert den Kaiserhof und erhält jedes Jahr $2 $3. Die Kontrolle geht an denjenigen über, der $1 beseitigt. Gerät der Hof jedoch in die Hand eines Kaisers, dankt der Han-Hof ab.",
+   EnrichTheLandsOfOurEmpire: "Die Länder unseres Reiches bereichern",
 };

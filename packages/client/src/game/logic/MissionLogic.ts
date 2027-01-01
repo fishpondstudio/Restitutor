@@ -28,7 +28,7 @@ import {
 import type { ConditionChecks } from "./Calculation";
 import { cleanUpProvince } from "./CleanupProvince";
 import { getMarriageAlliance, getRelation } from "./DiplomacyLogic";
-import { transferCourtControl } from "./ImperialCourtLogic";
+import { abdicateHanCourt, transferCourtControl } from "./ImperialCourtLogic";
 import { getApostolicSeeTiles, getCulturePercentage } from "./InternalAffairsLogic";
 import {
    addProvinceStat,
@@ -145,6 +145,9 @@ export function changeGovernmentTierEffect(tier: GovernmentTier): ICustomEffect 
          const state = save.state.provinces[province];
          if (state && GovernmentTier[tier].slots > GovernmentTier[state.tier].slots) {
             state.tier = tier;
+            if (tier === "Tier4" && save.state.courtController === province) {
+               abdicateHanCourt(province, save);
+            }
          }
       },
    };

@@ -154,7 +154,7 @@ export const ThreeKingdomsMissionEvents = {
    },
    TKMissionEvent6: {
       name: () => $t(L.TheThroneOfAnEmperor),
-      desc: () => $t(L.TheThroneOfAnEmperorDesc),
+      desc: () => $t(L.NoTitleButEmperorBefitsOurLandsDesc),
       achievement: "ThreeKingdomsEmperor",
       image: EventImage.TKRegionalAdministration,
       condition: {
@@ -179,7 +179,7 @@ export const ThreeKingdomsMissionEvents = {
             custom: [changeGovernmentTierEffect("Tier4")],
          },
          {
-            label: () => $t(L.EnrichTheLandsOfOurNewEmpire),
+            label: () => $t(L.EnrichTheLandsOfOurEmpire),
             modifiers: {
                GoverningCapacity: { type: "add", value: 100 },
                TileOutput: { type: "multiply", value: 0.1 },

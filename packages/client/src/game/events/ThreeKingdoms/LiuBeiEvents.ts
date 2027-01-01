@@ -2,6 +2,7 @@ import { $t, L } from "../../../utils/i18n";
 import { Province } from "../../definitions/Province";
 import type { ConditionChecks } from "../../logic/Calculation";
 import {
+   changeGovernmentTierEffect,
    isCoreTileChecks,
    minCoreTileChecks,
    minGovernmentTierChecks,
@@ -443,7 +444,7 @@ export const LiuBeiEvents = {
       buttons: [
          {
             label: () => $t(L.ProclaimTheContinuationOfHan),
-            custom: [setProvinceNameOverrideEffect("Han")],
+            custom: [setProvinceNameOverrideEffect("Han"), changeGovernmentTierEffect("Tier4")],
             modifiers: { GoverningCapacity: { type: "add", value: 100 } },
          },
          {

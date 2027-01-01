@@ -65,7 +65,8 @@ export class GameState {
       consulCandidates: [],
       votes: new Map(),
    };
-   courtController: Province | null = null;
+   // `undefined` means not set up yet, `null` means the Han court has abdicated
+   courtController: Province | null | undefined = undefined;
    completedTutorials: Set<Tutorial> = new Set();
    tiles: Map<Tile, ITileData> = new Map();
    wars: IWar[] = [];

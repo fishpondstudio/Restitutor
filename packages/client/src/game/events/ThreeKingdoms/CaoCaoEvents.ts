@@ -5,6 +5,7 @@ import type { ConditionChecks } from "../../logic/Calculation";
 import { tkCharacterSuccessionEffect } from "../../logic/GovernorLogic";
 import { controlsImperialCourtChecks } from "../../logic/ImperialCourtLogic";
 import {
+   changeGovernmentTierEffect,
    isCoreTileChecks,
    minCoreTileChecks,
    minGovernmentTierChecks,
@@ -755,8 +756,8 @@ export const CaoCaoEvents = {
       ],
    },
    CaoCaoEvent28: {
-      name: () => $t(L.TheAbdicationOfEmperorXian),
-      desc: () => $t(L.TheAbdicationOfEmperorXianDesc),
+      name: () => $t(L.TheFoundingOfWei),
+      desc: () => $t(L.TheFoundingOfWeiDesc),
       image: EventImage.TKAbdicationAltar,
       achievement: "ThreeKingdomsWei",
       condition: {
@@ -770,7 +771,6 @@ export const CaoCaoEvents = {
             KongRong: Number.POSITIVE_INFINITY,
          },
          conditions: function* (province, save): ConditionChecks {
-            yield* controlsImperialCourtChecks(province, save);
             yield* minGovernmentTierChecks("Tier3", province, save);
             yield* requireProvinceNameOverrideNotEqualChecks(province, "EmpireOfChina", save);
          },
@@ -779,7 +779,7 @@ export const CaoCaoEvents = {
          {
             label: () => $t(L.ProclaimTheDynastyOfWei),
             modifiers: { GoverningCapacity: { type: "add", value: 100 } },
-            custom: [setProvinceNameOverrideEffect("Wei")],
+            custom: [setProvinceNameOverrideEffect("Wei"), changeGovernmentTierEffect("Tier4")],
          },
          {
             label: () => $t(L.DeclineTheSealAndReformOurCourt),

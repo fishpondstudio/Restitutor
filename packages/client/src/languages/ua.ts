@@ -6040,11 +6040,8 @@ export const UA = {
    DispatchRoyalEnvoysAcrossTheRealm: "Розіслати посланців вана по всьому краю",
    OrganizeOurRoyalMilitaryCommands: "Упорядкувати військове командування вана",
    TheThroneOfAnEmperor: "Трон імператора",
-   TheThroneOfAnEmperorDesc:
-      "Дві сотні округ тепер чекають ладу від нашої столиці, і навіть титул вана видається замалим супроти земель під нашим стягом. Міністри, вчені й полководці збираються перед вівтарем, підносячи доповідні записки та щасливі знамення, що закликають нас зійти на трон як імператор. Щойно буде проголошено нову еру, а імператорський двір відчинить двері найкращим талантам краю, наші перші укази визначать шлях імперії.",
    ExpandTheImperialMinistries: "Розширити імператорські міністерства",
    ReformTheEmpiresLandTaxRegisters: "Реформувати реєстри земельного податку імперії",
-   EnrichTheLandsOfOurNewEmpire: "Збагатити землі нашої нової імперії",
    AnEmpireInTheMaking: "Імперія, що постає",
    AnEmpireInTheMakingDesc: "Наша влада простягається понад три сотні округ, охоплюючи громади з вельми різними звичаями й потребами. Те, що починалося як справа одного краю, набуло розмаху імперії. Ми мусимо зв'язати ці землі воєдино, не виснаживши уряд, що їх тримає.",
    GovernThroughRegionalCapitals: "Правити через крайові столиці",
@@ -7384,9 +7381,6 @@ export const UA = {
    TheLastInstructionsOfCaoCaoDesc:
       "Головні болі повернулися. Хуа То, лікар, якого Цао Цао підозрював у замаху на своє життя, помер у в'язниці. Тепер Цао Цао скликає урядників до свого ложа. Воїни мають лишатися на своїх постах, управи — бути відчиненими, і жодних скарбів не слід ховати разом із ним. Війська й учені, яких він збирав усе життя, тепер коряться Цао Пі.",
    EntrustTheGovernmentToCaoPi: "Доручити правління Цао Пі",
-   TheAbdicationOfEmperorXian: "Зречення імператора Сяня",
-   TheAbdicationOfEmperorXianDesc:
-      "Тричі імператор пропонував зректися престолу, і тричі наш двір відмовлявся його прийняти. Тепер імператорську печатку й шнури влади виносять перед зібраних міністрів до вівтаря зречення. Звіздарі обрали щасливий день для проголошення Вей. Лише імператорський секретар досі тримає пензель над шовком, чекаючи нашої відповіді.",
    ProclaimTheDynastyOfWei: "Проголосити династію Вей",
    DeclineTheSealAndReformOurCourt: "Відмовитися від печатки й перебудувати наш двір",
    TheSonsOfSimaYi: "Сини Сима І",
@@ -7501,7 +7495,6 @@ export const UA = {
    TheThroneOfHanFaltersDesc:
       "Across the realm, warlords invoke the Han throne but no longer obey it. Some among our officers already speak of the house of Han as though it had perished. The scholars of our court insist that so long as a descendant of Emperor Jing commands the loyalty of the people, the succession remains unbroken. At the altar south of Chengdu, the assembled ministers petition us to preserve the ancestral temples and carry on the sacrifices of the Han emperors.",
    ControlledBy: "Controlled By",
-   CourtControlDesc$1$2$3$1: "$1, who controls the Imperial Court, gains $2 $3 each year. Control passes to whoever eliminates $1.",
    XingZhenOffersTheTitleKingOfWuDesc:
       "Liu Bei comes down the Yangtze at the head of a great army, sworn to avenge Guan Yu. To keep the Cao house from striking at our back, we have sent Zhao Zi north to offer our submission. Their envoy Xing Zhen now arrives to recognize our lord as King of Wu and rides through our gate without dismounting. Zhang Zhao rebukes his arrogance, and Xu Sheng weeps that Wu should bow to anyone.",
    BowToTheCaoHouseAndAcceptTheTitle: "Bow to the Cao house and accept the title",
@@ -7522,4 +7515,15 @@ export const UA = {
    AcceptTheSealFromCaoCao: "Accept the seal from Cao Cao",
    ZhongYaoAsksForASonOfHanSuiDesc:
       "A courier from Zhong Yao arrives with a polite letter written on Cao Cao's behalf. He urges us to end our quarrels in Liang and send one of Han Sui's sons to serve under Cao Cao as a token of good faith. In return, Cao Cao will publicly praise our loyalty. Our senior captains warn that once a son sits behind Cao Cao's walls, our spears will never be wholly our own.",
+   TheFoundingOfWei: "The Founding of Wei",
+   TheFoundingOfWeiDesc:
+      "From Hebei to the Huai River, the lords who once contested the realm have fallen, and our ministers speak of the Han as a dynasty already past. An altar has been raised, and the seal and cords of office are brought before it. The astrologers have chosen an auspicious day for the proclamation of Wei. Only the secretary still holds his brush above the silk, waiting for our answer.",
+   NoTitleButEmperorBefitsOurLandsDesc:
+      "Two hundred districts now look to our capital for order, and no title but Emperor befits the lands beneath our banner. Ministers, scholars, and generals gather before the altar, presenting memorials and auspicious omens. With an imperial court open to the realm's finest talents, our edicts shall set the course of the empire.",
+   TheHanEmperorYieldedTheThroneTo$1: "The Han emperor yielded the throne to <Province>$1</Province>",
+   OurOwnCourtGrants$1$2EachYear: "Our own court grants $1 $2 each year",
+   OurCourt: "Our Court",
+   TheHanCourtHasAbdicated: "The Han court has abdicated",
+   HanCourtControlDesc$1$2$3$1: "$1, who controls the Imperial Court, gains $2 $3 each year. Control passes to whoever eliminates $1, but if an emperor comes to hold the court, the Han court abdicates.",
+   EnrichTheLandsOfOurEmpire: "Enrich the lands of our empire",
 };

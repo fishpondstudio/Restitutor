@@ -16,7 +16,7 @@ import type { SaveGame } from "../GameState";
 import { fixRelations } from "./DiplomacyLogic";
 import { getGameDate, monthToDate, tickToMonth, tickToYear } from "./GameDateTime";
 import { getScenarioGreatWorks } from "./GreatWorkLogic";
-import { tickCourtController } from "./ImperialCourtLogic";
+import { tickImperialCourt } from "./ImperialCourtLogic";
 import { getChristianityYearly, getIslamInfluenceYearly } from "./InternalAffairsLogic";
 import { getMapForegroundColor } from "./MapColor";
 import { formatPersonName } from "./NameLogic";
@@ -93,7 +93,7 @@ export function tickYear(save: SaveGame): void {
    rollTradeOffers(save);
    clearProvincePrestigeRankingCache();
    tickConsulElection(save);
-   tickCourtController(save);
+   tickImperialCourt(save);
    forEach(save.state.provinces, (province, state) => {
       if (state.religion === "Islam") {
          addProvinceResource("islam", getIslamInfluenceYearly(province, save).value, province, save);

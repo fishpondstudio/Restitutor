@@ -1,6 +1,7 @@
 import { $t, L } from "../../../utils/i18n";
 import { Province } from "../../definitions/Province";
 import type { ConditionChecks } from "../../logic/Calculation";
+import { controlsImperialCourtChecks } from "../../logic/ImperialCourtLogic";
 import { minCoreTileChecks, provinceResourceChecks, victoryCountChecks } from "../../logic/MissionLogic";
 import { tkCharacterAffiliationChecks, tkCharacterAliveChecks } from "../../logic/TKCharacterLogic";
 import { requireNoPatronsChecks, requirePeaceBetweenChecks, requireWarBetweenChecks } from "../../logic/TreatyLogic";
@@ -140,6 +141,7 @@ export const LiJueEvents = {
          province: new Set(["LiJue"]),
          year: [195, Number.POSITIVE_INFINITY],
          conditions: function* (province, save): ConditionChecks {
+            yield* controlsImperialCourtChecks(province, save);
             yield* minCoreTileChecks(Province.LiJue.tiles.length + 20, province, save);
             yield* provinceResourceChecks("gold", 1000, province, save);
          },

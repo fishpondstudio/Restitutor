@@ -14,7 +14,7 @@ import { getResourceName } from "../game/definitions/ProvinceResources";
 import { TimedActions } from "../game/definitions/TimedAction";
 import { GameStateUpdated } from "../game/Events";
 import { getRelation } from "../game/logic/DiplomacyLogic";
-import { CourtControllerFavorYearly } from "../game/logic/ImperialCourtLogic";
+import { ImperialCourtFavorYearly, isEmperor } from "../game/logic/ImperialCourtLogic";
 import { getProvinceName } from "../game/logic/ProvinceLogic";
 import { getProvinceResource } from "../game/logic/ResourceLogic";
 import { TimedActionDescComp } from "../game/logic/TimedActionDescComp";
@@ -54,6 +54,7 @@ export function ImperialCourtPage(): React.ReactNode {
          (getRelation(G.save.state.playerProvince, p, G.save)?.infiltrate.value ?? 0) > 0,
    );
    const courtController = G.save.state.courtController;
+   const hasOwnCourt = isEmperor(G.save.state.playerProvince, G.save);
    return (
       <SidebarComp title={<SidebarImageHeader image={HeaderImages.ImperialCourt} title={$t(L.ImperialCourt)} />}>
          <div className="h1 row">
@@ -68,13 +69,31 @@ export function ImperialCourtPage(): React.ReactNode {
                style={{ height: "2.1rem", margin: "-0.5rem 0" }}
             />
          </div>
-         {courtController && (
+         {hasOwnCourt && (
             <FloatingTip
                label={() =>
                   $t(
-                     L.CourtControlDesc$1$2$3$1,
+                     L.OurOwnCourtGrants$1$2EachYear,
+                     formatDelta(ImperialCourtFavorYearly),
+                     getResourceName("consulPoint", G.save.state.scenario),
+                  )
+               }
+            >
+               <div className="row m10">
+                  <div className="f1">{$t(L.OurCourt)}</div>
+                  <div>
+                     {formatDelta(ImperialCourtFavorYearly)} {getResourceName("consulPoint", G.save.state.scenario)}
+                  </div>
+               </div>
+            </FloatingTip>
+         )}
+         {!hasOwnCourt && courtController && (
+            <FloatingTip
+               label={() =>
+                  $t(
+                     L.HanCourtControlDesc$1$2$3$1,
                      getProvinceName(courtController, G.save),
-                     formatDelta(CourtControllerFavorYearly),
+                     formatDelta(ImperialCourtFavorYearly),
                      getResourceName("consulPoint", G.save.state.scenario),
                   )
                }
@@ -85,6 +104,7 @@ export function ImperialCourtPage(): React.ReactNode {
                </div>
             </FloatingTip>
          )}
+         {!hasOwnCourt && !courtController && <div className="m10 text-dimmed">{$t(L.TheHanCourtHasAbdicated)}</div>}
          <div style={Grid2} className="m10">
             <TimedActionButton timedAction="RequestFunding" />
             <TimedActionButton timedAction="CutPublicSpending" />

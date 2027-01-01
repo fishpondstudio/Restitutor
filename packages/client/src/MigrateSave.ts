@@ -44,6 +44,10 @@ export function migrateSave(save: SaveGame): void {
             }
          }
       }
+      // Proclaiming these dynasties didn't always grant the rank of Emperor.
+      if (data.nameOverride === "Wei" || data.nameOverride === "Han" || data.nameOverride === "Wu") {
+         data.tier = "Tier4";
+      }
       migrateFamily(data.governor, save.state.month);
       ensureHeir(province, save);
       const relations = getRelations(province, save);

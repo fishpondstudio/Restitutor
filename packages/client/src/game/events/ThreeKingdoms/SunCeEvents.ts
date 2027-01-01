@@ -2,6 +2,7 @@ import { $t, L } from "../../../utils/i18n";
 import type { ConditionChecks } from "../../logic/Calculation";
 import { tkCharacterSuccessionEffect } from "../../logic/GovernorLogic";
 import {
+   changeGovernmentTierEffect,
    governmentTierChecks,
    minCoreCoastalTileChecks,
    minGovernmentTierChecks,
@@ -402,7 +403,7 @@ export const SunCeEvents = {
          conditions: function* (province, save): ConditionChecks {
             yield* requirePeaceBetweenChecks(province, "CaoCao", save);
             yield* requireWarBetweenChecks(province, "LiuBei", save);
-            yield* governmentTierChecks("Tier3", province, save);
+            yield* minGovernmentTierChecks("Tier3", province, save);
          },
       },
       buttons: [
@@ -480,7 +481,7 @@ export const SunCeEvents = {
          {
             label: () => $t(L.AnnounceTheDynastyOfWu),
             modifiers: { GoverningCapacity: { type: "add", value: 100 } },
-            custom: [setProvinceNameOverrideEffect("Wu")],
+            custom: [setProvinceNameOverrideEffect("Wu"), changeGovernmentTierEffect("Tier4")],
          },
          {
             label: () => $t(L.KeepOurTitleAndExpandTheOffices),

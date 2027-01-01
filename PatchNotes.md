@@ -5,9 +5,10 @@
 - He takes your leader's family name and becomes heir if you don't already have one.
 - Your leader must be married and at least 20 years old. You can adopt once every 10 years, even if you already have sons.
 
-## Control of the Imperial Court (Three Kingdoms)
+## Han Court Control and Imperial Court (Three Kingdoms)
 
-- One warlord now controls the Imperial Court, starting with Li Jue. The controller gains +1 Imperial Favor each year.
-- Eliminate the controller to take control of the Court. Control never changes hands any other way.
-- The Imperial Court page shows who is in control, and the Chronicle records each change.
-- Cao Cao must now control the Court for "The Court at Xu" and "The Abdication of Emperor Xian". This means he also needs it to proclaim the dynasty of Wei.
+- One warlord now controls the Han court, starting with Li Jue. The controller gains +1 Imperial Favor each year.
+- Eliminate the controller to take control of the Han court. Control never passes to another warlord any other way.
+- Emperors now have their own court, which also grants +1 Imperial Favor each year. The two bonuses do not stack.
+- The Han court abdicates when its controller becomes Emperor, or when an Emperor eliminates its controller.
+- The Imperial Court page shows your own court if you are Emperor. Otherwise, it shows who controls the Han court or whether it has abdicated. The Chronicle records each change.
