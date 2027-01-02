@@ -1,4 +1,4 @@
-import { clamp, entriesOf, forEach, formatNumber, type Tile } from "@project/shared/src/utils/Helper";
+import { clamp, entriesOf, forEach, formatNumber, hasFlag, setFlag, type Tile } from "@project/shared/src/utils/Helper";
 import { type Edge, MarkerType, type Node } from "@xyflow/react";
 import { remToPx } from "../../ui/common/UIScaling";
 import {
@@ -22,7 +22,8 @@ import { Province } from "../definitions/Province";
 import type { ProvinceResources } from "../definitions/ProvinceResources";
 import { getResourceName } from "../definitions/ProvinceResources";
 import type { ProvinceStats } from "../definitions/ProvinceStats";
-import { createSaveGame, type SaveGame } from "../GameState";
+import { GameOptionFlag } from "../GameOption";
+import { createSaveGame, GameStateFlags, type SaveGame } from "../GameState";
 import { type Scenario, Scenarios } from "../scenarios/Scenarios";
 import { getTilesAnnexedAndCored } from "./ProvinceLogic";
 import { addProvinceResource, getProvinceResource, provinceResourceOf } from "./ResourceLogic";
@@ -111,6 +112,9 @@ export function rebirth(province: Province, save: SaveGame): void {
    }
    const newSave = createSaveGame({ scenario, province, language: save.options.language });
    addProvinceResource("legacy", newLegacyPoints.value, province, newSave);
+   if (!hasFlag(save.options.flag, GameOptionFlag.DisableDecisiveBattles)) {
+      newSave.state.flags = setFlag(newSave.state.flags, GameStateFlags.DecisiveBattles);
+   }
    save.state = newSave.state;
 }
 

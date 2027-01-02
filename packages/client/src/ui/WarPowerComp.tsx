@@ -55,12 +55,12 @@ export function WarChanceComp({ successChance }: { successChance: number }): Rea
          <div className="row">
             <div>
                <div>{formatPercent(successChance)}</div>
-               <div className="text-xs text-dimmed text-italic">{$t(L.SuccessfulAttack)}</div>
+               <div className="text-xs text-dimmed text-italic">{$t(L.Victory)}</div>
             </div>
             <div className="f1"></div>
             <div className="text-right">
                <div>{formatPercent(1 - successChance)}</div>
-               <div className="text-xs text-dimmed text-italic">{$t(L.RepelledAttack)}</div>
+               <div className="text-xs text-dimmed text-italic">{$t(L.Defeat)}</div>
             </div>
          </div>
       </>

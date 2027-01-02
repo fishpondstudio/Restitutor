@@ -534,7 +534,7 @@ class TimedActionDefinitions {
    };
    ForceAttack: ITimedAction = {
       name: () => $t(L.LaunchForcefulAttack),
-      desc: () => $t(L.TimedActionForceAttackDesc$1$2, "5%", "1"),
+      desc: () => $t(L.ForcefulAttackDesc$1, "5%"),
       duration: 12,
       cooldown: 24,
    };

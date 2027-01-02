@@ -63,7 +63,9 @@ export function WarModal({ war }: { war: IWar }): React.ReactNode {
    const comparison = getWarPowerComparison(war.attacker, war.coAttackers, war.defender, war.coDefenders, G.save);
    const { successChance } = comparison;
    const isWon = war.actualWarScore >= war.requiredWarScore;
-   const estimatedTimeLeft = getWarEstimatedTime(war.requiredWarScore - war.actualWarScore, successChance);
+   const estimatedTimeLeft = isWon
+      ? 0
+      : getWarEstimatedTime(war.requiredWarScore - war.actualWarScore, successChance, G.save);
    const forceAttack = getTimedActionTimeLeft("ForceAttack", war.attacker, G.save);
    return (
       <ModalComp
@@ -104,7 +106,7 @@ export function WarModal({ war }: { war: IWar }): React.ReactNode {
                <div className="f1">{$t(L.LengthOfTheWarEstTimeLeft)}</div>
                <div>
                   {formatNumber(war.log.length)}/
-                  {successChance <= 0.5 ? (
+                  {!isWon && successChance <= 0.5 ? (
                      <span className="text-red">{$t(L.Never)}</span>
                   ) : (
                      $t(L.$1Months, formatNumber(estimatedTimeLeft))
@@ -124,7 +126,7 @@ export function WarModal({ war }: { war: IWar }): React.ReactNode {
             </div>
          )}
          {war.attacker === G.save.state.playerProvince && !isWon && successChance <= 0.5 && (
-            <div className="mx10 my5 text-red">{$t(L.WarIsNotExpectedToWin)}</div>
+            <div className="mx10 my5 text-red">{$t(L.WeAreNotExpectedToWin$1, "50%")}</div>
          )}
          {war.attacker === G.save.state.playerProvince && !isWon && isWarStalled(war, G.save) && (
             <div className="mx10 my5 text-yellow">{$t(L.WarIsStalledDueToInsufficientMilitaryPoints)}</div>
@@ -154,7 +156,7 @@ export function WarModal({ war }: { war: IWar }): React.ReactNode {
                                  label={() => (
                                     <>
                                        <div className="m10">
-                                          {$t(L.WarMonthlyAttackExplanation$1$2, "3", formatPercent(log.successChance))}
+                                          {$t(L.WarMonthlyAttacks$1$2, "3", formatPercent(log.successChance))}
                                        </div>
                                        <div className="m10" style={Grid3}>
                                           {log.rolls.map((roll, i) => {

@@ -1,6 +1,7 @@
 import {
    clamp,
    formatNumber,
+   hasFlag,
    pointToTile,
    type Tile,
    tileToPoint,
@@ -14,7 +15,7 @@ import type { Province } from "../definitions/Province";
 import { hasProvinceUpgrade, ProvinceUpgrades } from "../definitions/ProvinceUpgrades";
 import { getBorderingProvinces } from "../definitions/Tile";
 import { getTileName } from "../definitions/TileName";
-import type { SaveGame } from "../GameState";
+import { GameStateFlags, type SaveGame } from "../GameState";
 import { MapGrid } from "../MapGrid";
 import { type ArmyUnitPowers, ArmyUnits, getArmyUnitPowers, getWarPower, type IWarPowerBreakdown } from "./ArmyLogic";
 import { type ConditionChecks, toConditions } from "./Calculation";
@@ -74,8 +75,10 @@ export interface IWarLog {
 }
 
 export const WarResult = {
-   Success: { name: () => $t(L.Success), score: 1, color: 0x288a51 },
-   Repelled: { name: () => $t(L.Repelled), score: -1, color: 0xc0392b },
+   DecisiveVictory: { name: () => $t(L.DecisiveVictory), score: 2, color: 0x288a51 },
+   Success: { name: () => $t(L.Victory), score: 1, color: 0x288a51 },
+   Repelled: { name: () => $t(L.Defeat), score: -1, color: 0xc0392b },
+   CrushingDefeat: { name: () => $t(L.CrushingDefeat), score: -2, color: 0xc0392b },
    Stalled: { name: () => $t(L.Stalled), score: 0, color: 0x34495e },
 } as const;
 
@@ -567,8 +570,25 @@ export function isDefending(war: IWar, province: Province): boolean {
    return war.defender === province || war.coDefenders.has(province);
 }
 
-export function getWarEstimatedTime(warScore: number, successChance: number): number {
+export function getWarResult(rolls: number[], successChance: number, save: SaveGame): WarResult {
+   const wins = rolls.filter((roll) => roll < successChance).length;
+   if (hasFlag(save.state.flags, GameStateFlags.DecisiveBattles)) {
+      if (wins === rolls.length) {
+         return "DecisiveVictory";
+      }
+      if (wins === 0) {
+         return "CrushingDefeat";
+      }
+   }
+   return wins >= Math.ceil(rolls.length / 2) ? "Success" : "Repelled";
+}
+
+export function getWarEstimatedTime(warScore: number, successChance: number, save: SaveGame): number {
    const p = successChance;
+   if (hasFlag(save.state.flags, GameStateFlags.DecisiveBattles)) {
+      const q = 1 - p;
+      return Math.ceil(warScore / ((p - q) * (2 + p * q)));
+   }
    const eSuccess = p ** 2 * (3 - 2 * p);
    const eFail = 1 - eSuccess;
    return Math.ceil(warScore / (eSuccess - eFail));

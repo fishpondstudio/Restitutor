@@ -39,7 +39,14 @@ import { tickAI } from "./TickAI";
 import { tickProvince } from "./TickProvince";
 import { getTimedActionTimeLeft } from "./TimedActionLogic";
 import { rollTradeOffers } from "./TradeLogic";
-import { getWarMonthlyMilitaryPoint, getWarPowerComparison, type IWar, WarLogFlag, WarResult } from "./WarLogic";
+import {
+   getWarMonthlyMilitaryPoint,
+   getWarPowerComparison,
+   getWarResult,
+   type IWar,
+   WarLogFlag,
+   WarResult,
+} from "./WarLogic";
 
 export function tickLogic(save: SaveGame, dt: number, unscaled: number): void {
    save.state.tick++;
@@ -215,30 +222,26 @@ export function tickWar(war: IWar, save: SaveGame): void {
    ).successChance;
    if (trySpendProvinceResources({ military: militaryPoints }, war.attacker, save)) {
       const rolls = [Math.random(), Math.random(), Math.random()];
-      const success = rolls.filter((roll) => roll < successChance).length >= Math.ceil(rolls.length / 2);
+      const result = getWarResult(rolls, successChance, save);
+      const score = WarResult[result].score;
       let flag: WarLogFlag = WarLogFlag.None;
-      if (success) {
-         ++war.actualWarScore;
+      if (score < 0 && getTimedActionTimeLeft("ForceAttack", war.attacker, save) > 0) {
+         setProvinceStat(
+            "actualConscription",
+            getProvinceStat("actualConscription", war.attacker, save) * 0.95,
+            war.attacker,
+            save,
+         );
+         flag = setFlag(flag, WarLogFlag.ForceAttack);
       } else {
-         const forceAttack = getTimedActionTimeLeft("ForceAttack", war.attacker, save);
-         if (forceAttack > 0) {
-            setProvinceStat(
-               "actualConscription",
-               getProvinceStat("actualConscription", war.attacker, save) * 0.95,
-               war.attacker,
-               save,
-            );
-            flag = setFlag(flag, WarLogFlag.ForceAttack);
-         } else {
-            --war.actualWarScore;
-         }
+         war.actualWarScore += score;
       }
       war.log.unshift({
          month: save.state.month,
          rolls,
          successChance,
-         result: success ? "Success" : "Repelled",
-         flag: flag,
+         result,
+         flag,
       });
       war.actualWarScore = clamp(war.actualWarScore, 0, war.requiredWarScore);
    } else {
@@ -259,10 +262,10 @@ export function tickWar(war: IWar, save: SaveGame): void {
       const text = `${result.name()} ${formatDelta(score)}${forceAttack ? "*" : ""}`;
       for (const tile of war.tiles) {
          scene.showFloaterText({ tile, text, color: result.color, font: Fonts.TitleFont });
-         if (log.result === "Success") {
+         if (result.score > 0) {
             scene.showWarEffect({ tile, color: getMapForegroundColor(war.attacker, save), animation: "ScaleDown" });
          }
-         if (log.result === "Repelled") {
+         if (result.score < 0) {
             scene.showWarEffect({ tile, color: getMapForegroundColor(war.defender, save), animation: "ScaleUp" });
          }
       }

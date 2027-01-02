@@ -152,7 +152,7 @@ export function DeclareWarPage({ province }: { province: Province }): React.Reac
                   {successChance <= 0.5 ? (
                      <span className="text-red">{$t(L.Never)}</span>
                   ) : (
-                     $t(L.$1Months, formatNumber(getWarEstimatedTime(warScore.value, successChance)))
+                     $t(L.$1Months, formatNumber(getWarEstimatedTime(warScore.value, successChance, G.save)))
                   )}
                </div>
             </div>

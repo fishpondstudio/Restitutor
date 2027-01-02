@@ -22,6 +22,7 @@ export const GameOptionFlag = {
    OnlyShowAvailableTrades: 1 << 10,
    SortMapLegendByCount: 1 << 11,
    SkipLegacyUpgradeConfirmation: 1 << 12,
+   DisableDecisiveBattles: 1 << 13,
 };
 
 export type GameOptionFlag = ValueOf<typeof GameOptionFlag>;

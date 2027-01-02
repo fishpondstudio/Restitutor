@@ -14,7 +14,10 @@ export function WarTooltip({ war }: { war: IWar }): React.ReactNode {
       war.coDefenders,
       G.save,
    ).successChance;
-   const estimatedTimeLeft = getWarEstimatedTime(war.requiredWarScore - war.actualWarScore, successChance);
+   const isWon = war.actualWarScore >= war.requiredWarScore;
+   const estimatedTimeLeft = isWon
+      ? 0
+      : getWarEstimatedTime(war.requiredWarScore - war.actualWarScore, successChance, G.save);
    return (
       <>
          <div className="h2">
@@ -75,27 +78,28 @@ export function WarTooltip({ war }: { war: IWar }): React.ReactNode {
          <div className="row mx10 my5">
             <div className="f1">{$t(L.EstTimeLeft)}</div>
             <div>
-               {successChance <= 0.5 ? (
+               {!isWon && successChance <= 0.5 ? (
                   <span className="text-red">{$t(L.Never)}</span>
                ) : (
                   $t(L.$1Months, formatNumber(estimatedTimeLeft))
                )}
             </div>
          </div>
-         {war.actualWarScore >= war.requiredWarScore && (
+         {isWon && (
             <div className="mx10 my5 text-green">
                {$t(L.$1HasWonTheWarAfter$2Months, getProvinceName(war.attacker, G.save), formatNumber(war.log.length))}
             </div>
          )}
-         {successChance <= 0.5 && (
+         {!isWon && successChance <= 0.5 && (
             <div className="mx10 my5 text-red">
                {$t(
-                  L.$1IsNotExpectedToWinDueToLessThanA50ChanceOfASuccessfulAttack,
+                  L.$1IsNotExpectedToWinDueToA$2OrLowerChanceOfVictoryPerAttack,
                   getProvinceName(war.attacker, G.save),
+                  "50%",
                )}
             </div>
          )}
-         {isWarStalled(war, G.save) && (
+         {!isWon && isWarStalled(war, G.save) && (
             <div className="mx10 my5 text-yellow">
                {$t(L.WarIsStalledDueToInsufficientMilitaryPointsFrom$1, getProvinceName(war.attacker, G.save))}
             </div>

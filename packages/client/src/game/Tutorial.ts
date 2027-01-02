@@ -1,4 +1,4 @@
-import { entriesOf, formatNumber, formatPercent, type Tile } from "@project/shared/src/utils/Helper";
+import { entriesOf, formatNumber, formatPercent, hasFlag, type Tile } from "@project/shared/src/utils/Helper";
 import { G } from "../utils/Global";
 import { $t, L } from "../utils/i18n";
 import { unlockAchievement } from "./Achievement";
@@ -11,7 +11,7 @@ import { Tech } from "./definitions/Tech";
 import { Tiles } from "./definitions/TileConstants";
 import { getTileName } from "./definitions/TileName";
 import { LugdunensisEvents } from "./events/Rome/LugdunensisEvents";
-import type { SaveGame } from "./GameState";
+import { GameStateFlags, type SaveGame } from "./GameState";
 import { getCurrentGeneral } from "./logic/ArmyLogic";
 import { addAttitudeModifier, BaseDiplomats, getAttitudeTowards, getRelation } from "./logic/DiplomacyLogic";
 import { addModifier } from "./logic/ModifierLogic";
@@ -168,7 +168,10 @@ const _Tutorial = {
    },
    IncreaseGameSpeed: {
       name: () => $t(L.IncreaseGameSpeed),
-      desc: () => $t(L.TutorialIncreaseGameSpeedDesc$1$2$3, "3", "1", "7x"),
+      desc: (save) =>
+         hasFlag(save.state.flags, GameStateFlags.DecisiveBattles)
+            ? $t(L.TutorialGameSpeedDecisiveDesc$1$1$2$3$4$5$6$7$8$9, "3", "+2", "2", "+1", "1", "-1", "0", "-2", "7x")
+            : $t(L.TutorialGameSpeedDesc$1$2$3$4$5, "3", "2", "+1", "-1", "7x"),
       progress: (save) => {
          if (G.speed >= 7) {
             return [1, 1];

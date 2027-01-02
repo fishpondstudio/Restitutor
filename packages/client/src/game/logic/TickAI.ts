@@ -117,6 +117,7 @@ import {
    getWarPowerComparison,
    getWarScore,
    getWarTiles,
+   type IWar,
 } from "./WarLogic";
 
 const AIWarMaxUnrest = 20;
@@ -603,6 +604,10 @@ function doTrade(province: Province, save: SaveGame): void {
    }
 }
 
+function isRaidExpired(war: IWar): boolean {
+   return war.casusBelli === "BarbarianRaid" && war.log.length >= MaxRaidMonths;
+}
+
 function doRaid(province: Province, save: SaveGame): void {
    for (const currentWar of save.state.wars.filter((war) => war.attacker === province)) {
       if (currentWar.actualWarScore >= currentWar.requiredWarScore) {
@@ -616,7 +621,7 @@ function doRaid(province: Province, save: SaveGame): void {
          );
          continue;
       }
-      if (currentWar.log.length > MaxRaidMonths) {
+      if (isRaidExpired(currentWar)) {
          logAI(`${province} ends raid on ${currentWar.defender} due to timeout`);
          tryDoAIHeadlessAction(
             NegotiateWhitePeaceAction(currentWar, province, save),
@@ -689,6 +694,17 @@ function doWar(province: Province, save: SaveGame): void {
          tryDoAIHeadlessAction(
             SignPeaceTreatyAction(currentWar, province, option, save),
             "SignPeaceTreaty",
+            province,
+            save,
+         );
+         continue;
+      }
+      // A raid can outlast `BarbarianInvasions`, after which it is handled here instead of in `doRaid`
+      if (isRaidExpired(currentWar)) {
+         logAI(`${province} ends raid on ${currentWar.defender} due to timeout`);
+         tryDoAIHeadlessAction(
+            NegotiateWhitePeaceAction(currentWar, province, save),
+            "NegotiateWhitePeace",
             province,
             save,
          );
@@ -1097,7 +1113,7 @@ function findWarGoal(province: Province, save: SaveGame): { tile: Tile; estimate
             continue;
          }
          const warScore = getWarScore(province, otherProvince, new Set([otherTile]), "ConquestMission", save).value;
-         const estimatedTime = getWarEstimatedTime(warScore, successChance);
+         const estimatedTime = getWarEstimatedTime(warScore, successChance, save);
          if (estimatedTime < bestEstimatedTime) {
             bestEstimatedTime = estimatedTime;
             bestTile = otherTile;

@@ -55,7 +55,7 @@ export const ProvinceStatNames: Record<ProvinceStat, () => string> = {
    attackCount: () => $t(L.NumberOfAttacks),
    attackCountOffset: () => $t(L.NumberOfAttacksOffset),
    defendCount: () => $t(L.NumberOfDefenses),
-   victoryCount: () => $t(L.NumberOfVictories),
+   victoryCount: () => $t(L.WarsWon),
    consulVotes: () => $t(L.ConsulVotes),
    goodsTaxRate: () => $t(L.GoodsTaxRate),
    usedRestoration: () => $t(L.UsedRestoration),

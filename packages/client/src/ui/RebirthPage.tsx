@@ -30,6 +30,7 @@ import { showPanel } from "./common/ShowPanel";
 import { SidebarComp, SidebarImageHeader } from "./common/SidebarComp";
 import { FloatingTip } from "./components/FloatingTip";
 import { showLoading } from "./components/LoadingComp";
+import { DecisiveBattlesSwitch } from "./DecisiveBattlesSwitch";
 import { GreatWorkComponent } from "./GreatWorkComponent";
 import { HeaderImages } from "./HeaderImages";
 import { renderMarkup } from "./ParseMarkup";
@@ -219,6 +220,7 @@ export function RebirthPage(): React.ReactNode {
                ))}
             </div>
          )}
+         <DecisiveBattlesSwitch />
          <div className="m10">
             <button
                id="RebirthPage_RebirthButton"

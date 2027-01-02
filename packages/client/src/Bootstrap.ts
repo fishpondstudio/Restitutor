@@ -121,6 +121,7 @@ export async function bootstrap(): Promise<void> {
       G.save = createSaveGame({ scenario: "Rome192", province: "Lugdunensis", language: "en" });
       initNewPlayerSaveGame(G.save);
       G.save.state.flags = setFlag(G.save.state.flags, GameStateFlags.ShowTutorial);
+      G.save.state.flags = setFlag(G.save.state.flags, GameStateFlags.DecisiveBattles);
       if (isMobilePlatform()) {
          G.save.options.uiScale = 0.7;
       }

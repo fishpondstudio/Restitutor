@@ -30,6 +30,7 @@ import { ConfirmModal } from "./ConfirmModal";
 import { showPanel } from "./common/ShowPanel";
 import { applyUiScale } from "./common/UIScaling";
 import { FloatingTip } from "./components/FloatingTip";
+import { DecisiveBattlesSwitch } from "./DecisiveBattlesSwitch";
 import { getImageCredits } from "./ImageCredits";
 import { Todos } from "./TodoPanel";
 import { Grid2 } from "./UIConstant";
@@ -363,6 +364,7 @@ function SettingsGeneralTab(): React.ReactNode {
             />
             <div>{$t(L.Year)}</div>
          </div>
+         <DecisiveBattlesSwitch />
          <div className="h1">{$t(L.EdgePan)}</div>
          <div className="row g5 m10">
             <div>{$t(L.EdgePan)}</div>

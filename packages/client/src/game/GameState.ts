@@ -46,6 +46,7 @@ export const GameStateFlags = {
    None: 0,
    ShowTutorial: 1 << 0,
    ConstantinopleApostolicSee: 1 << 1,
+   DecisiveBattles: 1 << 2,
 } as const;
 
 export type GameStateFlags = (typeof GameStateFlags)[keyof typeof GameStateFlags];
