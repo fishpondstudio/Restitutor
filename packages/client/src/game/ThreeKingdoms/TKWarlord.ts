@@ -2,9 +2,9 @@ import type { Province } from "../definitions/Province";
 import type { TKCharacter } from "./TKCharacter";
 
 const _TKWarlords = [
+   "CaoCao",
    "LiJue",
    "YuanShao",
-   "CaoCao",
    "LuBu",
    "LiuBei",
    "LiuBiao",
